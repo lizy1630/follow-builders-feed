@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T06:27:35.385Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "thenanyu": {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "twitter": "https://x.com/thenanyu"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "ryolu_": {
+      "name": "Ryo Lu",
+      "handle": "ryolu_",
+      "bio": "Designed @Cursor_ai, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
+      "twitter": "https://x.com/ryolu_"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "url": "https://www.youtube.com/@LatentSpacePod"
+    }
+  },
+  "html_en": "<p class=\"lead\">The AI industry spent its holiday weekend grappling with a deceptively simple question: how do we know if any of this is actually working — and working for <em>whom</em>?</p>\n\n<h2>📊 The Measurement Problem: Leaderboards Are Lying to You</h2>\n\n<p>The most viral idea of the weekend came from <a href=\"https://x.com/trq212\" data-handle=\"trq212\">@trq212</a>, whose elegantly simple observation about AI benchmarking lit up timelines:</p>\n\n<blockquote>\n  <a href=\"https://x.com/trq212/status/2126386932989210714\">Models should be scored more like an RPG stat sheet than a leaderboard.</a> — @trq212\n</blockquote>\n\n<p>To illustrate the point, they ran a head-to-head between Claude and Codex on an image generation task:</p>\n\n<blockquote>\n  <a href=\"https://x.com/trq212/status/2126386934918651919\">Claude's looks better and has thought about the problem more (+creativity, +endurance) but Codex sticks to the spirit of what I want more (+wisdom, +alignment).</a> — @trq212\n</blockquote>\n\n<p>This, they noted, is also \"a call for evals\" — meaning the industry desperately needs more nuanced, multi-dimensional ways to assess what models are actually good at. The idea resonated because it names something practitioners already know: a single score flattens the richly uneven texture of model capabilities.</p>\n\n<p>Meanwhile, <a href=\"https://x.com/danshipper\" data-handle=\"danshipper\">Dan Shipper</a> <a href=\"https://t.co/DTnGiO0SZs\">wrote about why exponential capability curves</a>, while useful inside a lab, become \"nonsense when used to predict the future of human work.\" The graphs look decisive. The reality is messier.</p>\n\n<hr>\n\n<h2>🏭 Inside the Training Data Economy</h2>\n\n<p>The <a href=\"https://www.youtube.com/@LatentSpacePod\">Latent Space podcast</a> sat down with Gabe Greenberg, CEO of <strong>G2i</strong>, for a rare look at the unglamorous but lucrative business of feeding frontier labs the human data they need. The numbers are striking for a bootstrapped operation:</p>\n\n<blockquote>\n  \"Last year we did $15 million. This year will be about $100 million, no VC backing... profitable company. I think we could easily triple next year.\" — Gabe Greenberg, G2i\n</blockquote>\n\n<p>The customer list is short — \"five or six\" frontier labs — but the work has changed radically. The era of paying gig workers in Lagos to pick which paragraph \"reads better\" (and spawning a generation of models that loved the word <em>delve</em>) is over:</p>\n\n<blockquote>\n  \"2023, '24 you'd see projects with 6,000 mid-level engineers... Fast-forward, you're really looking at staff-level engineers. It's very complex dataset building. There's taste work involved.\"\n</blockquote>\n\n<p>Greenberg also offered a quietly damning aside about benchmark quality. SWE-bench — the industry's go-to coding benchmark for over a year — \"was like an undergrad project... the instructions were bad, there were massive holes.\" It got traction not because it was rigorous, but because it got momentum. A cautionary tale for anyone treating leaderboard rankings as ground truth.</p>\n\n<hr>\n\n<h2>💰 The Revenue Mirage in AI Startups</h2>\n\n<p>While the industry debates capability, <a href=\"https://x.com/nikunj\" data-handle=\"nikunj\">Nikunj</a> raised an alarm about the numbers being used to justify AI startup valuations — and it's not pretty:</p>\n\n<blockquote>\n  <a href=\"https://x.com/nikunj/status/2126326428522442812\">\"The greatest tragedy right now in Silicon Valley that NO one wants to talk about is how some startups are 'reselling' compute and calling it revenue... not inference, just straight up selling compute to other companies. And no, their primary business is NOT selling compute. It started with GMV-like revenue with low margins, then inference at negative gross margins and now straight up reselling compute. All lumped into a tidy 'ARR.' Naive investors will lap it up... zero shot this ends well.\"</a> — @nikunj\n</blockquote>\n\n<p>The post hit a nerve. The incentive structure is clear: seed investors need markups, growth investors need a story, and nobody wants to be the one to ask hard questions. The post generated a flurry of DMs — which Nikunj noted is itself telling, since the people who know won't say so publicly.</p>\n\n<hr>\n\n<h2>🌊 The Diffusion Gap — and a Poet's Objection</h2>\n\n<p><a href=\"https://x.com/levie\" data-handle=\"levie\">Box CEO Aaron Levie</a> put his finger on why the economic promise of agents isn't translating faster into reality:</p>\n\n<blockquote>\n  <a href=\"https://x.com/levie/status/2126389098227376238\">\"Most people will probably get stuck with the use-cases that initially wowed them with AI, and have little incentive to move onto the next thing... Even a large number of organizations can get stuck by being 'satisfied' with AI gains, well before having full blown agents... Despite lots of effort to simplify the UXes, there's still a lot of system work, data pipelines, MCPs, and security that needs to be worked through.\"</a>\n</blockquote>\n\n<p><a href=\"https://x.com/mattturck\" data-handle=\"mattturck\">Matt Turck</a> offered a more optimistic, if slightly absurdist, rejoinder — agents helping him email electricians on Thanksgiving as proof of macroeconomic uplift. The vision of frictionless productivity is real. The gap between that vision and enterprise implementation is also real.</p>\n\n<p>But the most striking response to the acceleration narrative came from <a href=\"https://x.com/ryolu_\" data-handle=\"ryolu_\">@ryolu_</a>, in a long, quietly devastating <a href=\"https://x.com/ryolu_/status/2126382660780167304\">essay-as-tweet</a> written from Taipei:</p>\n\n<blockquote>\n  \"Last year was fun. The models weren't that good yet, so I had to care about every detail... Now the roles have flipped. We describe and watch things come back finished. We used to drive our dreams. More and more, we just watch.\"\n</blockquote>\n\n<blockquote>\n  \"Everyone has a good reason to keep going toward an outcome nobody wants. So we call it inevitable. Then nobody has to answer for it... A race is made of decisions. Someone approves the budget.\"\n</blockquote>\n\n<p>Drawing on Zhuangzi's carpenter, useless oak tree, and unhurried cook, the essay argues that speed is itself the error — that \"great knowledge is wide and unhurried\" and that the people building these systems are \"some of the best cooks alive\" arriving at \"the hardest knot anyone has come to.\" A master, the text implies, slows down here.</p>\n\n<p>It's the kind of thing that gets 1,700 likes on a holiday weekend, which suggests it's landing somewhere real.</p>\n\n<hr>\n\n<p><em>That's the digest. The tea house is open all night.</em></p>",
+  "html_zh": "<p class=\"lead\">当AI能力指数级增长的图表引发无数人的敬畏与恐惧，真正的问题不是机器有多聪明，而是我们是否还在掌控方向盘——今天的对话，从估值泡沫到训练数据市场，都在追问同一件事。</p>\n\n<h2>🎭 \"ARR\"的幻觉：硅谷最不愿谈的秘密</h2>\n\n<p>硅谷正在上演一场数字魔术。投资人 <a href=\"https://x.com/nikunj\" data-handle=\"nikunj\">Nikunj</a> 罕见地直接点破了这个圈子里无人愿意公开讨论的现象：</p>\n\n<blockquote>\n\"现在硅谷最大的悲剧，是某些初创公司在'转售'算力，却把它算作营收……不是推理服务，就是把算力卖给其他公司。而它们的主营业务根本不是卖算力。先是低毛利的GMV式收入，再是负毛利的推理，现在干脆直接转售算力——全部打包成漂亮的'ARR'数字。\" — <a href=\"https://x.com/nikunj/status/2126326428522442812\">@nikunj</a>\n</blockquote>\n\n<p>他补充道，天真的投资人会照单全收，因为这样的数字方便他们在投委会上过关，种子期投资人也能借此庆祝账面浮盈——但<strong>几乎注定不会有好结局</strong>。这或许是当前AI投资热潮中被掩盖最深的系统性风险。</p>\n\n<hr>\n\n<h2>📊 给模型打RPG属性栏，而不是排行榜</h2>\n\n<p>在评估模型这件事上，<a href=\"https://x.com/trq212\" data-handle=\"trq212\">@trq212</a> 提出了一个引发近五千次点赞的洞见：</p>\n\n<blockquote>\n\"模型应该像RPG属性栏一样被评分，而不是用排行榜。\" — <a href=\"https://x.com/trq212/status/2126386932989210714\">@trq212</a>\n</blockquote>\n\n<p>他以一个生动的实验佐证：同时让 Claude 和 Codex 为一条推文生成配图，Claude 的结果更有创意、更有深度，Codex 的结果则更忠实于原意、更\"对齐\"用户需求。两者各有所长，放在同一把尺子上比较毫无意义。<strong>这也是对评测体系的一次呼吁</strong>——我们需要更细粒度、更多维度的衡量方式。</p>\n\n<p>这与 <a href=\"https://x.com/danshipper\" data-handle=\"danshipper\">Dan Shipper</a> 的文章形成共鸣。他<a href=\"https://x.com/danshipper/status/2126397711033438535\">写道</a>，那些让人\"敬畏、恐惧、不安\"的AI能力指数增长曲线，用来衡量实验室内部进展是有意义的，但<strong>用来预测人类工作的未来则是无稽之谈</strong>。</p>\n\n<hr>\n\n<h2>🏭 训练数据的军备竞赛：从外包到高端定制</h2>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">Latent Space — Inside the AI Training Data Market with Gabe Greenberg, G2i</a></p>\n\n<p>G2i CEO Gabe Greenberg 在 Latent Space 播客中，罕见地披露了AI训练数据市场的真实面貌。这家无VC支持、盈利运营的公司，今年营收预计达<strong>一亿美元</strong>，明年有望再翻三倍——客户几乎清一色是头部前沿实验室，大约五六家。</p>\n\n<blockquote>\n\"2023、2024年，你会看到一个项目上有6000名工程师，都是中级水平，薪资不算高，更像是零工经济……快进到去年和今年，你真正需要的是资深工程师，数据集构建非常复杂，涉及大量'品味'判断，那种大型项目的形态已经消失了。\"\n</blockquote>\n\n<p>他还点出了一个行业公开的秘密：SWE-bench——曾经统治AI编程评测超过一年的基准——其实是一个本科生项目。</p>\n\n<blockquote>\n\"当你在基准测试里给模型的提示词里直接写明了怎么修bug，它大概不会是最好的起点……但我们作为行业整体想通了，前沿依然非常有趣。\"\n</blockquote>\n\n<hr>\n\n<h2>🌙 在台北的茶馆里，思考\"赛跑\"的终点</h2>\n\n<p>今天最打动人心的文字，来自 <a href=\"https://x.com/ryolu_\" data-handle=\"ryolu_\">@ryolu_</a> 的一篇长文。他移居台北，试图从AI的加速主义中抽身，用庄子的语言重新审视这场没有人真正想赢的竞赛：</p>\n\n<blockquote>\n\"每个人都有充分的理由继续奔向一个没有人真正想要的结果。于是我们称之为'不可避免'。这样就没有人需要为此负责了。<br><br>但赛跑是由一个个决定组成的。有人批准预算，有人决定下一个模型将帮助训练它之后的那个……<br><br>大知閑閑，小知閒閒。伟大的知识宽广而从容。渺小的知识忙碌，永远在测量。\"\n</blockquote>\n\n<p>他的结尾令人难忘：<em>\"茶馆整夜都开着。\"</em> 在一个每天都是\"突破日\"（<a href=\"https://x.com/rauchg/status/2126503317786530105\" data-handle=\"rauchg\">@rauchg</a> 语）的行业里，这种从容或许是最稀缺的资源。</p>\n\n<hr>\n\n<h2>⚙️ Agent的扩散困境：为什么\"满足\"是最大的陷阱</h2>\n\n<p>Box CEO <a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a> 给出了一个关于AI落地的清醒判断：</p>\n\n<blockquote>\n\"大多数人可能会停留在最初让他们惊艳的用例上，几乎没有动力去迁移到能解锁下一层生产力的新事物。即使是大量组织，也可能因为对AI收益'感到满意'而止步——远在真正的后台自主Agent或能处理复杂模糊问题的Agent集群出现之前。\"\n</blockquote>\n\n<p>他指出，障碍不只是技术复杂度（数据管道、MCP、安全架构），更在于**工作流程本身需要重新设计**才能充分发挥Agent的价值。率先想通这一点的组织，将获得巨大的先发优势。<a href=\"https://x.com/mattturck\" data-handle=\"mattturck\">Matt Turck</a> 则用一个接地气的例子印证了Agent的经济乘数效应：感恩节假期，他用Agent把积压的家务琐事一并处理了，\"乘以数百万人，经济影响是巨大的。\"</p>"
+}
