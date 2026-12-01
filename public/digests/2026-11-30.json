@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T06:40:33.384Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "thenanyu": {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "twitter": "https://x.com/thenanyu"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Builder.  Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w GitHub: https://t.co/KCuEajezlL",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "no-priors": {
+      "name": "No Priors",
+      "handle": "no-priors",
+      "bio": "Podcast: Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob McGrew",
+      "url": "https://www.youtube.com/watch?v=_wLzJINt9iQ"
+    }
+  },
+  "html_en": "<p class=\"lead\">The physical world is pushing back against the digital revolution's promises — and the builders who understand this tension are reshaping how we think about AI's real limits, real opportunities, and real risks to human cognition.</p>\n\n<h2>The Hard Takeoff Myth, Debunked by Someone Who Was There</h2>\n\n<p>Few people are better positioned to puncture Silicon Valley's most cherished self-improvement fantasies than <a href=\"https://x.com/bobmcgrew\" data-handle=\"bobmcgrew\">Bob McGrew</a>, former Chief Research Officer at OpenAI and now CEO of Arda. On this week's <em>No Priors</em>, McGrew delivered one of the more grounded reality checks you'll hear from someone with genuine insider knowledge of frontier AI development.</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/watch?v=_wLzJINt9iQ\">Superintelligence Needs the Physical World — No Priors</a></p>\n\n<blockquote>\"If you look around outside, how different is anything from ten years ago before AI happened? Not very different at all. Even when you're doing something that is genuinely very different — maybe you're in a self-driving car — the first time you were in your Waymo, you thought to yourself, this is amazing. Probably the third time you're in your Waymo, you're like, man, this traffic sucks.\" — Bob McGrew</blockquote>\n\n<p>His core argument is that the \"hard takeoff\" / recursive self-improvement thesis — the idea that automating researchers will trigger runaway acceleration — is \"straightforwardly wrong.\" The bottleneck was never human researchers. It was compute.</p>\n\n<blockquote>\"Even two years ago in 2024 when I was chief research officer at OpenAI, the actual limiting factor was not the number of researchers we could hire. It was the amount of GPUs that we had on hand... You can completely automate researchers. This is a big effect. Maybe it's gonna be as impactful as going from GPT-4o without reasoning to o3 with reasoning and tools. That was a huge one-time acceleration, but it's not RSI.\" — Bob McGrew</blockquote>\n\n<p>The implication: AI-driven research is a series of S-curves, not an exponential escape to infinity. Each automation unlocks a one-time gain, not a compounding loop. To get to something genuinely transformative, McGrew argues, we need to change the atoms, not just the bits.</p>\n\n<hr>\n\n<h2>AI and Science: Acceleration Trap</h2>\n\n<p>McGrew's physical-world argument rhymes with a more philosophical concern raised by <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a>, CEO of Replit, in a widely-circulated post today.</p>\n\n<blockquote>\"My current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge. They can combine ideas across seemingly unrelated fields to arrive at solutions that would be exceedingly hard for humans to discover... But searching a conceptual space is qualitatively different from expanding it — or questioning its basic premises. I haven't seen much evidence that LLMs are particularly good at the latter.\" — <a href=\"https://x.com/amasad/status/2127126504438214988\">@amasad</a></blockquote>\n\n<p>The twist he introduces is quietly alarming: if AI gets so good at harvesting low-hanging fruit that human scientists can't compete, our capacity for genuine, premise-questioning discovery may slowly atrophy.</p>\n\n<blockquote>\"It would be ironic if an unprecedented acceleration in scientific output ends up trapping civilization in a local optimum.\" — <a href=\"https://x.com/amasad/status/2127126504438214988\">@amasad</a></blockquote>\n\n<p>Meanwhile, <a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> is more sanguine, pointing to an amateur astronomer <a href=\"https://x.com/garrytan/status/2127035767616876652\">discovering exoplanets</a> as evidence that \"the era of the gentleman scientist is here.\" Both things can be true: AI democratizes discovery at the edges while potentially crowding out the paradigm-shifters at the frontier.</p>\n\n<hr>\n\n<h2>The Agent Deployment Gap Is Real — and Enormous</h2>\n\n<p><a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a> of Box offered the most practically useful framing of the day for anyone building or buying enterprise AI. The gap between \"we have an AI\" and \"we have a working agent\" is not a gap that model improvements alone will close.</p>\n\n<blockquote>\"When it was just a basic chat system getting implemented, the change management was trivial. When it comes to reengineering a loan process or insurance claims, you have to figure out what should be agentic vs. deterministic, wiring up a variety of data platforms, evaling the models for each use-case, upgrading the system reliably as model improvements arrive, deciding the human-in-the-loop moments, and so on.\" — <a href=\"https://x.com/levie/status/2127123010494865813\">@levie</a></blockquote>\n\n<p>His conclusion: a massive wave of field deployment engineering (FDE) work is coming, and vertical-specific agent platforms will be a significant business category. The boring implementation work, it turns out, is the moat.</p>\n\n<p>On the infrastructure side, <a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> offered a candid ground-level data point: even on an enterprise key, running an agent swarm hits rate limits fast. <a href=\"https://x.com/garrytan/status/2127257333114036375\">\"Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh*\"</a> — a reminder that the scaffolding for agentic work is still being stress-tested in real time.</p>\n\n<hr>\n\n<h2>The Human Premium, Redefined</h2>\n\n<p><a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> of Vercel put a sharp point on what the new era actually rewards — and it's not raw cognitive horsepower.</p>\n\n<blockquote>\"Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence... The puzzle-solving, logic-labyrinth-navigating part of the human brain which once conferred a significant premium in science & engineering skill is now commoditizing. The leverage is elsewhere now... If I had to summarize the metric I'd be optimizing for now, it's one's ability to correctly allocate tokens (capital) and to successfully distribute the value they create.\" — <a href=\"https://x.com/rauchg/status/2127185069630713936\">@rauchg</a></blockquote>\n\n<p>This dovetails with a quieter observation from <a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a>, who noted a shift in what humans actually want to consume versus delegate: <a href=\"https://x.com/petergyang/status/2127235086038995064\">\"The type of newsletter posts I want to read (vs get my agent to read) are really personal and vulnerable essays that create some emotional response in me. If it's pure news/advice/tips, I'd rather get my agent to read it.\"</a> The human premium, it seems, is migrating toward emotional authenticity and capital allocation judgment — not information synthesis.</p>\n\n<hr>\n\n<h2>One Chart Worth a Thousand Words</h2>\n\n<p>Finally, <a href=\"https://x.com/swyx\" data-handle=\"swyx\">Swyx</a> flagged what he called a <a href=\"https://x.com/swyx/status/2127227032551792874\">wild chart being shared on Thanksgiving week</a> — context unclear without the image, but his broader frustration with Wall Street AI analysis was evident: <a href=\"https://x.com/swyx/status/2127281826184265814\">\"'Past predicts future' charts are childish, ignorant and you can do/deserve better.\"</a> A fair critique of an analyst class still trying to map a genuinely novel technology onto familiar historical curves. The physical world is different. The S-curves are real. And the compounding loop, at least for now, remains a theory.</p>",
+  "html_zh": "<p class=\"lead\">当AI的数字浪潮席卷一切，真正的瓶颈却藏在原子世界里——今天的讨论，从超级智能的物理局限到AI加速科学的悖论，让我们看到这场革命远比想象中更复杂。</p>\n\n<h2>🏭 超级智能需要物理世界</h2>\n\n<p>本周最值得细听的播客来自 <strong>No Priors</strong>。前OpenAI首席研究官、Arda联合创始人兼CEO <a href=\"https://x.com/bobmcgrew\" data-handle=\"bobmcgrew\">Bob McGrew</a> 提出了一个令人警醒的论点：所谓\"数字智能递归自我改进\"的硬起飞（hard takeoff）叙事，可能从根本上就是错的。</p>\n\n<blockquote>\n\"如果你环顾四周，今天的物理世界和十年前AI出现之前有什么不同？几乎没有。即便是Waymo，第一次坐上去觉得不可思议，第三次你就开始抱怨：'堵车真烦。'因为车本身没有变——它不会飞，依然受制于旧金山九十年代就存在的那些物理限制。\"\n<br>— Bob McGrew，<a href=\"https://www.youtube.com/watch?v=_wLzJINt9iQ\">No Priors 播客</a>\n</blockquote>\n\n<p>McGrew对RSI（递归自我改进）的批判尤为犀利。他指出，研究人员从来不是瓶颈——GPU算力、物理计算资源的部署与连接才是。即便完全自动化科研人员的工作，也只是\"一次性的巨大收益\"，而非无限加速的飞轮。</p>\n\n<blockquote>\n\"你可以把研究人员的GPU利用率从35%优化到90%，这是个大提升。但从90%到99%，差距其实很小。自动化研究员是一条大S曲线，不是自我改进的循环。\"\n<br>— Bob McGrew，<a href=\"https://www.youtube.com/watch?v=_wLzJINt9iQ\">Watch/Listen: Superintelligence Needs the Physical World</a>\n</blockquote>\n\n<p>他的结论：要真正实现超级智能，必须改变物理世界本身——制造业、机器人、\"能造机器的机器\"。这不是保守派在拖后腿，而是对加速主义叙事最具说服力的一次技术层面的反驳。</p>\n\n<hr>\n\n<h2>🔬 AI加速科学的悖论：摘完低垂的果实之后呢？</h2>\n\n<p>Replit CEO <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> 这周抛出了今日最具思想深度的一段推文，与McGrew的物理世界论点形成了奇妙的呼应：</p>\n\n<blockquote>\n\"大型语言模型极擅长搜索和重组现有的人类知识，能跨越看似无关的领域组合想法，找到人类难以独立发现的解法。我们集体文献中潜藏着大量有价值的未发现知识，AI可能是科学的巨大加速器。<br><br>\n但搜索概念空间，和<em>扩展</em>这个空间——或质疑其基本前提——在性质上完全不同。我还没有看到足够的证据表明LLM擅长后者……<br><br>\n如果机器摘完了所有低垂的果实，人类科学家可能越来越难以竞争，我们进行根本性发现的能力也会慢慢萎缩。一场前所未有的科研产出加速，最终却把文明困在局部最优解里——这将是莫大的讽刺。\"\n<br>— <a href=\"https://x.com/amasad/status/2127126504438214988\" data-handle=\"amasad\">@amasad</a>\n</blockquote>\n\n<p>这个\"局部最优陷阱\"的隐忧，配合McGrew对物理瓶颈的分析，构成了一幅完整的图景：AI在数字层面的加速或许正在接近其天花板，而真正的突破需要的，是那种\"看起来像神来之笔\"的根本性发现——偏偏这正是AI最难复现的能力。</p>\n\n<hr>\n\n<h2>⚙️ Agent落地：远比想象中难</h2>\n\n<p>Box CEO <a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a> 的这段分析，是本周企业AI实践领域最务实的声音。他的核心观点：Agent不是\"设好就忘\"的产品，每个垂直场景都需要大量定制工作。</p>\n\n<blockquote>\n\"长期运行的Agent在编程以外的场景，面临一系列难题：集成、版本升级、效果评估、上下文腐化（context rot）、人工介入决策……这些在每个用例中几乎都要重新解决。平台会在各个工作领域涌现，但每个垂直方向都有巨大的领域深度和定制实现需求。<br><br>\n当年只是部署一个聊天机器人，变更管理几乎是零。但如果要重新设计贷款流程或保险理赔，你就要决定哪些步骤应该是Agent驱动、哪些必须确定性执行，要接入各种数据平台，要为每个场景评估模型……这就是为什么未来几年我们会看到大量的FDE（现场实施工程）工作。\"\n<br>— <a href=\"https://x.com/levie/status/2127123010494865813\" data-handle=\"levie\">@levie</a>\n</blockquote>\n\n<p>这与当前市场上Agent产品的营销话术形成了鲜明对比。真正的机会，不在于\"通用Agent\"，而在于深耕每个垂直领域的实施能力。</p>\n\n<hr>\n\n<h2>🧠 智识资本的重新分配</h2>\n\n<p>Vercel CEO <a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> 这周的推文引发广泛共鸣。他观察到，许多高智商人士拒绝承认并充分利用\"Agent超级智能的优越性\"——因为他们的自我形象建立在传统认知能力之上：</p>\n\n<blockquote>\n\"那种曾经在科学与工程中带来巨大溢价的解谜、逻辑迷宫式思维，现在正在商品化。杠杆在别处了，但它并没有消失。如果要我总结现在应该优化的核心指标，那就是：正确分配tokens（资本）的能力，以及成功分发其创造的价值的能力。也就是——扩展智能的能力。\"\n<br>— <a href=\"https://x.com/rauchg/status/2127185069630713936\" data-handle=\"rauchg\">@rauchg</a>\n</blockquote>\n\n<p>与此同时，<a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> 在内容创作层面也有类似的洞察：</p>\n\n<blockquote>\n\"我想亲自阅读的Newsletter，是那种真实、脆弱、能引发情感共鸣的个人随笔。如果只是新闻、建议或技巧，我宁愿让Agent去读，然后再向AI提问追问细节。\"\n<br>— <a href=\"https://x.com/petergyang/status/2127235086038995064\" data-handle=\"petergyang\">@petergyang</a>\n</blockquote>\n\n<p>两人的观点指向同一个结论：在AI能够高效处理信息的时代，<strong>人类最不可替代的，是真实的判断力、情感连接，以及分配注意力的智慧</strong>。这或许才是\"扩展智能\"最核心的人类部分。</p>\n\n<hr>\n\n<p><em>今日digest由编辑整理自公开推文与播客内容。如有疏漏，欢迎来信探讨。</em></p>"
+}
