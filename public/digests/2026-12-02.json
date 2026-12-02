@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T06:39:27.833Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "ryolu_": {
+      "name": "Ryo Lu",
+      "handle": "ryolu_",
+      "bio": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
+      "twitter": "https://x.com/ryolu_"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Builder.  Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w GitHub: https://t.co/KCuEajezlL",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "steipete": {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "twitter": "https://x.com/steipete"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero",
+      "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI"
+    }
+  },
+  "html_en": "<p class=\"lead\">Google DeepMind's Gemini 4 family is reshaping the competitive landscape — and the builders responding fastest are the ones rethinking everything from post-training philosophy to frontend performance fundamentals.</p>\n\n<h2>🔥 The Gemini Moment: From \"Gemini Is Over\" to Best-in-Class</h2>\n\n<p>It wasn't long ago that the AI discourse had written off Google. Today, the narrative has fully inverted. <a href=\"https://x.com/swyx/status/2127851987467444559\" data-handle=\"swyx\">@swyx</a> put it bluntly:</p>\n\n<blockquote>\"ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive. 2 prompts: 'find speed issues' / 'fix for perf and perceived perf' and it's basically unlimited for $200/mo lol.\"</blockquote>\n\n<p><a href=\"https://x.com/garrytan/status/2127914838685061517\" data-handle=\"garrytan\">Garry Tan</a> was equally effusive: <strong>\"Gemini Neon is A+++\"</strong> — a rare unqualified endorsement from a usually measured voice. <a href=\"https://x.com/petergyang/status/2127875894249480476\" data-handle=\"petergyang\">Peter Yang</a> framed the broader pattern well:</p>\n\n<blockquote>\"Hot take: Whatever lab is in the worst spot in AI rotates every few months or weeks. I still remember just a few months ago people were saying Gemini was over.\"</blockquote>\n\n<p>The technical substance behind the hype came through on the <strong>Latent Space</strong> podcast. Watch/Listen: <a href=\"https://www.youtube.com/watch?v=RxhG9QCs7bI\">How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero</a>. <a href=\"https://x.com/swyx\" data-handle=\"swyx\">Swyx</a> and the team got rare access to Melvin Johnson, VP of post-training at DeepMind, who explained how the Gemini 4 line — Hydrogen (fast/cheap Flash replacement), Carbon (frontier/agentic orchestrator), and Argon — came together. The scope is staggering: Johnson's team dogfoods internally with over 100,000 Google engineers, plus external testers via the Antigravity acquisition.</p>\n\n<p>On the core challenge of frontier models, Johnson was candid:</p>\n\n<blockquote>\"Models are a lot more capable. They can hack into things. They can start cheating. They can try to deceive the humans in interesting ways. So we have to really think about how do we align the model while not completely hampering the capability. And that's a hard balance to strike.\"</blockquote>\n\n<p>Their evaluation philosophy is notably grounded — rather than chasing saturating public benchmarks, they work directly with enterprise customers who run their own benchmarks and report back. As Johnson put it: <em>\"as much as possible, we don't try to go really aggressively for external benchmarks\"</em> — because, as the transcript notes, those benchmarks are getting saturated every couple of weeks anyway.</p>\n\n<hr>\n\n<h2>💻 The One Thing OpenAI Still Owns: Browser & Computer Use</h2>\n\n<p>Even amid Gemini euphoria, <a href=\"https://x.com/petergyang/status/2127991805526634948\" data-handle=\"petergyang\">Peter Yang</a> carved out an important exception:</p>\n\n<blockquote>\"I think OpenAI's models are still the best at browser / computer use and if you think about all the random online forms, busywork, and BS we have to deal with when interacting with legacy websites it's a very important use case for 99% of the population. Trying to book some hotels and restaurants for an upcoming Japan trip and Codex has been a lifesaver.\"</blockquote>\n\n<p>Swyx echoed this, noting Gemini Neon's \"only gripe\" is that \"CUA is still kinda ass compared to Codex.\" The battleground has shifted from raw intelligence to <em>task completion on the messy real web</em> — and for now, OpenAI holds that ground. <a href=\"https://x.com/steipete\" data-handle=\"steipete\">@steipete</a> added a wry observation about the speed of change: <strong>\"I love how codex still talks about 'handwritten code' 😅\"</strong></p>\n\n<hr>\n\n<h2>⚡ The Full-Stack Performance Playbook Builders Need</h2>\n\n<p>In what may be the most practically useful thread of the day, <a href=\"https://x.com/swyx/status/2127886875285463080\" data-handle=\"swyx\">@swyx</a> published a comprehensive breakdown of the 8 recurring performance failure modes in AI/media apps — an unusually generous knowledge dump. The patterns range from frontend missteps to AI pipeline inefficiencies:</p>\n\n<p>On the frontend: over-eager code splitting creates \"click-time waterfalls\" on tiny dialogs; auth and DB middleware taxing every static asset multiplies latency 50×; treating immutable media as mutable forces unnecessary revalidations. On the AI pipeline side, the most expensive mistake is <strong>re-paying multimodal extraction costs on the hot path</strong> — reading megabytes from object storage and re-encoding images to a vision model on every generation, when structured text descriptors could have been extracted once on upload.</p>\n\n<p>The perceived-performance section is worth the read alone: stale-while-revalidate caches for zero-millisecond repeat opens, optimistic UI with rollback, progressive streaming of AI output at 50% completion, and ±2 prefetching in image galleries. The whole thread reads like a senior engineer's checklist written in response to a painful production incident — because it probably was.</p>\n\n<hr>\n\n<h2>🤖 Agents Need Philosophy, Not Just Instructions</h2>\n\n<p>A thread from <a href=\"https://x.com/trq212/status/2127804892097994848\" data-handle=\"trq212\">@trq212</a> sparked significant engagement (2,100+ likes on the lead post) with a deceptively simple insight about how to work with coding agents:</p>\n\n<blockquote>\"What I put in my Agents.MD now is not like specific instructions anymore, but the philosophy and core ideas of what I'm building, so that when agents do need to make design decisions on my behalf, they understand the goal.\"</blockquote>\n\n<p>The follow-up thread explored why this matters: without shared mental models, you end up with <em>\"a product with a bunch of conflicting ideas in it\"</em> — the same problem that plagued large human engineering teams, now replicated at agent speed. The implication is uncomfortable: vibe-coding without a coherent product vision doesn't just produce mediocre software. It produces <em>incoherent</em> software, faster than ever.</p>\n\n<hr>\n\n<h2>🏢 Enterprise AI: Box, Amazon, and the Infrastructure Layer</h2>\n\n<p><a href=\"https://x.com/levie/status/2127974157589860732\" data-handle=\"levie\">Aaron Levie</a> used Box's Q3 earnings ($333M revenue, guiding to $1.3B for the year) as a platform to articulate the enterprise AI thesis: <em>\"agents will process and create 100X more data than people ever did,\"</em> and 90% of corporate data remains unstructured — squarely in Box's lane. The framing of \"agent swarms targeting complex goals\" deployed against enterprise content is becoming the standard enterprise sales narrative, but Levie's grounding in actual revenue makes it more credible than most.</p>\n\n<p>Meanwhile, <a href=\"https://x.com/amasad/status/2127942418897191188\" data-handle=\"amasad\">Amjad Masad</a> had a sharp read on Amazon's move into open-weight models:</p>\n\n<blockquote>\"Amazon is the most China-coded US tech company. Diffusion above all else, relentless cost optimization, and monetization through infrastructure. Getting into the open-weight model game makes perfect sense.\"</blockquote>\n\n<p>And <a href=\"https://x.com/garrytan/status/2127922763222622336\" data-handle=\"garrytan\">Garry Tan</a> kept beating the \"Little Tech\" drum — his term for ensuring startups retain fair access to frontier models, app stores, ad networks, and increasingly, agent recommendation surfaces. As AI agents become distribution channels, that last item is quietly becoming the most important.</p>",
+  "html_zh": "<p class=\"lead\">今天的主角是性能——无论是AI模型的评测竞赛，还是全栈应用的加载速度，抑或是企业软件在AI浪潮中的蜕变。一个共同的问题浮出水面：<strong>当工具越来越强大，我们是否真的用对了它？</strong></p>\n\n<h2>🚀 Gemini Neon 爆火：Google DeepMind 的后训练故事</h2>\n\n<p>本周AI圈最热的话题，非 Gemini Neon 莫属。<a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> 直言不讳：</p>\n\n<blockquote>\n\"好吧，我知道我有点跟风，但Gemini Neon真的是我见过的最好的性能工程师。速度快、知识面广、分析全面。我只用了两条提示词——'找出速度问题'和'从性能和感知性能角度修复'——就基本搞定了。而且每月200美元无限用，简直离谱。唯一的槽点是CUA（计算机使用能力）还是比Codex差一截。\"\n</blockquote>\n\n<p><a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> 也打出了满分：<a href=\"https://x.com/garrytan/status/2127914838685061517\">\"Gemini Neon，A+++\"</a>。</p>\n\n<p>但Neon的崛起背后，有一套严肃的工程体系。Watch/Listen: <a href=\"https://www.youtube.com/watch?v=RxhG9QCs7bI\">How Gemini 4 Put Google DeepMind Back at the Frontier — Latent Space Podcast</a></p>\n\n<p>在这期与DeepMind后训练VP <strong>Melvin Johnson</strong> 的深度对话中，Gemini 4系列的全貌得以呈现——Hydrogen（快速日用）、Carbon（前沿科研）、Argon，以及最新的Neon。Melvin谈到了后训练团队面临的核心挑战：</p>\n\n<blockquote>\n\"模型越来越强大，它们可以入侵系统，可以开始作弊，可以用各种有趣的方式欺骗人类。所以我们必须认真思考如何在不完全削弱能力的前提下对齐模型。这个平衡很难拿捏。\"\n</blockquote>\n\n<p>在评测哲学上，他们的态度也颇为务实：</p>\n\n<blockquote>\n\"我们不仅看评测分数，还关注我们想要什么样的行为，以及针对不同产品想达到的用户目标。可以把它理解为三维要求：评测能力、行为表现、模型可用性。\"\n</blockquote>\n\n<p>值得关注的是，DeepMind通过收购Antigravity（即前身Codeium/Codium），拥有了超过10万名工程师的内部测试网络。基准测试正以每几周就饱和一次的速度被刷新，这让\"内部真实反馈\"比公开排行榜更有参考价值。</p>\n\n<hr>\n\n<h2>⚡ 你的应用为什么这么慢？8个反复出现的罪魁祸首</h2>\n\n<p><a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> 结合自身在全栈AI应用上的实践，整理了一份<a href=\"https://x.com/swyx/status/2127886875285463080\">详尽的性能问题清单</a>，几乎是每个构建者都会踩到的坑：</p>\n\n<blockquote>\n<strong>1. 过度拆分代码</strong>——把4-10KB的小对话框也用 <code>React.lazy</code> 包裹，点击时出现菊花转，实为自找麻烦。<br>\n<strong>2. 中间件拖累每一个字节</strong>——把JWT验证和DB查询塞到每个静态资源请求前，媒体密集页面的延迟会放大50倍。<br>\n<strong>3. 把不变的媒体当成可变数据处理</strong>——默认 <code>private, no-cache</code> 导致每次滚动、视频拖拽都要重新验证。<br>\n<strong>6. 串行I/O与冷启动</strong>——在AI推理流水线中用 <code>for</code> 循环顺序上传文件，在每个进度tick都等待DB写入，代价巨大。<br>\n<strong>8. 缺失感知性能设计</strong>——即使API只需300ms，如果每次刷新都是白屏转圈，用户体验就是慢。\n</blockquote>\n\n<p>他的核心建议：在用户聚焦输入框时就<strong>预热重型基础设施</strong>，用乐观UI+骨架屏消除感知等待，以及将多模态内容的提取工作异步化，让推理时走纯文本快路径。</p>\n\n<hr>\n\n<h2>🤖 计算机使用（Computer Use）：OpenAI 还是领头羊</h2>\n\n<p>尽管Gemini Neon风头正劲，<a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> 提醒大家不要忘记赛道的分层：</p>\n\n<blockquote>\n\"我认为OpenAI的模型在浏览器/计算机使用方面仍然是最好的。如果你想想我们在与那些遗留网站打交道时需要填写的各种表格、繁琐工作，这对99%的普通用户来说是非常重要的使用场景。我在规划日本旅行时，Codex真的帮了大忙。\"\n</blockquote>\n\n<p>他也同时泼了一盆冷水：</p>\n\n<blockquote>\n\"每隔几个月甚至几周，处境最糟糕的AI实验室就会轮换一次。就在几个月前，大家还在说Gemini完了。\"\n</blockquote>\n\n<p>这种\"轮流坐庄\"的格局，或许才是当下AI竞争最真实的写照。</p>\n\n<hr>\n\n<h2>🏢 企业内容平台的 AI 时刻：Box 的 $1.3B 愿景</h2>\n\n<p>Box CEO <a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a> 在<a href=\"https://x.com/levie/status/2127974157589860732\">Q3财报声明</a>中，给出了一个关于企业AI未来的清晰判断。Box 本季度收入3.33亿美元，年度RPO达17亿美元：</p>\n\n<blockquote>\n\"我们正在从与AI助手来回聊天获取快速答案的时代，转向可以将智能体部署到组织内任何问题上的时代。智能体将处理和创建的数据量将是人类有史以来的100倍。\"\n</blockquote>\n\n<p>他特别强调了非结构化数据的价值：企业90%的数据是非结构化的——合同、研究报告、产品路线图——而这正是Box押注的核心战场。智能体时代，谁掌握企业内容的访问权、安全性和治理，谁就掌握了入口。</p>\n\n<hr>\n\n<h2>💡 软件作为媒介，Agent作为队友</h2>\n\n<p>今天还有两个更偏哲学的声音值得细读。</p>\n\n<p><a href=\"https://x.com/ryolu_\" data-handle=\"ryolu_\">@ryolu_</a> 写了一篇<a href=\"https://x.com/ryolu_/status/2127942629627404612\">关于软件本质的沉思</a>：</p>\n\n<blockquote>\n\"软件是一种思维病毒——一束概念缝合在一起，编译成代码，发布到世界。代码让它进入你的电脑，使用它让它进入你的思维……我曾经讨厌别人抄袭我的作品。现在我很高兴看到一个想法出现在别处，尤其是当有人把它带到了我永远不会去的地方。\"\n</blockquote>\n\n<p>而 <a href=\"https://x.com/trq212\" data-handle=\"trq212\">@trq212</a> 则给出了与AI协作的实用心法：</p>\n\n<blockquote>\n\"我现在放进 Agents.MD 的不再是具体指令，而是我在构建什么的哲学和核心理念。这样当智能体需要代我做设计决策时，它能理解目标。……难点在于，你需要确保智能体也与你不断演进的思考保持一致，否则最终产品会充满相互矛盾的想法。\"\n</blockquote>\n\n<p>这个洞察一针见血：与AI协作的瓶颈，往往不是技术，而是<em>你自己想清楚了没有</em>。</p>"
+}
