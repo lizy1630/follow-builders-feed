@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T06:41:17.053Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "joshwoodward": {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "twitter": "https://x.com/joshwoodward"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Builder.  Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w GitHub: https://t.co/KCuEajezlL",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "steipete": {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "twitter": "https://x.com/steipete"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "sama": {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "twitter": "https://x.com/sama"
+    },
+    "claudeai": {
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "twitter": "https://x.com/claudeai"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: 🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "url": "https://www.youtube.com/watch?v=lOqm7UGEbwo"
+    }
+  },
+  "html_en": "<p class=\"lead\">AI assistants are going global and going on-premises at once — and the builders shipping them are increasingly wrestling with what it means to make powerful tools that actually <em>work</em>, rather than just predict.</p>\n\n<h2>ChatGPT's \"Dots\" Moment: OpenAI's Ambient Assistant Goes Wide</h2>\n\n<p>The biggest product news of the day arrived from <a href=\"https://x.com/sama\" data-handle=\"sama\">Sam Altman</a>, who announced that Dot — OpenAI's proactive, ambient agent — is now rolling out to Plus subscribers and to users across the European Union:</p>\n\n<blockquote>\n\"Dots come to Plus today! And the EU. Also a redesign of the ChatGPT app I like much better.\" — <a href=\"https://x.com/sama/status/2128248766792618217\" data-handle=\"sama\">@sama</a>\n</blockquote>\n\n<p>The EU expansion is notable. Anthropic's <a href=\"https://x.com/thsottiaux\" data-handle=\"thsottiaux\">@thsottiaux</a> lit up X with a pointed message to regulators:</p>\n\n<blockquote>\n\"Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).\" — <a href=\"https://x.com/thsottiaux/status/2128180097371021400\" data-handle=\"thsottiaux\">@thsottiaux</a>\n</blockquote>\n\n<p>Meanwhile, Google's <a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a> was evangelizing the same shift in mental model — from Q&A tool to background assistant — at an even larger scale:</p>\n\n<blockquote>\n\"New in Gemini: You can now give tasks to Gemini in 184 more countries for free! Most people still treat AI like a Q&A machine. Over the last couple of weeks, lots of people on @geminiapp have started learning a new habit. You can hand off tasks to Gemini, and it works as your personal assistant to save you time and money in the background.\" — <a href=\"https://x.com/joshwoodward/status/2128229982975689048\" data-handle=\"joshwoodward\">@joshwoodward</a>\n</blockquote>\n\n<p>Europe expansion is next for Gemini's async task features too, Woodward confirmed. The race to become the world's default ambient agent is very much on.</p>\n\n<hr>\n\n<h2>Building Products on Quicksand: OpenAI's Codex Team Confronts the Model Treadmill</h2>\n\n<p>What does it feel like to build a product when the underlying model might invalidate your design choices every few months? <a href=\"https://x.com/danshipper\" data-handle=\"danshipper\">Dan Shipper</a> sat down with Andrew Ambrosino, who helped build the Codex app inside OpenAI, for a sharp conversation at Every's <em>Thesis: 2027</em> conference. The tension Ambrosino describes is one every AI product team is quietly living through:</p>\n\n<blockquote>\n\"Because the next model can make a polished feature obsolete, Andrew says you have to hold everything loosely. Now, he says, they're 'teetering on the edge of needing to delete some stuff.'\" — <a href=\"https://x.com/danshipper/status/2128176755274113260\" data-handle=\"danshipper\">@danshipper</a>\n</blockquote>\n\n<p>Features like \"plan mode\" and \"goal mode,\" Ambrosino explained, exist to paper over gaps in what the model can do — gaps that newer models simply won't have. The skeuomorphic design of Dot (the ambient agent that acts like a coworker rather than a blank text box) is deliberate: it makes something genuinely new feel psychologically familiar. The goal now is ruthless simplicity — every click under 100 milliseconds, toggles out of the way.</p>\n\n<p>Listen/Watch: <a href=\"https://x.com/danshipper/status/2128176755274113260\">The Every Podcast — Andrew Ambrosino on building Codex</a></p>\n\n<hr>\n\n<h2>Claude Goes On-Premises — and Into the Lab</h2>\n\n<p>Anthropic made two significant infrastructure moves. First, Claude is now available on-premises through AWS AI Factories:</p>\n\n<blockquote>\n\"Organizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure.\" — <a href=\"https://x.com/claudeai/status/2128280613883162826\" data-handle=\"claudeai\">@claudeai</a>\n</blockquote>\n\n<p>For regulated industries — finance, healthcare, government — this is the unlock. The second move was more quietly powerful: a look inside Sydney's <a href=\"https://x.com/garvaninstitute\" data-handle=\"garvaninstitute\">Garvan Institute</a>, where scientists are using Claude to accelerate disease research and drug development. These aren't demos. They're early signals of what scientific AI deployment at scale actually looks like.</p>\n\n<hr>\n\n<h2>RSI, Safety, and the Competitive Flywheel</h2>\n\n<p>A policy thread worth following: a proposal circulating in AI safety circles would tie recursive self-improvement (RSI) capabilities to public deployment milestones — essentially requiring labs to release publicly before using more powerful internal models. <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> of Replit called it elegant:</p>\n\n<blockquote>\n\"The best AI safety proposals are ones that harness the competitive dynamics of the industry rather than fight them. Tying RSI to public deployment is an elegant example of this.\" — <a href=\"https://x.com/amasad/status/2128279527873028432\" data-handle=\"amasad\">@amasad</a>\n</blockquote>\n\n<p><a href=\"https://x.com/trq212\" data-handle=\"trq212\">@trq212</a> added nuance from the fairness angle:</p>\n\n<blockquote>\n\"Having internal models that are more powerful than public ones has always felt against the spirit of fairness and abundance — though there are still tricky questions to work out with pricing and classifiers.\" — <a href=\"https://x.com/trq212/status/2128294166715380114\" data-handle=\"trq212\">@trq212</a>\n</blockquote>\n\n<p><a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> was more skeptical, flagging that the proposal doesn't fully grapple with labs running \"frontier models unavailable to the public that are several generations farther along.\" The debate is young — but it's one of the more structurally interesting safety conversations to emerge in months.</p>\n\n<hr>\n\n<h2>Biology Is Harder Than Thought — and AI Might Crack the Method Before the Science</h2>\n\n<p>The most intellectually rich content of the day came from the Latent Space podcast, featuring <strong>Sri Kosuri</strong>, co-founder and CEO of <strong>Octant Bio</strong>, whose first drug is now in clinical trials. His central provocation: AI may master the scientific method — hypothesis, experiment, iteration — long before it truly understands biology itself.</p>\n\n<blockquote>\n\"It might be the case in a weird way that LLMs and AI are actually just gonna be much better at the scientific method, which is like kind of human thought written down, than it is going to be at understanding biology.\" — Sri Kosuri, Latent Space podcast\n</blockquote>\n\n<p>His critique of the data-collection mania in bio-AI is bracing. He invokes Lewis Carroll's map the size of the country — a perfect model that blocks out the sun and helps no one — as a metaphor for biology datasets that predict everything and explain nothing:</p>\n\n<blockquote>\n\"Imagine you had an oracle that did exactly what you say it will do — it'll predict gene expression of any arbitrary cell type to any arbitrary perturbation. What does that change? And I usually don't get a good answer to that.\" — Sri Kosuri\n</blockquote>\n\n<p>His solution: the people who produce data should build the models. Not hand it over the wall. The subtlety of experimental design is lost the moment the two disciplines stop talking — and in biology, that subtlety is everything.</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/watch?v=lOqm7UGEbwo\">Latent Space — Why LLMs May Get the Scientific Method Before They Get Biology (Sri Kosuri, Octant)</a></p>",
+  "html_zh": "<p class=\"lead\">今天的AI圈有两条主线交织在一起：一边是产品铺开的速度令人咋舌——ChatGPT、Gemini、Claude同日出招；另一边，关于AI安全与科学发现的深层辩论，正在悄悄重塑我们对这项技术边界的认知。</p>\n\n<h2>🔵 Dots来了：OpenAI、Google、Anthropic同日出手</h2>\n\n<p>如果说今天有一个词能概括AI产品界的气氛，那就是\"铺量\"。三家头部公司在同一个新闻周期内各自亮剑，竞争烈度可见一斑。</p>\n\n<p>最受关注的是OpenAI。<a href=\"https://x.com/sama/status/2128248766792618217\" data-handle=\"sama\">Sam Altman</a> 宣布：</p>\n\n<blockquote>Dots今天向Plus用户开放，同时覆盖欧盟。另外，ChatGPT应用也进行了重新设计，我个人很喜欢这个新版本。</blockquote>\n\n<p>这一消息由Anthropic工程师 <a href=\"https://x.com/thsottiaux/status/2128180097371021400\" data-handle=\"thsottiaux\">@thsottiaux</a> 以一种轻松的方式宣告欧洲用户：</p>\n\n<blockquote>亲爱的欧盟，你们现在有Dots了。亲爱的Plus用户，你们也有了，而且包含在套餐里！给它一个难题，或者不难的也行。</blockquote>\n\n<p>Google则在扩张速度上更为激进。<a href=\"https://x.com/joshwoodward/status/2128229982975689048\" data-handle=\"joshwoodward\">Josh Woodward</a> 透露，Gemini的任务委托功能已从6个国家/地区扩展至184个，仅用了15天：</p>\n\n<blockquote>大多数人仍然把AI当作问答机器来用。过去几周，很多人在Gemini上开始养成一个新习惯——你可以把任务交给Gemini，让它作为你的私人助理在后台帮你省时省钱。</blockquote>\n\n<p>Anthropic同样不甘落后，宣布 <a href=\"https://x.com/claudeai/status/2128280613883162826\" data-handle=\"claudeai\">Claude现已通过AWS AI Factories在批准地区支持本地部署</a>，让企业可以在自己的数据中心运行模型，提示词和输出内容完全不离开本地。</p>\n\n<hr>\n\n<h2>🛡️ RSI与公开部署挂钩：一个\"优雅\"的安全提案</h2>\n\n<p>本周AI安全圈最有意思的讨论，来自一个将竞争机制与安全激励绑定的提案。<a href=\"https://x.com/amasad/status/2128279527873028432\" data-handle=\"amasad\">Amasad</a> 写道：</p>\n\n<blockquote>最好的AI安全提案，是那些能够驾驭行业竞争动态、而非对抗它的方案。将递归自我改进（RSI）与公开部署挂钩，就是一个优雅的例子。</blockquote>\n\n<p><a href=\"https://x.com/trq212/status/2128294166715380114\" data-handle=\"trq212\">@trq212</a> 对此表示认同，并补充了一层更深的反思：</p>\n\n<blockquote>这个想法不错。除了RSI节奏上的好处，让内部模型比公开版本强出好几代，本来就有悖于公平与普惠的精神。当然，定价和分类器的问题还需要厘清。</blockquote>\n\n<p><a href=\"https://x.com/garrytan/status/2128295393352200618\" data-handle=\"garrytan\">Garry Tan</a> 则直接点出了这一问题的现实：用Codex或其他代码框架，配合那些比公众版本领先好几代的前沿内部模型——这种不对称，才是真正需要面对的张力所在。</p>\n\n<hr>\n\n<h2>🧬 LLM与生物学：科学方法或许比生物本身更容易被掌握</h2>\n\n<p>本期最值得深读的内容，来自 Latent Space 播客对 Octant Bio 联合创始人 Sri Kosuri 的访谈。Watch/Listen: <a href=\"https://www.youtube.com/watch?v=lOqm7UGEbwo\">Why LLMs May Get the Scientific Method Before They Get Biology</a></p>\n\n<p>Kosuri 提出了一个反直觉但极具说服力的论断：</p>\n\n<blockquote>药物研发之所以失败，不是因为人们愚蠢，而是因为我们拥有的模型太差了。如果生物学比人类思维本身更复杂，那么一个奇怪的可能性就出现了——LLM和AI或许更擅长掌握科学方法（某种意义上是人类思维的书面化），而不是真正理解生物学。</blockquote>\n\n<p>他对\"数据崇拜\"的批判尤为犀利。他借用刘易斯·卡罗尔关于地图的寓言——一张和国家一样大的地图，遮住了所有阳光，农民抱怨，最终无人使用——来反问那些大规模生物数据项目的建设者：</p>\n\n<blockquote>想象你有一个神谕，能预测任意细胞类型在任意扰动下的基因表达。那又能改变什么？我通常得不到一个好的回答。</blockquote>\n\n<p>这个问题同样适用于AI领域的每一个数据飞轮叙事。</p>\n\n<hr>\n\n<h2>🛠️ 开发者工具：Vercel、Next.js 和 MCP 的新动向</h2>\n\n<p><a href=\"https://x.com/rauchg/status/2128193805446746423\" data-handle=\"rauchg\">Guillermo Rauch</a> 宣布 Vercel MCP 现已支持 AI Gateway MCP 工具（如 <code>generate_ai_gateway_text</code> 和 <code>generate_ai_gateway_decision</code>），让连接了 MCP 的编码 Agent 也能直接生成图像。他描绘了一个颇具野心的未来：</p>\n\n<blockquote>想象一下，一旦 MCP Events 被广泛部署，获得图像/视频生成的回调、调度批量AI推理……这会变得多么强大。</blockquote>\n\n<p>同时，Next.js 也在实验性地引入原生 Go 路由支持，编译器速度也得到了显著提升。</p>\n\n<hr>\n\n<h2>📦 产品哲学：OpenAI Dot 背后的\"松持\"心态</h2>\n\n<p><a href=\"https://x.com/danshipper/status/2128176755274113260\" data-handle=\"danshipper\">Dan Shipper</a> 对 OpenAI Codex 应用负责人 Andrew Ambrosino 的访谈，揭示了在模型迭代极快的环境下做产品的真实状态。</p>\n\n<p>Listen: <a href=\"https://t.co/0hbOeVNwl6\">The Every Podcast — Andrew Ambrosino on building Dot</a></p>\n\n<blockquote>因为下一个模型可能让一个精心打磨的功能变得过时，你必须对所有东西都\"松持\"。现在，他们\"正在徘徊在需要删除一些东西的边缘\"。</blockquote>\n\n<p>Plan mode、goal mode 这类功能，本质上是为了弥补模型能力的不足而存在的\"拐杖\"。当新模型不再需要这根拐杖，这些功能就成了负担。Ambrosino 目前的目标：让每次点击都在100毫秒内响应，把界面上的开关都藏起来。这或许是本周最值得所有 AI 产品经理记住的一句话。</p>"
+}
