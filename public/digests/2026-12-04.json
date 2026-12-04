@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T06:29:57.654Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "thenanyu": {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "twitter": "https://x.com/thenanyu"
+    },
+    "googlelabs": {
+      "name": "Google Labs",
+      "handle": "GoogleLabs",
+      "bio": "Google’s home for our latest AI tools and experiments.",
+      "twitter": "https://x.com/GoogleLabs"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "claudeai": {
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "twitter": "https://x.com/claudeai"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: Deep Dive on Grok Bot 1.0",
+      "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg"
+    }
+  },
+  "html_en": "<p class=\"lead\">From AI agents becoming workplace colleagues to a quiet cryptographic revolution underway across the web, today's dispatches reveal an industry simultaneously building the future of work and racing to secure it.</p>\n\n<h2>🤖 The Bot Is Now Your Coworker</h2>\n\n<p>The most compelling thread running through today's feed is the rapid maturation of AI agents into something more intimate and persistent: the digital coworker. <a href=\"https://x.com/swyx\" data-handle=\"swyx\">Swyx</a> and the <a href=\"https://www.latent.space\" data-handle=\"latentspacepod\">Latent Space</a> team dropped a deep-dive episode on Grok Bot 1.0, featuring Lauren Tan and Matt Palmer from SpaceX SI — and the numbers alone are staggering.</p>\n\n<blockquote>\"We shipped 11,000 pull requests last month. That does not mean we have 11,000 new features.\"</blockquote>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/watch?v=v5IJwVnTxzg\">Deep Dive on Grok Bot 1.0 — Latent Space</a></p>\n\n<p>The episode captures something genuinely new: not just AI that completes tasks, but bots that attend your meetings while you're away, proactively monitor your Slack threads, and negotiate pull requests directly with a colleague's bot. As Lauren Tan describes her setup:</p>\n\n<blockquote>\"I've connected GroqBot to everything — from a calendar to Google Sheets to my bank account, to X money, to X, to everything you can think of. And it's made my GroqBot so powerful at grabbing all of the context that I would otherwise have to copy-paste to my agent.\"</blockquote>\n\n<p><a href=\"https://x.com/swyx\" data-handle=\"swyx\">Swyx</a> frames this as a broader nomenclature shift worth watching — from \"agents\" to \"bots\" — capturing something subtler than branding:</p>\n\n<blockquote>\"What bots seem to represent is a more digital coworker — it's always learning, it's joining your meetings, it's being proactive. It's much more that sort of next generation of agents that originally people were trying to call different things: proactive agents, ambient agents, continual learning agents.\"</blockquote>\n\n<p>Meanwhile, <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> at Replit <a href=\"https://x.com/amasad/status/2128602747851116555\">noted</a> that users are now putting Replit Agent to work on <em>week-long</em> projects — a remarkable expansion of the trust horizon between human and machine.</p>\n\n<hr>\n\n<h2>🔐 The Quiet Cryptographic Arms Race</h2>\n\n<p>While the agent discourse dominates the conversation layer, something more structural is happening beneath it. Post-quantum cryptography moved from theoretical concern to active infrastructure deployment today, with several major platforms shipping meaningful changes.</p>\n\n<p><a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> at Vercel <a href=\"https://x.com/rauchg/status/2128619417483592118\">announced</a> a rollout of P-384 certificates on the Vercel CDN and open-sourced a tool to check your site's post-quantum readiness. His writeup frames the stakes plainly:</p>\n\n<blockquote>\"Paired with our post-quantum traffic encryption (𝚇𝟸𝟻𝟻𝟷𝟿𝙼𝙻𝙺𝙴𝙼𝟽𝟼𝟾), it's the strongest TLS setup you can ship on the open web today.\"</blockquote>\n\n<p><a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> <a href=\"https://x.com/amasad/status/2128710373033619560\">followed suit</a>, announcing post-quantum encryption by default for all Replit-hosted apps. Box CEO <a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a> <a href=\"https://x.com/levie/status/2128393047834816869\">put it simply</a>: <em>\"Every enterprise should assume this is about to be a very big deal.\"</em> The industry seems to be taking that message seriously, all at once.</p>\n\n<hr>\n\n<h2>🎮 Google Labs Ships a Game Canvas — and Resets Your Credits</h2>\n\n<p><a href=\"https://x.com/GoogleLabs\" data-handle=\"googlelabs\">Google Labs</a> <a href=\"https://x.com/GoogleLabs/status/2128554301614420249\">launched Pillowfort</a> today, an experimental game creation canvas that lets users turn sketches and ideas into playable 2D and 3D games. The community response was apparently strong enough that Google reset everyone's credits to keep the momentum going:</p>\n\n<blockquote>\"Hi! We're so excited that you've been trying Pillowfort. To inspire you to keep tinkering, we've reset your credits so you can continue building and iterating on your games.\" — <a href=\"https://x.com/GoogleLabs/status/2128643929201586491\">@GoogleLabs</a></blockquote>\n\n<p>It's a small but telling gesture — the kind of community-first move that suggests Google Labs is treating Pillowfort as a genuine creative platform, not just a capability demo.</p>\n\n<hr>\n\n<h2>📰 AI Is Eating Media — and Claude Lands on Your Wrist</h2>\n\n<p><a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> published a sharp <a href=\"https://x.com/petergyang/status/2128547882261532843\">essay on AI and media disruption</a> that deserves wider attention. His central observation:</p>\n\n<blockquote>\"Creators now need to make content for two users: The person and the AI agent. These users have fundamentally different needs. People want the TL;DR, while agents will happily read 100+ pages.\"</blockquote>\n\n<p>He's particularly pointed on the ad model: agents summarizing newsletters and podcasts on behalf of users will hollow out the sponsorship economy that sustains independent media. His prescription, citing <a href=\"https://x.com/ElenaVerna\" data-handle=\"elenaverna\">Elena Verna</a>: move content up Maslow's hierarchy — from utility to emotion and belonging. The human essay survives. The listicle doesn't.</p>\n\n<p>Speaking of Claude reaching new surfaces: <a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">Anthropic</a> <a href=\"https://x.com/claudeai/status/2128507514912407674\">launched Claude on Apple Watch</a> today — voice conversations from your wrist — alongside a <a href=\"https://x.com/claudeai/status/2128554320027066723\">Personal Finance beta</a> rolling out to 100% of Pro, Max, and Ultra US users. Claude is now, quietly, everywhere.</p>\n\n<p>Meanwhile, <a href=\"https://x.com/swyx\" data-handle=\"swyx\">Swyx</a> <a href=\"https://x.com/swyx/status/2128659841426325550\">announced that Latent Space is hiring</a> full-time reporters, producers, and researchers to cover AI startups, enterprise, and model reviews — a signal that the AI media category is professionalizing in earnest.</p>\n\n<hr>\n\n<h2>💰 Founder Honesty and the ARR Inflation Problem</h2>\n\n<p>Investor <a href=\"https://x.com/nikunj\" data-handle=\"nikunj\">Nikunj Kothari</a> posted a candid <a href=\"https://x.com/nikunj/status/2128534336895111609\">thread</a> that will resonate with anyone who has sat across the table from an overly optimistic pitch deck. The pattern he describes — ARR figures that collapse under basic due diligence — is apparently endemic enough to warrant a public call-out:</p>\n\n<blockquote>\"Founder: our ARR is xM. Me: Incredible progress. How much revenue hit the bank last month? Founder: I'll have to check but on the top of my head.. [says 1/50th of the ARR number quoted].\"</blockquote>\n\n<p>His closing note is worth internalizing for founders in any market cycle: <em>\"Capital may be abundant, but your time and your reputation are not.\"</em></p>",
+  "html_zh": "<p class=\"lead\">AI助理正在从工具演变为真正的数字同事——与此同时，后量子加密悄然成为科技基础设施的新标准线。</p>\n\n<h2>🤖 机器人同事时代：Grok Bot 1.0 与团队协作智能体的崛起</h2>\n\n<p>本周最值得细读的一期播客，来自 <a href=\"https://x.com/swyx\" data-handle=\"swyx\">swyx</a> 主持的 <strong>Latent Space</strong>。Watch/Listen: <a href=\"https://www.youtube.com/watch?v=v5IJwVnTxzg\">Deep Dive on Grok Bot 1.0</a>。嘉宾是 SpaceX SI 的 Lauren Tan 与 <a href=\"https://x.com/mattyp\" data-handle=\"mattyp\">Matt Palmer</a>，话题核心只有一个：当团队里的每个人都拥有自己的 AI 机器人，协作会变成什么样？</p>\n\n<p>答案既令人兴奋，又略显混乱。Lauren 描述了一个她亲历的场景——</p>\n\n<blockquote>「我叫我的 bot 去和 Ian 的 bot 聊，搞清楚那个改动，然后带着 PR 回来找我们。」</blockquote>\n\n<p>这不是科幻小说，而是 2025 年的日常工作流。Grok Bot 1.0 本次更新打包了多人协作、主动式队友、更强的 computer use 能力以及更多生产级功能。团队上月产出了 11,000 个 pull request，但正如 Lauren 坦言：</p>\n\n<blockquote>「11,000 个 PR，不代表我们有 11,000 个新功能。」</blockquote>\n\n<p>节目中 swyx 提出了一个值得关注的术语演变：业界正在从\"agents\"（智能体）转向\"bots\"（机器人）——后者暗示的是一个<strong>始终在线、持续学习、主动参与</strong>的数字同事，而不仅仅是一个执行任务的程序。Cognition 收购 Poke.com 并将其改造为 Devin Bots，也印证了这一趋势。Lauren 给出了成为高阶用户的核心建议：</p>\n\n<blockquote>「诀窍在于连接一切——日历、Google Sheets、银行账户、X……把所有上下文都接进来，让 bot 主动帮你抓取，而不是你自己粘贴。」</blockquote>\n\n<hr>\n\n<h2>🔐 后量子加密：从\"未来议题\"到\"今天就该做\"</h2>\n\n<p>如果说今天有一个技术话题在科技圈引发了集体焦虑，那就是后量子加密（Post-Quantum Cryptography）。<a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> 率先发布了一篇\"密码学末日\"生存指南，并开源了工具 <a href=\"https://pqcheck.dev\">pqcheck.dev</a> 供开发者自测网站的后量子就绪程度：</p>\n\n<blockquote>「我们正在 Vercel CDN 上测试 P-384 证书的灰度发布。vercel.com 现在在后量子就绪评分上获得了 96/100——这是当前开放网络上你能做到的最高水平。」</blockquote>\n\n<p><a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> 宣布 Replit 托管的所有应用默认启用后量子加密。<a href=\"https://x.com/levie\" data-handle=\"levie\">Box CEO Aaron Levie</a> 也明确表态：</p>\n\n<blockquote>「每一家企业都应该把这件事当作即将到来的大事。是时候迁移到后量子了。」</blockquote>\n\n<p>目前真正的\"原生后量子证书\"（如 Merkle Tree Certificates）预计 2027 年才会被浏览器和 CA 机构支持——但窗口期正在缩短，现在开始准备的理由已经足够充分。</p>\n\n<hr>\n\n<h2>🎮 Google Pillowfort：AI 游戏创作实验进入公测</h2>\n\n<p><a href=\"https://x.com/GoogleLabs\" data-handle=\"googlelabs\">Google Labs</a> 推出了新实验产品 <strong>Pillowfort</strong>——一个面向游戏创作者的 AI 画布，支持将草图或创意直接转化为可玩的 2D/3D 游戏，并支持他人 remix。发布推文迅速获得超过 6000 个点赞，官方还发起了\"假日混乱\"主题游戏创作挑战：</p>\n\n<blockquote>「我们想玩你们做的游戏！在回复里丢下你的 Pillowfort 链接，我们会尽量每个都试玩，并给优秀作品打 call——有些可能还会进入我们的展示专区。」</blockquote>\n\n<p>值得一提的是，Google Labs 还为早期用户重置了积分，鼓励持续迭代——这种低门槛、高互动的产品测试策略，越来越像游戏公司的运营打法。</p>\n\n<hr>\n\n<h2>📉 AI媒体、创作者经济与一份令人意外的 Ramp 榜单</h2>\n\n<p><a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> 发表了一篇关于 AI 如何重塑媒体行业的深度文章。他的核心论点：创作者现在面对的是两种截然不同的用户。</p>\n\n<blockquote>「创作者现在需要为两类用户制作内容：人类和 AI 智能体。这两类用户有根本不同的需求。人类想要 TL;DR，而智能体会乐于阅读 100 多页内容。」</blockquote>\n\n<p>他还指出，付费订阅的天花板正在降低，因为读者流失率高，而智能体越来越多地代替用户消费内容，广告和赞助模式面临结构性威胁。他引用了朋友 Elena Verna 的建议：<strong>内容需要向\"情感与归属感\"攀升</strong>，而不只是提供信息价值。</p>\n\n<p>与此同时，Ramp 发布的企业软件增长榜单引发了一个小小的惊喜——<a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> 注意到：</p>\n\n<blockquote>「Ramp 榜单上最让我意外的是：OpenAI 在增长速度上落后 Anthropic 整整 12 名。」</blockquote>\n\n<p>在同一份榜单上，Railway 以 4% 的企业渗透率出现，让 <a href=\"https://x.com/nikunj\" data-handle=\"nikunj\">Nikunj Kothari</a> 感叹不已。</p>\n\n<hr>\n\n<h2>💰 创业诚信课：当\"ARR\"开始变成一门艺术</h2>\n\n<p>今日最接地气的一条帖子，来自投资人 <a href=\"https://x.com/nikunj\" data-handle=\"nikunj\">Nikunj</a>，他分享了自己在尽调中反复遭遇的\"创始人算术\"现象：</p>\n\n<blockquote>「创始人：我们的 ARR 是 X 百万。<br>我：上个月实际进账多少？<br>创始人：让我查一下……大概是 ARR 的五十分之一。<br>我：那能跟我解释一下这个数字是怎么算出来的吗？<br>创始人：……（沉默）」</blockquote>\n\n<p>他的结论言简意赅：「资本可以充裕，但你的时间和声誉不可以。有选择的话，我永远走正道。」在估值泡沫与 AI 叙事溢价并存的当下，这句话值得每一位创始人贴在显示器上。</p>\n\n<p>最后，<a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">Claude</a> 今日低调完成了两件产品更新：个人财务功能向全美 Pro/Max/Ultra 用户开放 Beta，以及——Claude 现已登陆 Apple Watch，支持从手腕直接开启语音对话。</p>"
+}
