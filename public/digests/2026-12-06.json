@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T06:28:02.738Z",
+  "builders": {
+    "joshwoodward": {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "twitter": "https://x.com/joshwoodward"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "amandaaskell": {
+      "name": "Amanda Askell",
+      "handle": "AmandaAskell",
+      "bio": "Philosopher & ethicist trying to make AI be good @AnthropicAI.\nPersonal account. All opinions come from my training data.",
+      "twitter": "https://x.com/AmandaAskell"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "steipete": {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "twitter": "https://x.com/steipete"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "sama": {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "twitter": "https://x.com/sama"
+    },
+    "ai-&-i-by-every": {
+      "name": "AI & I by Every",
+      "handle": "ai-&-i-by-every",
+      "bio": "Podcast: Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+      "url": "https://www.youtube.com/watch?v=8EVMh017XPk"
+    }
+  },
+  "html_en": "<p class=\"lead\">The gap between AI's raw capability and the discipline required to wield it well is this week's defining tension — from Basecamp's product philosophy to the Gemini app's codebase overhaul, the builders who are winning are the ones editing hardest.</p>\n\n<h2>The Artisan's Dilemma: Basecamp Finds Its AI Footing</h2>\n\n<p>A year ago, <a href=\"https://x.com/jasonfried\" data-handle=\"jasonfried\">Jason Fried</a>'s partner DHH was telling anyone who'd listen that AI coding made him feel like \"competence leaking out of my fingers.\" Today, Basecamp has rewritten the entire backend of Hay — their email app — in a matter of weeks. The turnaround is the subject of a fascinating new episode of the <em>AI & I</em> podcast.</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/watch?v=8EVMh017XPk\">Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried — AI & I by Every</a></p>\n\n<blockquote>\"The technology has obviously changed. Things have gotten considerably better. Opus 5.5, I think, became... so good at what it does that it just became so obvious that, hey, there's a new tool in the toolbox here, and it might replace a bunch of other tools.\" — Jason Fried</blockquote>\n\n<p>For Fried personally, the shift is almost nostalgic — a return to his 1990s roots of building things with his own hands, except now the medium is English rather than HTML.</p>\n\n<blockquote>\"It's particularly exciting for me now that I can get back into actually building things myself again, like I did 30 years ago almost... The skills now are English and understanding what I want and having a vision for something.\" — Jason Fried</blockquote>\n\n<p>But the more interesting question the podcast surfaces is what happens to <em>product craft</em> when anyone can generate anything overnight. Fried's warning: without ruthless editing, AI-assisted products sprawl into something lifeless.</p>\n\n<blockquote>\"You almost get suburban sprawl in your product... A great product is like a city — there's lots of diversity, lots of different things, but it all feels alive and goes together. You need ruthless editing in a world where anyone can generate anything.\" — Jason Fried</blockquote>\n\n<p>Basecamp is now leaning into a \"demo culture\" — build it fast, feel it, then decide — while tightening the gatekeeping on what actually ships. The irony is rich: AI makes creation nearly free, which makes curation more valuable than ever.</p>\n\n<hr>\n\n<h2>Less Code, Better Product: Gemini's 90% Reduction</h2>\n\n<p>The same principle — discipline over abundance — showed up in a striking engineering post from <a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a> at Google.</p>\n\n<blockquote>\"Over time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board.\" — <a href=\"https://x.com/joshwoodward/status/2129386299610267982\">@joshwoodward</a></blockquote>\n\n<p>The result: faster message loading, smoother animations, better layout precision. Woodward says multiple similar rewrites are underway across the app. The lesson isn't just technical — it's a reminder that AI tools are as useful for <em>subtraction</em> as for addition, and that the real unlock is arming strong engineers with better models, not replacing engineering judgment altogether.</p>\n\n<hr>\n\n<h2>The Bitter Lesson, Applied</h2>\n\n<p>Meanwhile, <a href=\"https://x.com/steipete\" data-handle=\"steipete\">Peter Steinberger</a> captured something quietly significant in a single tweet:</p>\n\n<blockquote>\"Bitter lesson strikes again. Latest gen models don't need my CLIs anymore, they just crack open SQLite without issues.\" — <a href=\"https://x.com/steipete/status/2129344796506657146\">@steipete</a></blockquote>\n\n<p>The \"bitter lesson\" — the AI research principle that raw compute and scale beat hand-crafted approaches every time — keeps propagating into new domains. Tools and abstractions that developers spent years building are quietly being rendered optional by increasingly capable base models. It's a pattern worth watching: every clever workaround today is a potential deprecation notice tomorrow.</p>\n\n<hr>\n\n<h2>Agents, Tests, and the Compounding Flywheel</h2>\n\n<p><a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> at Vercel offered a glimpse into what agentic software development looks like at scale:</p>\n\n<blockquote>\"v0.dev has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product.\" — <a href=\"https://x.com/rauchg/status/2129406860239520128\">@rauchg</a></blockquote>\n\n<p>This is the emerging playbook for AI-native development: invest heavily in automated verification infrastructure, then let agents accelerate inside that guardrailed environment. The bottleneck isn't generation anymore — it's trust, and tests are how you earn it programmatically. Rauch also flagged the X MCP as a practical grounding tool: <a href=\"https://x.com/rauchg/status/2129347953827668189\">\"Gives any agent the ability to ground on what's happening.\"</a></p>\n\n<hr>\n\n<h2>The Uncanny Valley, Briefly Crossed</h2>\n\n<p>On the more unsettling end of the week's dispatches, <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> flagged something from Nuance Labs worth pausing on:</p>\n\n<blockquote>\"These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it's unlocking a new level of AI psychosis.\" — <a href=\"https://x.com/amasad/status/2129380162903130561\">@amasad</a></blockquote>\n\n<p>No further elaboration needed, really. When photorealistic AI avatars stop triggering the uncanny valley response, the downstream implications — for trust, for media, for human interaction — are considerable. <a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a>, watching something similar, <a href=\"https://x.com/garrytan/status/2129401771231785389\">called it \"a real canary for true ASI.\"</a> Whether that's optimism or alarm probably depends on your priors.</p>",
+  "html_zh": "<p class=\"lead\">当AI能够一夜之间复刻出Basecamp的原型，老牌软件公司如何守住\"产品灵魂\"？今天的核心主题，是在AI加速时代重新定义<em>什么值得保留</em>。</p>\n\n<h2>🏗️ 代码瘦身90%：从64K行到6K行的工程启示</h2>\n\n<p><a href=\"https://x.com/joshwoodward/status/2129386299610267982\" data-handle=\"joshwoodward\">Josh Woodward</a>今天分享了一个令人印象深刻的工程案例：Gemini iOS应用的聊天视图控制器，曾经膨胀至<strong>64,000行代码</strong>，历经多年积累的架构债务与各种补丁。一位工程师用Gemini 4模型协助完成了重写，最终压缩至6,000行——<strong>代码量减少90%</strong>，各项性能指标全面提升。</p>\n\n<blockquote>\n\"用Gemini 4模型武装你的工程师！我们目前正在全应用范围内同步推进多个类似的重写项目。\"<br>\n—— <a href=\"https://x.com/joshwoodward/status/2129386299610267982\" data-handle=\"joshwoodward\">@joshwoodward</a>\n</blockquote>\n\n<p>这个案例的意义不只在于性能提升本身，更在于它印证了一种新的工程范式：AI不仅是写新功能的工具，更是消化历史债务的利器。对于任何在遗留代码泥潭中挣扎的团队而言，这或许是今天最有实操价值的信号。</p>\n\n<hr>\n\n<h2>🏙️ Basecamp的\"城市规划\"哲学：AI时代，产品灵魂比功能更稀缺</h2>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/watch?v=8EVMh017XPk\">Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried — AI & I by Every</a></p>\n\n<p>今天最值得细读的内容，来自Every播客对Basecamp创始人Jason Fried的深度访谈。一年前，Basecamp的技术合伙人DHH还公开抵制AI写代码——</p>\n\n<blockquote>\n\"每次我用AI，我都能感觉到能力从手指间泄漏出去。\"<br>\n—— DHH（节目引述）\n</blockquote>\n\n<p>而一年后，Jason本人已经在用AI重建自己30年前的\"动手能力\"。他甚至用AI重写了整个Hay邮件应用的后端——这件事在过去根本不可能在几周内完成。</p>\n\n<blockquote>\n\"现在让我特别兴奋的是，我可以像30年前一样亲手构建东西了。现在我重新拥有了那些技能，而这些技能就是：英语、对想要什么的清晰判断、对产品感觉的把握。\"<br>\n—— Jason Fried\n</blockquote>\n\n<p>但Jason带来的最深刻的洞见，不是关于效率，而是关于<strong>克制</strong>。他用\"城市 vs 郊区蔓延\"来比喻两种产品命运：当任何人都能用AI生成任何功能，产品很容易变成一片毫无灵魂的\"郊区\"——什么都有，但什么都不连贯。真正好的产品，像一个有活力的街区，多样却有机，丰富却内聚。</p>\n\n<blockquote>\n\"你需要残酷的编辑力。在一个任何人都能生成任何东西的世界里，你需要残酷的编辑力，才能让一切保持连贯。\"<br>\n—— Jason Fried（节目引述）\n</blockquote>\n\n<p>节目主持人将Jason比作\"数字时代的Jane Jacobs\"——用Robert Moses（即AI）的工具，对抗Robert Moses式的野蛮扩张。这个比喻相当传神。Basecamp正在将其著名的\"Shape Up\"产品方法论实时更新，转向更多的<strong>Demo文化</strong>：有想法就先做出来，让所有人感受，再决定去留。</p>\n\n<hr>\n\n<h2>🤖 \"苦涩的教训\"再次应验：模型越强，工具越多余</h2>\n\n<p><a href=\"https://x.com/steipete/status/2129344796506657146\" data-handle=\"steipete\">@steipete</a> 今天发了一条颇具禅意的推文：</p>\n\n<blockquote>\n\"苦涩的教训再次应验。最新一代模型不再需要我的CLI工具了，它们能直接打开SQLite数据库，毫无障碍。\"<br>\n—— <a href=\"https://x.com/steipete/status/2129344796506657146\" data-handle=\"steipete\">@steipete</a>\n</blockquote>\n\n<p>这呼应了AI研究界的一个经典规律（Rich Sutton的\"苦涩的教训\"）：长期来看，通用计算能力的提升，总会让那些精心设计的专用工具和技巧变得多余。对独立开发者而言，这既是解放，也是一种奇特的失落感。</p>\n\n<p>与此同时，<a href=\"https://x.com/rauchg/status/2129347953827668189\" data-handle=\"rauchg\">Vercel CEO @rauchg</a> 表达了对X平台MCP（Model Context Protocol）的热情：</p>\n\n<blockquote>\n\"𝕏 MCP非常好用。让任何智能体都能即时获取现实世界正在发生的事情，作为上下文基础。\"<br>\n—— <a href=\"https://x.com/rauchg/status/2129347953827668189\" data-handle=\"rauchg\">@rauchg</a>\n</blockquote>\n\n<p>他还透露，<a href=\"https://t.co/3Z4NESzNKd\">v0.dev</a> 已通过超过20,000项核心测试（总验证项约30,000个），并将其描述为一种\"复利投资\"——验证循环越强，智能体合并PR越快，产品质量越高。</p>\n\n<hr>\n\n<h2>🌐 中美AI蒸馏之争：谁在向谁学习？</h2>\n\n<p><a href=\"https://x.com/mattturck/status/2129334177736904812\" data-handle=\"mattturck\">@mattturck</a> 转发了一篇值得关注的文章，标题颇具挑衅性：<strong>\"美国AI，中国根基？谁在蒸馏谁\"</strong>，作者为 <a href=\"https://x.com/natolambert\" data-handle=\"natolambert\">@natolambert</a>。随着DeepSeek等中国模型持续引发讨论，关于知识蒸馏方向、开源生态影响力的地缘政治叙事正在变得越来越复杂。这篇文章没有简单答案，但问题本身已经足够重要。</p>\n\n<p>另一边，<a href=\"https://x.com/amasad/status/2129380162903130561\" data-handle=\"amasad\">Replit CEO @amasad</a> 注意到一个新现象：Nuance Labs推出的AI虚拟形象已经\"勉强跨越了恐怖谷\"，并开始解锁一种他称之为\"AI心理症\"（AI psychosis）的新型用户行为。当数字人足够真实，人类与之互动的方式将发生质变——这既令人期待，也令人不安。</p>\n\n<hr>\n\n<h2>📌 编辑短评</h2>\n\n<p>今天的内容有一条隐线贯穿始终：<strong>AI让\"做\"变得前所未有地容易，但让\"选择不做什么\"变得前所未有地困难。</strong> 无论是Gemini工程师删掉58,000行代码，Jason Fried提倡\"残酷编辑力\"，还是steipete看着自己的工具被模型原生能力取代，背后都是同一个命题——在生成成本趋近于零的时代，<em>克制</em>本身成了最稀缺的竞争力。</p>"
+}
