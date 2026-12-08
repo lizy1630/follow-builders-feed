@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T06:39:35.422Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Builder.  Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w GitHub: https://t.co/KCuEajezlL",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "sama": {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "twitter": "https://x.com/sama"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk"
+    }
+  },
+  "html_en": "<p class=\"lead\">The AI industry is wrestling with a maturing identity crisis: as models grow more powerful, the real bottlenecks are shifting from capability to implementation, economic discipline, and systems thinking — and the builders who understand that distinction are pulling ahead.</p>\n\n<h2>🏗️ The Case for Taking AI Engineering Seriously</h2>\n\n<p>Speaking live at <a href=\"https://x.com/aiDotEngineer\" data-handle=\"aidotengineer\">AI Engineer</a> Sydney, <a href=\"https://x.com/swyx/status/2129719320594812968\" data-handle=\"swyx\">@swyx</a> delivered what may be the most pointed critique of the current AI discourse making the rounds today. His target: the relentless hype cycle that substitutes vibes for rigor.</p>\n\n<blockquote>\"Software is solved.\" \"Taste is the bottleneck.\" \"Ambition is the bottleneck.\" \"Try my skill, it changes everything.\" \"Introducing NewModel, our most powerful model yet.\" Cool... but fundamentally unserious! AI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time.</blockquote>\n\n<p>The talk arrives at a moment when \"AI Engineer\" risks becoming as meaningless a title as \"full-stack developer\" circa 2015. The argument for a systems approach — borrowing rigor from ML Engineering's hard-won credibility — is a timely one. Watch/Listen: <a href=\"https://x.com/swyx/status/2129719320594812968\">The Case for AI Systems Engineering (Livestream)</a></p>\n\n<p><a href=\"https://x.com/levie\" data-handle=\"levie\">Box CEO Aaron Levie</a> made a complementary argument from the enterprise angle, noting that the implementation layer is where the real opportunity lies — and where real talent is scarcest:</p>\n\n<blockquote>Most organizations are still stuck in thinking about AI as a tool you chat with, instead of a system that helps automate work for you. The difference in how you implement these two approaches is massive... Few companies are filled with talent that can drive the fusion of technology and process. It's a rare skill, and even if you have it, often your view of the tech is what's out of date and falls behind.</blockquote>\n\n<p>Levie also flagged something underappreciated: unlike traditional software, AI requires <em>continuous reimplementation</em>. \"In every other form of technology the updates are relatively slow and far more linear,\" he <a href=\"https://x.com/levie/status/2129770794431746428\">wrote</a>. \"One of the challenges with the rate of AI progress is that you have to regularly go back and try the thing that didn't work before to see if it now works.\" That's not a bug — it's a business model for anyone who can keep up.</p>\n\n<hr>\n\n<h2>💰 Counting Every Token: The New ROI Discipline</h2>\n\n<p>As AI spending scales into the millions per month, a new kind of financial rigor is emerging among the most serious builders. <a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> surfaced a particularly striking exchange from his conversation with <a href=\"https://x.com/jsnnsa\" data-handle=\"jsnnsa\">Jason</a> at <a href=\"https://x.com/spawn\" data-handle=\"spawn\">Spawn</a>, a company burning $3M/month on tokens to build AI-native games:</p>\n\n<blockquote>\"We track the ROI of every token very carefully, in a way you couldn't do with human labor. We know where every token was spent and whether it was regrettable or worth it. But we're actually more worried about the opportunity cost of not spending enough [on tokens]... So our main goal is to figure out how many dollars of tokens we can deploy productively.\"</blockquote>\n\n<p>Watch/Listen: <a href=\"https://x.com/petergyang/status/2129742732054921540\">Full episode with Spawn</a></p>\n\n<p>Meanwhile, <a href=\"https://x.com/sama/status/2129644484980085159\" data-handle=\"sama\">Sam Altman</a> made a consumer-facing version of the same ROI argument, suggesting ChatGPT Plus could effectively pay for itself: \"If you get a plus subscription, and ask your dot to find ways to save you money... I think you will have a good chance of saving more money than the cost of ChatGPT.\" A clever pitch — and a sign that OpenAI is thinking carefully about how to justify subscription costs in a crowded market.</p>\n\n<hr>\n\n<h2>🔬 Research Overload: alphaXiv's Top 100 Papers of 2026</h2>\n\n<p>The <a href=\"https://www.youtube.com/watch?v=w-qJVSKI0zk\">latest Latent Space episode</a> previews NeurIPS 2026 with the team at <strong>alphaXiv</strong>, who've curated a Top 100 papers list out of what has become a genuinely absurd volume of research — roughly <strong>40,000 papers on arXiv in October alone</strong>, up 16.7x over the last decade.</p>\n\n<p>The key themes alphaXiv's team identified: agents and reliability, reasoning and post-training, inference systems, architectures, interpretability and safety, evals, open models, diffusion/flow models, robotics, and world models. Co-founder Rehan flagged fine-tuning dynamics as his sleeper pick:</p>\n\n<blockquote>\"My favorite paper for the year is probably fine-tuning with sampling. SFT works better than you'd expect.\"</blockquote>\n\n<p>The team also noted a macro shift worth watching: after years of post-training dominance, pre-training is making a comeback. \"I'm seeing actually a big comeback on the pre-training side,\" one team member noted. \"Agents can really write great kernels. That was not the case last year.\" Watch/Listen: <a href=\"https://www.youtube.com/watch?v=w-qJVSKI0zk\">NeurIPS 2026 Preview: alphaXiv's Top 100 Papers of 2026</a></p>\n\n<hr>\n\n<h2>🌊 Agents Everywhere — and a Philosophical Detour</h2>\n\n<p><a href=\"https://x.com/rauchg/status/2129681590657888542\" data-handle=\"rauchg\">Guillermo Rauch</a> of Vercel staked out a clear position on the local-vs-remote agents debate: there is no debate. \"Local vs remote agents is a false dichotomy. Everywhere agents... There will never be <em>one</em> agent, model, or factory. Ride the wave.\" His framing — harness-agnostic, model-agnostic, BYO subscriptions — reflects Vercel's broader bet on infrastructure abstraction over any single AI stack.</p>\n\n<p>In a separate, more <em>spirited</em> post that racked up 4,000 likes, Rauch <a href=\"https://x.com/rauchg/status/2129643931940147708\">argued</a> that \"the proliferation of superintelligent agents will create overwhelming abundance and free up our time\" — leading, in his telling, to larger families and more time with loved ones. The tweet became something of a Rorschach test for AI optimism on the timeline.</p>\n\n<p>On the builder psychology front, <a href=\"https://x.com/nikunj/status/2129637345133732263\" data-handle=\"nikunj\">Nikunj</a> offered a grounding antidote to model-launch anxiety, describing the cycle every serious AI builder now lives through: new benchmark drops, existential dread, actual building reveals the gaps, customers still need help, repeat. \"The only caveat,\" he noted, \"is your ambition needs to continue to be high and you're constantly staying ahead of the models. This is what's different about this era.\"</p>\n\n<hr>\n\n<h2>🔄 Deals & Products: Replit Acquires Anything, Nock Launches</h2>\n\n<p><a href=\"https://x.com/amasad/status/2129772254515143085\" data-handle=\"amasad\">Amjad Masad</a> of Replit welcomed the Anything community to the platform following an acquisition, calling it a moment of trust: \"Respect to the Anything team for what they built and thank you for entrusting us with your users.\" He also published a new piece on <a href=\"https://x.com/amasad/status/2129777539749122390\">self-improving software</a> worth reading alongside the systems engineering conversation above.</p>\n\n<p>And <a href=\"https://x.com/nikunj/status/2129725398141542786\" data-handle=\"nikunj\">Nikunj</a> launched <strong>Nock</strong>, a local pitch-deck feedback tool built on Neon, Astra, and Fable, aimed at founders who can't access expensive fundraising coaches. Early reviews from six founders are positive — try it at <a href=\"https://t.co/MKLOY13b5Q\">the link here</a>.</p>",
+  "html_zh": "<p class=\"lead\">AI工程正在走向成熟——从\"酷炫演示\"到系统性思维的转变，是今天业界讨论的核心主题。与此同时，研究纸张爆炸、智能体协调架构、以及企业AI落地的困境，共同勾勒出这个行业的真实轮廓。</p>\n\n<hr>\n\n<h2><strong>🏗️ AI工程需要\"系统性思维\"，而不是炒作</strong></h2>\n\n<p>在悉尼 AI Engineer 大会上，<a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> 发表了一场颇具挑战性的演讲，直指当前AI工程领域的\"不严肃\"现象。他在<a href=\"https://x.com/swyx/status/2129719320594812968\">推文中写道</a>：</p>\n\n<blockquote>\"'软件已经被解决了'、'品味是瓶颈'、'野心是瓶颈'、'试试我的技能，它会改变一切'、'推出NewModel，我们最强大的模型'——听起来很酷……但本质上是不严肃的！AI工程需要一种系统性方法，就像ML工程经过多年积累建立起真正的可信度那样。\"</blockquote>\n\n<p>这番话戳中了很多人的痛点。AI领域充斥着概念营销，却缺少真正的工程严谨性。ML工程花了多年时间建立方法论、工具链和可重复的实践——AI工程正处于同样的十字路口。</p>\n\n<hr>\n\n<h2><strong>🤖 智能体无处不在：本地、云端、还是两者皆有？</strong></h2>\n\n<p><a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> 对\"本地智能体 vs 远程智能体\"的争论给出了简洁回应：</p>\n\n<blockquote>\"本地与远程智能体是一个虚假的二元对立。智能体应该无处不在。<strong>Vercel Board</strong> 帮助智能体协调跨本地、云端和混合环境的工作。永远不会只有<em>一个</em>智能体、模型或工厂。顺势而为。\"</blockquote>\n\n<p>与此同时，<a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a> 从企业视角指出了一个更深层的问题——大多数组织仍然把AI理解为\"一个可以聊天的工具\"，而非\"一个帮助自动化工作的系统\"：</p>\n\n<blockquote>\"这两种理解在实施方式上的差异是巨大的。前者是关于终端用户自我采用技术来提升个人生产力，后者是关于重新构想底层业务成果……在所有其他技术形态中，更新相对缓慢、更加线性，这使得跟踪变得容易得多。这对个人来说已经够难了，对大型企业来说往往更难。这就是为什么存在如此巨大的机会。\"</blockquote>\n\n<hr>\n\n<h2><strong>💰 每一个Token都值得计算ROI</strong></h2>\n\n<p>当游戏公司 <a href=\"https://x.com/spawn\" data-handle=\"spawn\">Spawn</a> 每月在token上花费300万美元时，他们是怎么想的？<a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> 在<a href=\"https://x.com/petergyang/status/2129742732054921540\">采访中</a>记录了 Spawn 创始人的答案：</p>\n\n<blockquote>\"我们非常仔细地追踪每一个token的ROI，这是人力劳动无法做到的方式。我们知道每一个token花在了哪里，以及它是否值得。但我们实际上更担心的是<strong>不够花</strong>的机会成本。如果我们保守地只花一点点token，也许我们就无法这么快地做iOS。或者也许第一款超人类AI游戏不会建立在Spawn上。所以我们的主要目标是弄清楚我们能有效部署多少美元的token。\"</blockquote>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/watch?v=w-qJVSKI0zk\">Latent Space – NeurIPS 2026 Preview: alphaXiv's Top 100 Papers of 2026</a></p>\n\n<hr>\n\n<h2><strong>📄 研究论文大爆炸：每月四万篇，谁来帮你筛选？</strong></h2>\n\n<p>在 Latent Space 播客的 NeurIPS 预告特辑中，<a href=\"https://alphaxiv.org\" data-handle=\"alphaxiv\">alphaXiv</a> 团队揭示了一个令人震惊的数字——arXiv 上单月提交量已达<strong>四万篇论文</strong>。过去十年提交量增长了16.7倍，今年NeurIPS提交量又增加了约三千篇。</p>\n\n<p>alphaXiv 联合创始人 Rehan 解释了他们为何要整理年度Top 100论文列表：</p>\n\n<blockquote>\"当你面对一个每月四万篇论文的数量级时，就算是资深读者也会不知所措，更何况是新人——而新人也是我们很大一部分受众。所以不仅仅是具体的论文，连<strong>话题趋势</strong>本身都需要有人来指出：现在该关注什么方向？\"</blockquote>\n\n<p>今年的核心主题包括：智能体与可靠性、推理与后训练、推理系统、架构、可解释性与安全、评估、开放模型、扩散与流模型、机器人以及世界模型。值得关注的是，团队观察到<strong>预训练正在强势回归</strong>——RL 一统天下的局面正在改变。</p>\n\n<hr>\n\n<h2><strong>⚡ 快讯与花边</strong></h2>\n\n<p><a href=\"https://x.com/sama\" data-handle=\"sama\">Sam Altman</a> 给出了一个罕见的\"性价比建议\"：<a href=\"https://x.com/sama/status/2129644484980085159\">他表示</a>，ChatGPT Plus 订阅用户只需让其帮助寻找省钱方法（取消闲置订阅、申请退款、协商更低费率等），大概率就能找回超过订阅费的节省。</p>\n\n<p><a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> 宣布 Replit <a href=\"https://x.com/amasad/status/2129772254515143085\">完成了对 Anything 社区的收购</a>，同时也发布了关于<a href=\"https://x.com/amasad/status/2129777539749122390\">自我改进软件</a>的新思考。<a href=\"https://x.com/nikunj\" data-handle=\"nikunj\">Nikunj</a> 则推出了 <a href=\"https://x.com/nikunj/status/2129725398141542786\">Nock</a>——一个基于本地模型帮助创始人打磨融资 Pitch Deck 的工具，算是把\"AI评审人\"这个需求做成了产品。</p>\n\n<p>最后，<a href=\"https://x.com/zarazhangrui\" data-handle=\"zarazhangrui\">Zara Zhang</a> 一语道破许多人对AI视频的真实需求：</p>\n\n<blockquote>\"谈到视频，我个人不需要AI来做'生成'——那看起来很假。我只需要它做'增强'：在糟糕的发型日让我的头发看起来好看；即使没有专业环境也能让我的灯光和背景好看。而且我不想要虚拟形象，我还是想成为我自己。\"</blockquote>"
+}
