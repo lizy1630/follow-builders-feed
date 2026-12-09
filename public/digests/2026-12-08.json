@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T06:29:59.057Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "joshwoodward": {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "twitter": "https://x.com/joshwoodward"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "thenanyu": {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "twitter": "https://x.com/thenanyu"
+    },
+    "googlelabs": {
+      "name": "Google Labs",
+      "handle": "GoogleLabs",
+      "bio": "Google’s home for our latest AI tools and experiments.",
+      "twitter": "https://x.com/GoogleLabs"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "ryolu_": {
+      "name": "Ryo Lu",
+      "handle": "ryolu_",
+      "bio": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
+      "twitter": "https://x.com/ryolu_"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: 🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ"
+    }
+  },
+  "html_en": "<p class=\"lead\">The AI industry is bifurcating in real time — between those who feel liberated by the technology and those quietly grieving the crafts it's displacing — while the infrastructure of the agentic era quietly matures around them.</p>\n\n<h2>🧠 The Two Wolves: AI's Psychological Fault Line</h2>\n\n<p>Perhaps the most honest thing written in the AI discourse today came not from a founder or investor, but from <a href=\"https://x.com/nikunj\" data-handle=\"nikunj\">Nikunj</a>, who articulated the emotional split running through every field AI touches:</p>\n\n<blockquote>\n\"People who've spent their entire lives dedicated to a craft, suddenly feeling powerless. Imagine all the people who wrote code for five to ten years waking up to the possibility that they never have to write code again... I have definitely seen a lot of FUD with mathematicians. As someone who's not in either of those fields, I have so much deep empathy for this.\"\n<br><br>\n\"And then there's the other side, where people are suddenly so free... The surgeon who was shackled with software has now built their own software to run things end to end. A friend's grandma, who discovered this just by chatting through Muse, can now set up a shop and build tools to teach.\"\n</blockquote>\n\n<p>It's a remarkably clear-eyed framing. The winners aren't necessarily the most technically skilled — they're the people with distribution, agency, and the willingness to stay curious. As Nikunj puts it, <em>\"the future is about continuing to be more ambitious, and it's us AND AI.\"</em> That \"AND\" is doing a lot of work.</p>\n\n<p><a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> added some historical perspective worth sitting with: <a href=\"https://x.com/amasad/status/2129955003079250084\">\"In 1956, the year AI was established as a field, the first major application was an automated theorem prover. Bertrand Russell... predicted that 'everything in deductive logic can be done by a machine.' It only took 70 years.\"</a></p>\n\n<hr>\n\n<h2>🏭 The Agentic Company: Fewer People, More Leverage</h2>\n\n<p>The \"agents will replace teams\" thesis is moving from provocation to operating model. <a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> <a href=\"https://x.com/rauchg/status/2130009338416951585\">noted</a> he was about to post a \"request for startups\" for agents that build autonomous companies — then stopped, because <em>\"they're already here.\"</em> Meanwhile, <a href=\"https://x.com/rauchg/status/2129983256737259716\">Vercel is adding more deployments every three months than it did in its first ten years combined</a> — a staggering infrastructure signal.</p>\n\n<p>The founding thesis of <a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang's</a> podcast guest <a href=\"https://x.com/jsnnsa\" data-handle=\"jsnnsa\">Jason</a> at Spawn is worth reading twice:</p>\n\n<blockquote>\n\"We will never hire a thousand people. This is mostly because agents can now do about a thousand people's worth of work. In 2024, when I started Spawn, I tweeted something like, I think it's possible to build a company that IPOs with less than 20 people. This view hasn't changed. If anything, I think it's fewer people.\"\n</blockquote>\n\n<p>Watch/Listen: <a href=\"https://t.co/DQer8P4J21\">Peter Yang's full episode with Spawn</a></p>\n\n<p>And <a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a> made the most underrated point of the day — that the real bottleneck for enterprise AI isn't models, it's <em>context</em>:</p>\n\n<blockquote>\n\"Knowledge management has been one of the most thankless categories of enterprise work for basically the entire history of IT. Now, suddenly it may become one of the most important... Agents are the first time we have information that can be read and processed at machine speed. And at essentially infinite scale. This means the leverage on accessing the right information goes up dramatically, and the disasters with working with the wrong information are proportionally bad.\"\n</blockquote>\n\n<p>The boring, perennially-underfunded knowledge management category just became a critical path problem. Someone is going to make a lot of money here.</p>\n\n<hr>\n\n<h2>🤖 Robots That Can Learn to Make Medicine — in Five Demos</h2>\n\n<p>The <strong>Latent Space</strong> podcast visited <strong>Multiply Labs</strong> for a quietly remarkable episode on physical AI in pharmaceutical manufacturing. Watch/Listen: <a href=\"https://www.youtube.com/watch?v=Ra9R_egIXLQ\">How to Build a Factory for One Patient — Fred Parietti, Multiply Labs</a></p>\n\n<p>The core insight: the same rigidity that makes FDA-regulated drug manufacturing brutally difficult for humans makes it <em>easier</em> to automate. You don't need a robot that can handle infinite variability — you need one that can replicate a single, fixed process perfectly, every time. And the robot learning side has just made a leap:</p>\n\n<blockquote>\n\"It used to be that you needed like a hundred, sometimes a thousand examples before learning a single task. Now we're down to, I would say, one to ten. Now it becomes possible because now you don't need to ask a scientist, 'Hey, give me a thousand examples'... You do what you would do anyways five times, and now you've got a robot that can do the same thing.\"\n— Fred Parietti, Multiply Labs\n</blockquote>\n\n<p>The implication for personalized medicine — cell therapies, gene therapies, treatments manufactured for a single patient — is enormous. The human clean-room worker, who can't drink coffee or use the bathroom and is simultaneously the greatest contamination risk to the cells they're handling, is not long for this world.</p>\n\n<hr>\n\n<h2>🛠️ Builders Building: Google, Replit, and a Phone OS</h2>\n\n<p>On the product front, <a href=\"https://x.com/GoogleLabs\" data-handle=\"googlelabs\">Google Labs</a> shipped a notable update to <strong>Pomelli</strong>, turning smartphone camera rolls into branded promo videos. <a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a> framed it cleanly: <a href=\"https://x.com/joshwoodward/status/2130022205451026576\">\"Most small businesses already have the photos and phone clips. Editing is the bottleneck.\"</a> Pomelli now handles multi-scene promos, highlight reels, and hands-on product demos. The other Google Labs release, <strong>Pillowfort</strong>, takes a \"remix-first\" approach to creative tools — start from an example, not a blank canvas.</p>\n\n<p><a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> <a href=\"https://x.com/amasad/status/2130021644710396273\">noted</a> that <em>Enterprise Vibe Coding with Replit</em> is now the #1 business bestseller in one of Japan's largest bookstores — a small but telling sign of how broadly the vibe coding wave is traveling.</p>\n\n<p>And <a href=\"https://x.com/ryolu_\" data-handle=\"ryolu_\">@ryolu_</a> shipped <strong>ryOS</strong> — a high-density desktop-style UI, now <a href=\"https://x.com/ryolu_/status/2129983077518922230\">available on the App Store for iPhone and iPad</a>. It's a quirky bet that phones can hold more information density than Apple's design philosophy allows. The <a href=\"https://t.co/zjROql0yTn\">accompanying podcast</a> on the choice between \"using software to replace humans or unlock a new renaissance\" is worth your time.</p>\n\n<hr>\n\n<h2>📊 The Metric That Quietly Disappeared</h2>\n\n<p>A sharp observation from <a href=\"https://x.com/swyx\" data-handle=\"swyx\">swyx</a> worth flagging: <a href=\"https://x.com/swyx/status/2130149628951793938\">OpenAI's Codex stopped reporting daily growth numbers at some point, and \"nobody complained or missed it.\"</a> Meanwhile, competitor Antigravity just announced 5 million users — roughly where Codex was at its peak reporting. The absence of a metric is its own signal. When a product stops sharing numbers, the numbers usually stopped being good.</p>",
+  "html_zh": "<p class=\"lead\">今天的主题是两种截然不同的情绪：一边是创业者和工具构建者们兴奋地将AI嵌入每一个工作流程；另一边，则是那些在技艺与身份之间挣扎的人们，默默消化着这场变革带来的失落。</p>\n\n<h2>🏭 机器人、疗法与\"为一个病人建一座工厂\"</h2>\n\n<p>本周最值得深读的内容，来自 <strong>Latent Space</strong> 播客对 <a href=\"https://x.com/multiply_labs\" data-handle=\"multiply_labs\">Multiply Labs</a> 创始人 Fred Parietti 的专访。这家公司做的事情听起来像科幻小说：为每一位病人定制生物疗法的机器人生产线。</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/watch?v=Ra9R_egIXLQ\">🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs</a></p>\n\n<p>Parietti 解释了一个行业的核心矛盾：数十亿美元涌入了\"数字科学家\"——能跑实验、生成数据的实验室机器人——但当一种疗法真正有效时，却无法交付给病人，因为实验室机器人根本不符合FDA的无菌制造标准。</p>\n\n<blockquote>\"你不能用实验室机器人来制造给人用的药物。当你开始生产受监管的药品时，哪怕只有一个错误的细菌，几天后整批产品就会被污染。而你又无法灭菌，因为灭菌会同时杀死好细胞。从第一天起就必须保持无菌。\" — Fred Parietti</blockquote>\n\n<p>更有趣的是机器人学习方式的演变。过去，训练机器人需要昂贵的远程操控农场，每个任务需要数百乃至上千个示例。现在？</p>\n\n<blockquote>\"现在我们已经降到了一到十个示例。你只需要让科学家自然地做五次，机器人就能学会同样的事情。\" — Fred Parietti</blockquote>\n\n<p>主持人点出了一个反直觉的洞见：制造业的高度标准化——每次必须完全一致——反而是机器人自动化的<em>优势</em>，而非障碍。你不需要解决无数个长尾问题，只需要完美复制一个固定流程。</p>\n\n<hr>\n\n<h2>📉 Codex悄悄停更，增长叙事的裂缝</h2>\n\n<p><a href=\"https://x.com/swyx/status/2130149628951793938\" data-handle=\"swyx\">@swyx</a> 注意到了一个无人声张的细节：</p>\n\n<blockquote>\"Codex 有一天突然停止发布每日增长数据，而没有任何人抱怨或注意到这件事，我觉得很有意思。与此同时，@_mohansolo 现在报告 Antigravity 拥有500万用户——而 Codex 在五月份也达到过这个数字。\" — <a href=\"https://x.com/swyx/status/2130149628951793938\" data-handle=\"swyx\">@swyx</a></blockquote>\n\n<p>增长数字是AI产品叙事的核心武器。停止披露，往往意味着曲线不再好看。这种沉默本身，就是一种信息。</p>\n\n<p>与此形成对比的是 <a href=\"https://x.com/rauchg/status/2129983256737259716\" data-handle=\"rauchg\">@rauchg（Vercel CEO）</a> 毫不吝啬地晒出自家数据：</p>\n\n<blockquote>\"Vercel 现在每三个月新增的部署量，超过了前十年的总和。\" — <a href=\"https://x.com/rauchg/status/2129983256737259716\" data-handle=\"rauchg\">@rauchg</a></blockquote>\n\n<hr>\n\n<h2>🤖 \"我们永远不会雇用一千人\"</h2>\n\n<p>自主创业公司的想象正在从概念变为现实。<a href=\"https://x.com/rauchg/status/2130009338416951585\" data-handle=\"rauchg\">@rauchg</a> 写道：\"我本来想发一篇'初创公司需求清单'，说说那些能自主运营公司的 Agent。但它们已经来了。未来来得太快了。\"</p>\n\n<p>Spawn 创始人 <a href=\"https://x.com/jsnnsa\" data-handle=\"jsnnsa\">@jsnnsa</a> 在 <a href=\"https://x.com/petergyang/status/2130105107627102466\" data-handle=\"petergyang\">@petergyang</a> 的播客中说得更直接：</p>\n\n<blockquote>\"我们永远不会雇用一千人。这主要是因为 Agent 现在能完成一千人的工作量。2024年我创立 Spawn 时，我曾发推说，我认为有可能建立一家以不到20人 IPO 的公司。这个看法没有改变。如果说有什么变化，那就是我认为人数会更少。\" — <a href=\"https://x.com/jsnnsa\" data-handle=\"jsnnsa\">@jsnnsa</a></blockquote>\n\n<p>Watch/Listen: <a href=\"https://t.co/DQer8P4J21\">完整访谈</a></p>\n\n<p><a href=\"https://x.com/garrytan/status/2130125584378528197\" data-handle=\"garrytan\">@garrytan</a> 则用一句话总结了这个时代的入场券：\"如果你会说话，你就能构建。\"</p>\n\n<hr>\n\n<h2>🧠 知识管理：从\"无聊的IT项目\"到AI时代的核心基础设施</h2>\n\n<p>Box CEO <a href=\"https://x.com/levie/status/2130181274728046692\" data-handle=\"levie\">@levie</a> 写了今天最值得保存的一段话，关于为什么企业知识管理——过去几十年最无聊、最难推动的IT工作——突然变得至关重要：</p>\n\n<blockquote>\"Agent 是第一次让信息能够以机器速度、近乎无限的规模被读取和处理。这意味着获取正确信息的杠杆急剧放大，而使用错误信息带来的灾难也成比例地加剧。……企业如何组织、治理和连接信息，将几乎决定他们能以多快的速度推进AI。这是一个巨大的问题，对任何规模的企业都如此。\" — <a href=\"https://x.com/levie/status/2130181274728046692\" data-handle=\"levie\">@levie</a></blockquote>\n\n<p>过去，知识管理的收益上限是\"每天帮员工省一小时搜索时间\"。现在，Agent 读取的是同一套数据——但它们的速度是人类的一百倍，错误的代价也是一百倍。</p>\n\n<hr>\n\n<h2>😔 两匹狼：失落的工匠与获得自由的人</h2>\n\n<p>今天最人性化的一段文字，来自 <a href=\"https://x.com/nikunj/status/2130134221817802837\" data-handle=\"nikunj\">@nikunj</a>，他描述了AI浪潮下两种截然不同的人群：</p>\n\n<blockquote>\"一边是那些花了五到十年写代码的人，突然意识到手写代码可能不再重要了……同样，那些花了十年研究某个数学难题的人，看着 Navier-Stokes 或黎曼猜想一个个被 AI 攻破。他们有一种'我一生磨砺的技艺，究竟意味着什么'的困惑感——这完全是正当的。<br><br>另一边，是突然获得自由的人。那些有强大销售能力的人终于能构建他们梦想中的产品；那位被软件束缚的外科医生，现在自己造了软件来打理一切；朋友的奶奶，通过对话发现了 AI，现在能开店、能做工具来教学……他们不需要再被自己的知识边界所限制。<br><br>我们活在一个分裂的世界里：人们要么在经历存在主义危机，要么沉浸在幸福之中，中间是巨大的鸿沟。\" — <a href=\"https://x.com/nikunj/status/2130134221817802837\" data-handle=\"nikunj\">@nikunj</a></blockquote>\n\n<p>这段话没有给出答案，但它精准地描绘了当下的情绪地形。<a href=\"https://x.com/amasad/status/2129955003079250084\" data-handle=\"amasad\">@amasad</a> 补充了一个更长的历史视角：1956年AI被确立为学科的那一年，第一个重大应用是自动定理证明器。伯特兰·罗素看完后预言，\"演绎逻辑的一切都可以由机器完成。\"他说对了——只是用了70年。</p>"
+}
