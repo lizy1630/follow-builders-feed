@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T06:36:01.934Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "joshwoodward": {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "twitter": "https://x.com/joshwoodward"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "thenanyu": {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "twitter": "https://x.com/thenanyu"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Builder.  Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w GitHub: https://t.co/KCuEajezlL",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "claudeai": {
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "twitter": "https://x.com/claudeai"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: ⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y"
+    }
+  },
+  "html_en": "<p class=\"lead\">The economics of the agentic era are snapping into focus — from AI wallets buying API calls to Claude reconciling your QuickBooks, the scaffolding of an AI-native business world is being erected in real time.</p>\n\n<h2>🏪 The Marketplace for Agent Tools Is Already a Business</h2>\n\n<p>While much of the discourse around agentic commerce fixates on AI buying sneakers, <a href=\"https://www.youtube.com/watch?v=RgKcyG61-3Y\">a quieter, more immediately lucrative thesis is playing out</a>: agents buying API calls. <a href=\"https://x.com/swyx\" data-handle=\"swyx\">Swyx</a> put it plainly in the Latent Space episode introducing Jan Čurn of Apify:</p>\n\n<blockquote>\"What if the first thing your agent buys isn't a pair of shoes? What if it's an API call?\"</blockquote>\n\n<p>Apify — a marketplace of 100,000 tools accessible via a single API key — is approaching $100M ARR, growing 3x year-over-year. The business is a classic two-sided marketplace: 5,000 developers worldwide build \"actors\" (web scrapers, automation tools, agents), and Apify pays them $2 million per month — four times what it paid a year ago. For many creators, it's become their primary income.</p>\n\n<blockquote>\"We have like some of our creators [who] have built like software factories around their actors. You just need an idea and send it out and it's done in one day.\" — Jan Čurn, Latent Space podcast</blockquote>\n\n<p>The long tail is the real insight here. Even an obscure scraper for some niche Asian website can find 20 paying customers at a few hundred dollars each — meaningful income for a solo developer, impossible to build in-house at any company. Watch/Listen: <a href=\"https://www.youtube.com/watch?v=RgKcyG61-3Y\">The State of Agentic Commerce — Latent Space</a></p>\n\n<p>The bigger philosophical question Čurn raises: agents doing complex, long-running tasks will eventually need their own money. \"If we want agents to complete ever longer jobs and more complicated ones, at some point we'll have to give them money and some economic autonomy.\" Alfred Lin of Sequoia has already noted the parallel to early credit card skepticism on the internet — worth taking seriously.</p>\n\n<hr>\n\n<h2>🤖 Claude Gets Its Hands on Your Finances</h2>\n\n<p>The most concrete agentic product launch of the day came from <a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">@claudeai</a>, which announced a QuickBooks integration that lets Claude categorize transactions, reconcile accounts, and manage bills — with human approval before changes are saved. The tweet pulled nearly 12,500 likes, suggesting this hit a nerve with small business owners drowning in bookkeeping.</p>\n\n<blockquote>\"With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved. Available on all Claude plans in the US.\" — <a href=\"https://x.com/claudeai/status/2130290328305565878\">@claudeai</a></blockquote>\n\n<p>The \"you review and approve\" framing is doing a lot of work here — Anthropic is threading the needle between genuine usefulness and the anxiety of letting an AI touch your money. But the design pattern is becoming standard: agents act, humans ratify.</p>\n\n<hr>\n\n<h2>🎨 Google's Image Tools Get a Serious Upgrade</h2>\n\n<p><a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a> at Google was visibly excited about what appears to be a major update to their image generation stack — \"Nano Banana 3 x Flow\" — shipping with features that actually address the real complaints about AI image tools:</p>\n\n<blockquote>\"Nano Banana 3 x Flow = raw power for creatives. Our best model yet: + transparency (top request) + object segmentation (my fav) + font color, style, control + drag-to-move + annotate-to-edit + visual understanding\" — <a href=\"https://x.com/joshwoodward/status/2130413153288876277\">@joshwoodward</a></blockquote>\n\n<p>Meanwhile, <a href=\"https://x.com/zarazhangrui\" data-handle=\"zarazhangrui\">@zarazhangrui</a> is building around exactly the gap Woodward's tools are trying to close — helping non-designers translate scattered Pinterest boards and screenshot folders into coherent AI-generated aesthetics. Her observation that people have \"tons of inspirations scattered across Pinterest, Twitter bookmarks, screenshot folder, camera roll\" but can't marshal them when it's time to create points to a genuine UX problem nobody has fully solved yet.</p>\n\n<hr>\n\n<h2>⚡ Speed, Control, and the Coming Governance Gap</h2>\n\n<p>Two tweets today captured the central management tension of the agentic moment, and they're worth reading together. First, <a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a>:</p>\n\n<blockquote>\"Before AI: Too many meetings, too many docs, not enough shipping. After AI: Agents and teams shipping nonstop, and many leaders have no idea what's going out the door.\" — <a href=\"https://x.com/petergyang/status/2130426069107019928\">@petergyang</a></blockquote>\n\n<p>And <a href=\"https://x.com/thenanyu\" data-handle=\"thenanyu\">@thenanyu</a> with a sharper structural point:</p>\n\n<blockquote>\"As agents get smarter, software should get dumber. The biggest test of incumbents is whether they are willing to drop features that were loved by legacy users.\" — <a href=\"https://x.com/thenanyu/status/2130479161462673828\">@thenanyu</a></blockquote>\n\n<p>These two ideas connect: the software complexity that helped humans navigate enterprise tools was partly built to serve human cognitive limitations. If agents don't share those limitations, the features aren't a moat — they're dead weight. Incumbents who can't cannibalize their own complexity will find agents routing around them entirely.</p>\n\n<p><a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> added a practitioner's note on the upside, evangelizing \"in-context learning\" as the most underrated tool available to ordinary AI users — his favorite trick being to tell agents to \"skillify\" a behavior so it's remembered going forward. Small detail, but it's a preview of how personal AI workflows will compound over time.</p>\n\n<hr>\n\n<h2>📚 A Canary in the Knowledge Mine</h2>\n\n<p>Finally, a remarkable anecdote shared by <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> that deserves to be read slowly:</p>\n\n<blockquote>\"Knuth has paid out checks for $2.56 for every error reported in his books... From about May of this year, instead of the usual trickle, Knuth started receiving more and more emails. One had 17 errors attached, another 91 errors. Then over two hundred. He's had to suspend his bounty, so he can actually work on anything but errors in his own past.\" — <a href=\"https://x.com/amasad/status/2130330124990222784\">@amasad</a></blockquote>\n\n<p>Donald Knuth's $2.56 bug bounty was famously one of the great traditions of computer science — a playful honor system running for decades on a trickle of careful human readers. AI just broke it. It's a small, almost funny story. It's also a signal worth taking seriously about what happens when the cost of exhaustive search collapses to nearly zero.</p>",
+  "html_zh": "<p class=\"lead\">当AI代理开始真正\"花钱\"的那一天，整个互联网经济的底层逻辑将被重写——今天的消息流里，这个时刻感觉比任何时候都更近了。</p>\n\n<h2>🤖 代理经济的基础设施时刻</h2>\n\n<p>如果说过去一年的关键词是\"AI代理\"，那么现在的问题已经变成：<em>谁来给代理提供工具、数据和经济自主权？</em> Latent Space 播客本周与 Apify 创始人兼 CEO Jan Čurn 的对话，给出了目前最具说服力的商业答案之一。</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/watch?v=RgKcyG61-3Y\">The State of Agentic Commerce — Jan Čurn, CEO of Apify</a></p>\n\n<blockquote>\n\"我们目前每月向创作者支付大约200万美元，是去年同期的四倍。用一个 API key，你就能访问10万个服务——如果我们希望代理完成越来越长、越来越复杂的任务，终究需要给它们钱，以及某种经济自主权。\"<br>— Jan Čurn，Apify CEO\n</blockquote>\n\n<p>Apify 目前年化收入接近8000万美元，同比增长三倍。主持人 Swyx 在节目中抛出了一个颇具挑衅性的问题：</p>\n\n<blockquote>\n\"你的代理第一次购买的东西，会不会不是一双鞋，而是一次 API 调用？……Sequoia 的 Alfred Lin 最近指出，所有嘲笑黑色星期五代理商务数据的人，都忘了我们当初有多不愿意把信用卡号输到网上——这个警告值得认真对待。\"<br>— Swyx，Latent Space 播客\n</blockquote>\n\n<hr>\n\n<h2>📸 创意工具的一次真正升级</h2>\n\n<p>Google Labs 的 <a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a> 今天宣布了 Nano Banana 3 与 Flow 的联动更新，这或许是今年在 AI 图像创作工具层面最实质性的一次迭代：</p>\n\n<blockquote>\n\"Nano Banana 3 × Flow = 创作者的原始动力。我们最好的模型：透明度（用户呼声最高）、对象分割（我的最爱）、字体颜色与样式控制、拖拽移动、标注编辑、视觉理解。\"<br>— <a href=\"https://x.com/joshwoodward/status/2130413153288876277\" data-handle=\"joshwoodward\">@joshwoodward</a>\n</blockquote>\n\n<p>值得注意的是他对产品定位的一句话定性：\"由做图像的人打造的图像体验。\" 这种对用户同理心的强调，恰好呼应了 <a href=\"https://x.com/zarazhangrui\" data-handle=\"zarazhangrui\">@zarazhangrui</a> 这几天持续在聊的一个痛点——普通人用 AI 创作时，最大的障碍不是提示词，而是找不到自己散落在 Pinterest、截图文件夹和随机备忘录里的视觉灵感。工具变强了，但工作流仍然一团乱麻。</p>\n\n<hr>\n\n<h2>⚡ Claude 进入财务管理：最高赞的一条推文说明了什么</h2>\n\n<p>今天单条互动量最高的消息，来自 <a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">@claudeai</a> 官方账号——Claude 正式接入 QuickBooks：</p>\n\n<blockquote>\n\"通过 Claude 中的 QuickBooks，你现在可以分类业务交易、对账、管理账单。所有更改在保存前均需你审核确认。在美国面向所有 Claude 计划开放。\"<br>— <a href=\"https://x.com/claudeai/status/2130290328305565878\" data-handle=\"claudeai\">@claudeai</a>\n</blockquote>\n\n<p>这条推文获得超过12000个点赞，是今日所有消息中互动最高的。意义不仅在于功能本身，更在于信号：AI 助手正在从\"帮你写东西\"演变为\"帮你管钱\"。而\"你审核后才保存\"这句补充，折射出当前整个行业在自主性与可控性之间的微妙平衡。</p>\n\n<hr>\n\n<h2>🧠 软件要变\"笨\"，领导者要睁眼</h2>\n\n<p>今天有两条短推文，值得并排放在一起读。</p>\n\n<blockquote>\n\"随着代理越来越聪明，软件应该越来越简单。对现有企业最大的考验，是他们是否愿意舍弃那些老用户钟爱的功能。\"<br>— <a href=\"https://x.com/thenanyu/status/2130479161462673828\" data-handle=\"thenanyu\">@thenanyu</a>\n</blockquote>\n\n<blockquote>\n\"AI 之前：会议太多，文档太多，交付太少。AI 之后：代理和团队不停地在交付，而很多领导者根本不知道门外发出去了什么。\"<br>— <a href=\"https://x.com/petergyang/status/2130426069107019928\" data-handle=\"petergyang\">@petergyang</a>\n</blockquote>\n\n<p>这两个观察形成了一种有趣的张力：一方面，我们需要更简单、更听话的软件；另一方面，当软件和代理真的开始\"自己干活\"，人类的监管能力反而在下降。效率的红利与治理的赤字，正在同步累积。</p>\n\n<hr>\n\n<h2>🔎 边角料里的信号</h2>\n\n<p><a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> 分享了一个颇具戏剧性的细节：计算机科学泰斗 Donald Knuth 以每处错误支付 2.56 美元的悬赏闻名，几十年来只是偶尔收到报告。今年五月开始，他的邮箱突然涌入了数以百计的错误报告——显然是有人用 AI 系统性地扫描了他的著作。</p>\n\n<blockquote>\n\"他不得不暂停悬赏计划，这样才能做点别的事情，而不是一直处理自己过去著作里的错误。\"<br>— <a href=\"https://x.com/amasad/status/2130330124990222784\" data-handle=\"amasad\">@amasad</a>\n</blockquote>\n\n<p>这个故事没有配任何评论，但什么都不用说了。</p>"
+}
