@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T06:35:26.175Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "joshwoodward": {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "twitter": "https://x.com/joshwoodward"
+    },
+    "bcherny": {
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "bio": "Claude @anthropicai",
+      "twitter": "https://x.com/bcherny"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "thenanyu": {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "twitter": "https://x.com/thenanyu"
+    },
+    "realmadhuguru": {
+      "name": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
+      "twitter": "https://x.com/realmadhuguru"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "steipete": {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "twitter": "https://x.com/steipete"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "claudeai": {
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "twitter": "https://x.com/claudeai"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://www.youtube.com/watch?v=BSh9_j5MtOA"
+    }
+  },
+  "html_en": "<p class=\"lead\">The agentic era isn't coming — it's already here and shipping fast. From Claude's new hands-free assistant to Lovable's $13B vibe-coding empire, today's feed reads like a dispatch from a future that arrived slightly ahead of schedule.</p>\n\n<h2>🤖 Claude Gets Hands: Duet Leaves Research Preview</h2>\n\n<p>The biggest product news of the day belongs to Anthropic. <strong>Claude Duet</strong> — the agentic assistant that coordinates tasks across email, calendar, documents, and code — has exited its research preview and is now broadly available on Pro, Max, Ultra, and Team plans. No waitlist.</p>\n\n<p><a href=\"https://x.com/bcherny/status/2131105499487887415\" data-handle=\"bcherny\">Boris Cherny</a>, who leads the Duet product, painted a vivid picture of what daily use actually looks like:</p>\n\n<blockquote>\"I talk through my to-do list with Duet on walks, and by the time I'm back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that's running on my computer.\"</blockquote>\n\n<p>The team has also addressed a core friction point in AI assistants: the endless confirmation dialogs. As <a href=\"https://x.com/claudeai/status/2131090975585914994\">@claudeai noted</a>, Duet \"now asks about a third less often before starting email, calendar, and document-related work. You can also tell it once which steps it can take without asking.\" Higher-risk actions — payments, deletions — still require your blessing.</p>\n\n<p>Meanwhile, <a href=\"https://x.com/thsottiaux/status/2131156698006159392\" data-handle=\"thsottiaux\">Thomas Sottiaux</a> teased that Anthropic is \"entering an era of leaps and breakthroughs,\" inviting community feedback on what to improve next. The momentum feels genuine.</p>\n\n<hr>\n\n<h2>🏭 Software Factories: 70% AI-Written and Climbing</h2>\n\n<p>The <a href=\"https://x.com/mattturck/status/2131126601186189373\" data-handle=\"mattturck\">Matt Turck</a> × <a href=\"https://x.com/matanSF\" data-handle=\"matansf\">Matan Shelomi</a> conversation on Factory is essential listening for anyone building or deploying agentic systems. Watch/Listen: <a href=\"https://t.co/45YbXNnKpW\">Every piece of software will need to be continuously rewritten</a>.</p>\n\n<p>The headline stat: at Factory, <strong>70% of code is now AI-written</strong>. But Matan's more provocative claim is structural — we're not just automating the act of typing code, we're entering a world where every piece of software must be <em>continuously rewritten</em> as models improve. The bottleneck has shifted from generation to review.</p>\n\n<p>Meanwhile, <a href=\"https://x.com/rauchg/status/2131082259918938388\" data-handle=\"rauchg\">Guillermo Rauch</a> at Vercel reported their internal evals confirm the model rankings that practitioners have felt in their bones: \"Fable is the smartest model in the world by IQ. Neon is the best price-performance, most effective model you can get today.\" His team's job, he noted, has shifted \"from DX engineering to eval engineering.\"</p>\n\n<p>His more philosophical take landed with 1,600+ likes:</p>\n<blockquote>\"We'll look back on our pre-AI software engineering and think: 'we accomplished all of that by hand!?'\"</blockquote>\n\n<hr>\n\n<h2>🏗️ Lovable's $13B Bet on Non-Technical Builders</h2>\n\n<p>The <strong>Latent Space × Syntax.fm</strong> crossover episode from AEI Code in Sydney is a masterclass in how a vibe-coding startup becomes critical infrastructure. Watch/Listen: <a href=\"https://www.youtube.com/watch?v=BSh9_j5MtOA\">Inside Lovable: Engineering the $13B Vibe Coding Machine</a>.</p>\n\n<p>Fabian Hadin, Lovable's CTO, described the original vision with disarming honesty:</p>\n\n<blockquote>\"We started Lovable with really the vision we summarized in this catchphrase, 'the last piece of software.' The meaning was that for me personally, it was about the last piece of software that I will ever write. I thought, 'Okay, I'll go and create this thing, and then it will create everything else and we're done.' It honestly didn't quite work.\"</blockquote>\n\n<p>Now, with 70 million projects built and over a billion monthly visits, it clearly does work — well enough that Lovable is pushing into business registration and helping users \"make your first dollar on the internet.\" The scope is extraordinary: Stripe + Wix + Squarespace + your own app, all in a chat window. Their vibe-coded Rust rewrite of Vite (dubbed \"Orange Juice\") is a delightful signal of how far agent-driven infrastructure work has come.</p>\n\n<hr>\n\n<h2>⚖️ The Open Weights Front Heats Up</h2>\n\n<p>Two of the feed's most resonant posts pushed back against the quiet consolidation of AI power in closed systems. <a href=\"https://x.com/amasad/status/2131109776130252818\" data-handle=\"amasad\">Amjad Masad</a> of Replit went full provocation, printing the full weights of a Hugging Face language model on a T-shirt — a deliberate echo of the 1990s RSA encryption protest shirts.</p>\n\n<blockquote>\"In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt containing the full weight of a language model downloaded from Hugging Face. COME AND TRACE IT.\"</blockquote>\n\n<p>His accompanying argument: \"AI trained on public data should be a public good. At minimum, pretrained base models should be public while companies can keep private models post-trained on private data.\" <a href=\"https://x.com/garrytan/status/2131265227027312837\" data-handle=\"garrytan\">Garry Tan</a> echoed the sentiment simply: \"Keep open weight models legal.\"</p>\n\n<p>The policy stakes here are real. As model capabilities compound, the question of who controls base weights — and under what legal framework — will define the competitive landscape for years.</p>\n\n<hr>\n\n<h2>🕶️ Hardware & The AI Slop Problem</h2>\n\n<p><a href=\"https://x.com/joshwoodward/status/2131074439009947711\" data-handle=\"joshwoodward\">Josh Woodward</a> at Google is enthusiastic about the launch of AI glasses: 41 grams, 9-hour battery, live translation across 70+ languages, and a physical off switch. \"The audio is great — so good for phone calls on the go or listening to music.\" Speech-to-speech, as <a href=\"https://x.com/garrytan/status/2131100120309694571\" data-handle=\"garrytan\">Garry Tan</a> noted, \"is a huge deal for multimodal models doing real work.\"</p>\n\n<p>On the other end of the quality spectrum: <a href=\"https://x.com/petergyang/status/2131199082932977989\" data-handle=\"petergyang\">Peter Yang</a> voiced what many are feeling about AI-generated social content. \"LinkedIn is so trash with the AI slop... I swear we're going to see the death of social media if this doesn't come under control soon.\" It's a tension the industry hasn't resolved: the same tools that make builders more productive are quietly degrading the information environments they rely on.</p>\n\n<p>And <a href=\"https://x.com/levie/status/2130921538115469704\" data-handle=\"levie\">Aaron Levie</a> offered perhaps the clearest articulation of why enterprise AI adoption remains so hard, even as capabilities soar: \"Almost weekly there's a new harness best practice, a new model, a new category of capability that's been unlocked... Some of the advancements build on prior ideas, other times new systems obliterate the old ones.\" The opportunity, he argues, lies precisely in that chaos — for anyone who can translate frontier AI into enterprise reality.</p>",
+  "html_zh": "<p class=\"lead\">今天的AI行业焦点集中在两件事上：智能体时代的真正到来，以及那些把这股浪潮化为现实产品的建造者们。</p>\n\n<h2>🤖 Claude Duet 正式发布：AI助理进入\"日常运转\"阶段</h2>\n\n<p>Anthropic今日将 <strong>Claude Duet</strong> 推出研究预览，正式向 Pro、Max、Ultra 和 Team 计划用户开放，覆盖 iOS、Android、Mac 和 Web 端——无需候补名单。这不是又一个聊天机器人，而是一个真正参与你日常工作流的 AI 协作伙伴。</p>\n\n<blockquote>\n\"我在散步时和 Duet 一起梳理待办清单，等我回到家，Claude 要么已经提交了一个可用的 PR，要么代码已经落地可以直接使用。\"\n—— <a href=\"https://x.com/bcherny/status/2131105499487887415\" data-handle=\"bcherny\">@bcherny</a>\n</blockquote>\n\n<p><a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">Claude 官方账号</a>强调，Duet 在设计上更主动：<a href=\"https://x.com/claudeai/status/2131090975585914994\">它处理邮件、日历和文档相关任务时，主动询问的频率降低了约三分之一</a>，同时保留对支付、删除等高风险操作的审批机制。用户还可以一次性告知哪些步骤可以免确认直接执行。</p>\n\n<p>Anthropic 工程师 <a href=\"https://x.com/thsottiaux/status/2131156698006159392\" data-handle=\"thsottiaux\">@thsottiaux</a> 发出的两条推文获得了数千点赞，透露出团队的兴奋情绪：</p>\n\n<blockquote>\n\"我们正在进入一个飞跃与突破的时代。\"\n—— <a href=\"https://x.com/thsottiaux/status/2131156698006159392\">@thsottiaux</a>\n</blockquote>\n\n<hr>\n\n<h2>🏭 \"软件工厂\"不是比喻，而是现实</h2>\n\n<p>本周最值得深读的内容之一，是 <a href=\"https://x.com/mattturck\" data-handle=\"mattturck\">Matt Turck</a> 与 Factory CEO <a href=\"https://x.com/matanSF\" data-handle=\"matansf\">@matanSF</a> 的对谈。Watch/Listen: <a href=\"https://t.co/45YbXNnKpW\">Every piece of software will need to be continuously rewritten</a>。</p>\n\n<p>对话涵盖了智能体为何特别擅长\"大海捞针\"类工作、为何工程师终将转型为安全工程师，以及为何吹嘘\"我们有50个智能体\"完全抓错了重点。Factory 内部已有70%的代码由 AI 生成。</p>\n\n<p><a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Vercel CEO @rauchg</a> 则从实践角度给出了印证。他的团队基于真实内部缺陷用 Harbor 框架构建了高难度的 Next.js 评测集，并得出结论：</p>\n\n<blockquote>\n\"我们的工作已经从'开发者体验工程'转向了'评测工程'，目标是让智能体发挥出最佳状态。\"\n—— <a href=\"https://x.com/rauchg/status/2131082259918938388\">@rauchg</a>\n</blockquote>\n\n<blockquote>\n\"回顾 AI 之前的软件工程，我们会想：'那些东西居然都是手写出来的！？'\"\n—— <a href=\"https://x.com/rauchg/status/2131026567585521758\">@rauchg</a>\n</blockquote>\n\n<hr>\n\n<h2>💼 企业 AI 落地：最大的机会在于\"追上变化本身\"</h2>\n\n<p>Box CEO <a href=\"https://x.com/levie\" data-handle=\"levie\">@levie</a> 写下了今日最具洞见的长文之一，核心论点是：AI 在企业中扩散的阻力，不只是技术，而是跟上变化节奏本身。</p>\n\n<blockquote>\n\"几乎每周都会有新的框架最佳实践、新模型、新能力类别、新安全范式、全新的智能体编排方式涌现出来。有些进展是在已有基础上叠加的，有时新系统会直接颠覆旧系统。光是追踪哪个是哪个就已经极其困难。\"\n—— <a href=\"https://x.com/levie/status/2130921538115469704\">@levie</a>\n</blockquote>\n\n<p>他列出了四类机会：企业内部的 AI 转型角色、AI 部署公司、端到端的应用 AI 公司，以及以智能体为原生交付方式的服务公司。<a href=\"https://x.com/danshipper\" data-handle=\"danshipper\">@danshipper</a> 也在今日<a href=\"https://x.com/danshipper/status/2131080867108069781\">转发了类似观点</a>：每家公司都需要一支\"前沿团队\"。</p>\n\n<hr>\n\n<h2>🏗️ Lovable：把\"最后一款软件\"做成了一门大生意</h2>\n\n<p>本期 <strong>Latent Space</strong> 播客带来了一段精彩的深度访谈。Watch/Listen: <a href=\"https://www.youtube.com/watch?v=BSh9_j5MtOA\">Inside Lovable: Engineering the $13B Vibe Coding Machine</a>。</p>\n\n<p>Lovable 联合创始人兼 CTO Fabian Hadin 讲述了公司从\"最后一款软件\"这一愿景出发的历程——年化营收6亿美元、估值130亿美元、用户在平台上构建了超过7000万个项目。他们甚至用 AI \"vibe-coded\" 出了 Vite 的 Rust 重写版本\"Orange Juice\"。</p>\n\n<blockquote>\n\"我们以'最后一款软件'作为这段旅程的起点，意思是：这是我亲手写的最后一个软件，因为它会帮我创造其他所有东西……但老实说，一开始它根本行不通。\"\n—— Fabian Hadin，Lovable CTO\n</blockquote>\n\n<p>值得关注的是，Lovable 的野心已经远超\"建网站\"——他们正在布局帮助用户注册公司、在互联网上赚到第一笔钱。这是一个将 Stripe、Wix、WordPress 合而为一的宏大图景。</p>\n\n<hr>\n\n<h2>🔓 开源之争与硬件新品</h2>\n\n<p>在监管与开放性的战线上，<a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">@garrytan</a> 呼吁<a href=\"https://x.com/garrytan/status/2131265227027312837\">保持开放权重模型的合法地位</a>。Replit CEO <a href=\"https://x.com/amasad\" data-handle=\"amasad\">@amasad</a> 则更进一步，做了一件颇具行动派风格的事：</p>\n\n<blockquote>\n\"致敬90年代那件印有 RSA 完整代码的 T 恤——它曾是对政府加密限制的抗议——我做了一件印有从 Hugging Face 下载的完整语言模型权重的 T 恤。来追踪我吧。\"\n—— <a href=\"https://x.com/amasad/status/2131109776130252818\">@amasad</a>\n</blockquote>\n\n<p>他同时表示，用公开数据训练的 AI 模型理应成为公共产品，至少预训练基础模型应当开放。</p>\n\n<p>硬件侧，Google 的 <a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">@joshwoodward</a> 宣布 <strong>Google Glasses</strong> 正式开售：<a href=\"https://x.com/joshwoodward/status/2131074439009947711\">重41克、续航最长9小时、支持70+语言实时翻译、配备物理断开开关</a>。<a href=\"https://x.com/garrytan/status/2131100120309694571\">@garrytan 评价</a>\"语音到语音是多模态模型完成真实工作的重大突破\"。</p>"
+}
