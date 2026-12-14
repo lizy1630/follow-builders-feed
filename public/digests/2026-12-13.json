@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T06:32:37.244Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "joshwoodward": {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "twitter": "https://x.com/joshwoodward"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "thenanyu": {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "twitter": "https://x.com/thenanyu"
+    },
+    "realmadhuguru": {
+      "name": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
+      "twitter": "https://x.com/realmadhuguru"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "ryolu_": {
+      "name": "Ryo Lu",
+      "handle": "ryolu_",
+      "bio": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
+      "twitter": "https://x.com/ryolu_"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "sama": {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "twitter": "https://x.com/sama"
+    },
+    "no-priors": {
+      "name": "No Priors",
+      "handle": "no-priors",
+      "bio": "Podcast: How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo"
+    }
+  },
+  "html_en": "<p class=\"lead\">GPT-6.3 Astra is having a moment — and the broader question it raises is whether we're watching a capability jump or a paradigm shift. Today's feed suggests it might be both.</p>\n\n<h2>The Model Everyone's Talking About</h2>\n\n<p>If there's one thing unifying today's builder chatter, it's <strong>GPT-6.3 Astra</strong> — OpenAI's latest, which appears to have landed with genuine force rather than the usual hype-then-disappointment cycle. <a href=\"https://x.com/sama\" data-handle=\"sama\">Sam Altman</a> set the tone:</p>\n\n<blockquote>\"6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and it can even order you a lobster salad.\" — <a href=\"https://x.com/sama/status/2131870791688175710\">@sama</a></blockquote>\n\n<p>The reaction from builders was immediate and enthusiastic. <a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> <a href=\"https://x.com/garrytan/status/2131933774892118036\">declared</a> that \"using Astra 6.3 to fix every project I am working on simultaneously is way more fun than even a Saturday playing GTA6\" — which, given the reception GTA6 is getting (more on that below), is saying something.</p>\n\n<p><a href=\"https://x.com/danshipper\" data-handle=\"danshipper\">Dan Shipper</a> went deeper, <a href=\"https://x.com/danshipper/status/2131880392089075846\">visualizing Astra 6.3's \"Persistent mode\"</a> across different compute tiers on the same codebase cleanup task — high vs. xhigh vs. persistent — showing measurable quality differences that matter for real production work.</p>\n\n<p>Meanwhile, <a href=\"https://x.com/thsottiaux\" data-handle=\"thsottiaux\">@thsottiaux</a> is giving away 500 free Pro 100 codes to let skeptics try it themselves, and after speed issues earlier in the day, <a href=\"https://x.com/thsottiaux/status/2131869234397696476\">announced</a> \"speeds are back within target. Go wild.\" The model even passed a creative stress test: he <a href=\"https://x.com/thsottiaux/status/2131944016975696273\">asked Astra</a> to browse a thread, pick 10 impressive non-game/animation examples, and auto-edit a highlight video with music to post back to X.</p>\n\n<hr>\n\n<h2>AI as the Family Handyman</h2>\n\n<p>Some of the most resonant use cases aren't about discovering new math — they're about fixing the ethernet cable your parents have been living with for years. <a href=\"https://x.com/nikunj\" data-handle=\"nikunj\">Nikunj</a> <a href=\"https://x.com/nikunj/status/2131728344714772732\">shared</a> what happened when he came home after 18 months and \"unleashed all the latest models\" on his parents' house:</p>\n\n<blockquote>\"In just an hour, it was able to spot a dead ethernet cable that was hobbling the internet and boosted speed by 3x... unbloated both the living TV and parents TV and made its UX far far better... custom built a security camera app that is far superior than the random junk the consultant put up. All with a literal 'claude look at the network, look up all my twitter bookmarks and fix please.'\" — <a href=\"https://x.com/nikunj/status/2131728344714772732\">@nikunj</a></blockquote>\n\n<p>His next planned task: having the model review every subscription his parents pay for and attempt to haggle. \"That,\" he notes, \"is the true test.\" It's a small story that captures something large — the gap between AI capability and everyday deployment is closing fast, and the beneficiaries aren't just tech workers.</p>\n\n<hr>\n\n<h2>Devin at $1.3B: The Agentic Coding Reality Check</h2>\n\n<p>Away from the model launch noise, the <strong>No Priors</strong> podcast dropped a substantial conversation with <a href=\"https://x.com/cognitionai\" data-handle=\"cognitionai\">Cognition</a> CEO <a href=\"https://www.youtube.com/watch?v=K-7ml6dpVJo\" data-handle=\"scottwu\">Scott Wu</a> on how Devin went from zero to $1.3 billion in revenue in two years. Watch/Listen: <a href=\"https://www.youtube.com/watch?v=K-7ml6dpVJo\">How Devin Hit $1.3B in 2 Years — No Priors</a></p>\n\n<p>Wu's headline claim is that Citibank cut 30% of its outsourcing spend over 2026 because of Devin — a figure that, if accurate, represents the kind of enterprise displacement that moves beyond demo and into economic reality. His framing on software employment is worth quoting at length:</p>\n\n<blockquote>\"Around the year 2000, there were less than a million software engineers in the world... now there's 35 million. It's not because software's gotten way harder to build. It's actually gotten way easier, and we've just built so much more of it. I think that continues to be the case — the number of people who are able to go and build products is way bigger today than it ever was before.\" — Scott Wu, <a href=\"https://www.youtube.com/watch?v=K-7ml6dpVJo\">No Priors</a></blockquote>\n\n<p>He also opened with a line that will either age very well or very badly: <em>\"I firmly believe that someday Devin will replace me as CEO.\"</em> Whether that reads as visionary or performative probably depends on where Devin's benchmark numbers are in 18 months.</p>\n\n<p><a href=\"https://x.com/levie\" data-handle=\"levie\">Box CEO Aaron Levie</a> added the broader macro frame on X: \"The leverage you're seeing in software engineering will flow into gaming, film production, manufacturing, robotics, life sciences, finance, and many other fields... Crazy times.\"</p>\n\n<hr>\n\n<h2>Meanwhile, in the Other Kind of Open World</h2>\n\n<p>GTA 6 is apparently giving the AI industry a run for its attention. <a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> <a href=\"https://x.com/petergyang/status/2131891791440019772\">posted a 70-hour review</a> that's circulating in the builder community — and the kicker is a pointed observation about craft vs. automation:</p>\n\n<blockquote>\"It's clear that every corner of this game was handcrafted because someone cared about every NPC line, random event, and little detail. I don't think any AI is capable of generating anything close to this without human guidance. I'm looking forward to more masterpieces from game devs who care about craft AND can wield the best AI tools to make their dreams a reality VS one-shot slop.\" — <a href=\"https://x.com/petergyang/status/2131891791440019772\">@petergyang</a></blockquote>\n\n<p>It's a useful counterweight to the day's euphoria — a reminder that the most beloved creative works still reflect something AI can accelerate but not yet replace: genuine human obsession with the details. Meanwhile, <a href=\"https://x.com/trq212\" data-handle=\"trq212\">@trq212</a> <a href=\"https://x.com/trq212/status/2131839966821163019\">is thinking smaller</a>: \"I would love more high quality 'short form' games — like I'd play for 30 min to 1 hour and pay $5\" — a format that AI-assisted development might actually make economically viable at scale.</p>\n\n<hr>\n\n<h2>Odds & Ends</h2>\n\n<p><a href=\"https://x.com/swyx\" data-handle=\"swyx\">Swyx</a> is <a href=\"https://x.com/swyx/status/2131660072971342019\">evangelizing hard</a> for <a href=\"https://x.com/bramus\" data-handle=\"bramus\">@bramus</a>' browser search component: \"anyone building any app with search at all should drop in this component immediately.\" 529 likes suggests the recommendation landed. And <a href=\"https://x.com/mattturck\" data-handle=\"mattturck\">Matt Turck</a> <a href=\"https://x.com/mattturck/status/2131861031291125829\">captured the ambient mood</a> of AI Twitter perfectly: \"Years of hot takes on X only to get mogged in one day by an account named Dario Amodei's Horse.\"</p>",
+  "html_zh": "<p class=\"lead\">GPT-6.3 Astra 正在重新定义\"能干\"的边界——从修复父母家的网络到帮银行削减数十亿开支，这款模型本周成为了科技圈最热的话题。</p>\n\n<h2>🚀 Astra 时刻：一款模型统治舆论场</h2>\n\n<p>如果本周有一个词主导了 AI 从业者的 timeline，那就是 <strong>GPT-6.3 Astra</strong>。OpenAI CEO <a href=\"https://x.com/sama\" data-handle=\"sama\">Sam Altman</a> 用一条推文概括了这款模型的野心：</p>\n\n<blockquote>\n\"6.3 Astra 能构建复杂软件系统、发现新数学、自动化大量枯燥工作、控制机器人……它甚至能帮你点一份龙虾沙拉。\" —— <a href=\"https://x.com/sama/status/2131870791688175710\" data-handle=\"sama\">@sama</a>\n</blockquote>\n\n<p>Y Combinator 总裁 <a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> 更是直接拿它与当周另一款现象级产品 GTA 6 做对比：</p>\n\n<blockquote>\n\"用 Astra 6.3 同时修复我手头所有项目，比花一个周六玩 GTA6 还要好玩。\" —— <a href=\"https://x.com/garrytan/status/2131933774892118036\" data-handle=\"garrytan\">@garrytan</a>\n</blockquote>\n\n<p><a href=\"https://x.com/danshipper\" data-handle=\"danshipper\">Dan Shipper</a> 则做了一次清晰的<a href=\"https://x.com/danshipper/status/2131880392089075846\">可视化实验</a>，对比了 Astra 在 high、xhigh 和 persistent 三种模式下重构同一个\"vibe-coded slop 代码库\"的表现，结论是 persistent 模式带来了质的飞跃。模型速度短暂受限后，<a href=\"https://x.com/thsottiaux\" data-handle=\"thsottiaux\">@thsottiaux</a> 一句\"<a href=\"https://x.com/thsottiaux/status/2131869234397696476\">速度已恢复正常，尽情使用</a>\"收获了近 5600 个赞。</p>\n\n<hr>\n\n<h2>🔧 AI 进家门：最真实的\"超级助手\"测试</h2>\n\n<p>本周最接地气的 AI 使用案例，来自投资人 <a href=\"https://x.com/nikunj\" data-handle=\"nikunj\">@nikunj</a>。他回家探亲，顺手用 Claude 给父母家做了一次\"科技大扫除\"：</p>\n\n<blockquote>\n\"不到一小时，它发现了一根让网速缩水的死网线，速度提升了三倍；清理了电视的臃肿软件，大幅改善了界面；还定制开发了一个远优于之前顾问装的安全摄像头应用——全程只需要一句'Claude，看看网络，翻翻我的 Twitter 收藏夹，帮我修好'。\" —— <a href=\"https://x.com/nikunj/status/2131728344714772732\" data-handle=\"nikunj\">@nikunj</a>\n</blockquote>\n\n<p>这个场景——一句自然语言指令，AI 自主完成多步骤任务——正是\"智能体\"概念从 PPT 走向日常的缩影。</p>\n\n<hr>\n\n<h2>💼 Devin 的商业路径：从 0 到 13 亿美元只用了两年</h2>\n\n<p>在播客 <em>No Priors</em> 的最新一期中，Cognition CEO <a href=\"https://x.com/cognition_labs\" data-handle=\"cognition_labs\">Scott Wu</a> 讲述了 Devin 如何从\"遭受两极化攻击的病毒视频\"成长为服务花旗银行、美国政府的企业级产品。</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/watch?v=K-7ml6dpVJo\">How Devin Hit $1.3B in 2 Years — No Priors</a></p>\n\n<blockquote>\n\"花旗银行的 Jane Fraser 在财报电话会上表示，整个 2026 年他们削减了 30% 的外包支出。\" —— Scott Wu，No Priors 播客\n</blockquote>\n\n<p>对于\"AI 会消灭程序员\"的担忧，Scott Wu 给出了一个历史视角：</p>\n\n<blockquote>\n\"2000 年前后，全球软件工程师不足百万。而现在有 3500 万。软件没有变难——它变容易了，于是我们构建了更多东西。我认为这个趋势会继续。\" —— Scott Wu\n</blockquote>\n\n<p>他甚至预言，Devin 有一天将取代他本人担任 CEO：\"任何特定类型的知识工作，都没有理由认为计算机无法完成。\"</p>\n\n<hr>\n\n<h2>🎮 GTA 6 与 AI：两种\"工艺\"的对话</h2>\n\n<p>本周另一条并行叙事，是 GTA 6 的发布。AI 产品人 <a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> 在打完 70 小时后写下了一段耐人寻味的感受：</p>\n\n<blockquote>\n\"很显然，这款游戏的每个角落都是由真正在乎细节的人手工打磨的——每一句 NPC 台词、每一个随机事件。我不认为任何 AI 能在没有人类引导的情况下生成出接近这种水平的东西……我期待更多既在乎工艺、又能善用最佳 AI 工具的游戏开发者。\" —— <a href=\"https://x.com/petergyang/status/2131891791440019772\" data-handle=\"petergyang\">@petergyang</a>\n</blockquote>\n\n<p>与此同时，<a href=\"https://x.com/trq212\" data-handle=\"trq212\">@trq212</a> 的一句话引发了近 2000 人共鸣：</p>\n\n<blockquote>\n\"我想要更多高质量的'短游戏'——玩 30 到 60 分钟，愿意为此付 5 美元。\" —— <a href=\"https://x.com/trq212/status/2131839966821163019\" data-handle=\"trq212\">@trq212</a>\n</blockquote>\n\n<p>这或许正是 AI 辅助游戏开发的下一个机会窗口：不是复制 Rockstar 的规模，而是降低精品体验的门槛。</p>\n\n<hr>\n\n<h2>⚡ 快讯与金句</h2>\n\n<ul>\n  <li>Box CEO <a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a> 指出，代码能力的提升将依次溢出到<a href=\"https://x.com/levie/status/2131805294619676965\">游戏、影视、制造、机器人、生命科学和金融</a>等领域——因为这些行业都已建立起数字工具基础。</li>\n  <li><a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> 强烈推荐 <a href=\"https://x.com/bramus\" data-handle=\"bramus\">@bramus</a> 的<a href=\"https://x.com/swyx/status/2131660072971342019\">搜索组件</a>，认为\"任何做搜索功能的 app 都应该立刻接入\"，获得 500+ 点赞。</li>\n  <li>开发者 <a href=\"https://x.com/ryolu_\" data-handle=\"ryolu_\">@ryolu_</a> 用 GPT-6.3 Astra 将台湾日月潭的旅行体验转化为一个<a href=\"https://x.com/ryolu_/status/2131953317786083708\">实时 WebGPU 浏览器场景</a>，日落与雨声俱全。</li>\n  <li>投资人 <a href=\"https://x.com/mattturck\" data-handle=\"mattturck\">Matt Turck</a> 自嘲：在 X 上发了多年热评，结果被一个叫\"Dario Amodei's Horse\"的账号<a href=\"https://x.com/mattturck/status/2131861031291125829\">一天就比下去了</a>。</li>\n</ul>"
+}
