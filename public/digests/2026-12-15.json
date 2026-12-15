@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T06:35:40.457Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "joshwoodward": {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "twitter": "https://x.com/joshwoodward"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "thenanyu": {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "twitter": "https://x.com/thenanyu"
+    },
+    "googlelabs": {
+      "name": "Google Labs",
+      "handle": "GoogleLabs",
+      "bio": "Google’s home for our latest AI tools and experiments.",
+      "twitter": "https://x.com/GoogleLabs"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "alexalbert__": {
+      "name": "Alex Albert",
+      "handle": "alexalbert__",
+      "bio": "Research @AnthropicAI",
+      "twitter": "https://x.com/alexalbert__"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "steipete": {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "twitter": "https://x.com/steipete"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "sama": {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "twitter": "https://x.com/sama"
+    },
+    "claudeai": {
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "twitter": "https://x.com/claudeai"
+    },
+    "unsupervised-learning": {
+      "name": "Unsupervised Learning",
+      "handle": "unsupervised-learning",
+      "bio": "Podcast: Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model",
+      "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y"
+    }
+  },
+  "html_en": "<p class=\"lead\">Computer agents are having their moment — not in some distant future, but right now, today, with multiple major launches landing simultaneously and a growing consensus that the bottleneck has shifted from capability to deployment.</p>\n\n<hr>\n\n<h2>🚀 The Agent Avalanche: OpenAI, Google, and Anthropic All Ship at Once</h2>\n\n<p>It's rare to see the three dominant AI labs each drop meaningful product updates on the same day. But here we are. <a href=\"https://x.com/sama\" data-handle=\"sama\">Sam Altman</a> set the tone early, teasing \"magic\" before confirming the launch of <strong>Skydive</strong> — OpenAI's new fast computer-use agent:</p>\n\n<blockquote>\n\"Skydive is very fast and when it works well you feel like a superhero. It is a small reminder of how much better technology can get.\" — <a href=\"https://x.com/sama/status/2132570430586376613\">@sama</a>\n</blockquote>\n\n<p>The speed angle matters. <a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> <a href=\"https://x.com/swyx/status/2132643502832169199\">noted</a> that just six months ago, computer use was widely dismissed as \"so slow that a new training paradigm was needed.\" What changed? <a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">@petergyang</a> has a theory:</p>\n\n<blockquote>\n\"What unlocked Skydive's faster computer use are models that understand video and audio — which afaik both OpenAI and Gemini now have.\" — <a href=\"https://x.com/petergyang/status/2132699950538805428\">@petergyang</a>\n</blockquote>\n\n<p><a href=\"https://x.com/danshipper\" data-handle=\"danshipper\">Dan Shipper</a> published a <a href=\"https://x.com/danshipper/status/2132636143149887702\">vibe check on Skydive</a> and <a href=\"https://x.com/danshipper/status/2132646244057034927\">a fuller take at Every</a>. Meanwhile, <a href=\"https://x.com/alexalbert__\" data-handle=\"alexalbert__\">@alexalbert__</a> captured the feeling of real-time AI coaching:</p>\n\n<blockquote>\n\"This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're Tony Stark. Soon it'll be normal to prop up a camera and get coached in realtime on anything from soldering to your golf swing.\" — <a href=\"https://x.com/alexalbert__/status/2132636504531046574\">@alexalbert__</a>\n</blockquote>\n\n<p>On the Google side, <a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a> announced a new Gemini agent experience — a persistent, conversational thread designed for background tasks. The product signal he shared was quietly telling:</p>\n\n<blockquote>\n\"It crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back.\" — <a href=\"https://x.com/joshwoodward/status/2132521071551402326\">@joshwoodward</a>\n</blockquote>\n\n<p>And <a href=\"https://x.com/steipete\" data-handle=\"steipete\">@steipete</a> highlighted what's powering the broader shift — Google's Astra now handles audio and video natively:</p>\n\n<blockquote>\n\"There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start.\" — <a href=\"https://x.com/steipete/status/2132570587646365909\">@steipete</a>\n</blockquote>\n\n<hr>\n\n<h2>📱 Claude Gets Tangible: Home Screen Widgets Arrive</h2>\n\n<p>While OpenAI and Google competed for agentic headlines, Anthropic made a quieter but potentially sticky move: <a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">Claude</a> can now build custom home screen widgets directly from a prompt.</p>\n\n<blockquote>\n\"Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\" — <a href=\"https://x.com/claudeai/status/2132534213522149429\">@claudeai</a>\n</blockquote>\n\n<p>Android users get an extra touch — the ability to scroll through and type directly into widgets. The move is subtle but strategically significant: Claude is now competing not just for tab real estate, but for home screen real estate. <a href=\"https://x.com/adityaag\" data-handle=\"adityaag\">@adityaag</a> put it bluntly:</p>\n\n<blockquote>\n\"I don't think Apple has any clue about how much their software/OS/app stack is getting disrupted right now. And yes sure, let's keep on talking about SiriAI which can't even do speech-to-text.\" — <a href=\"https://x.com/adityaag/status/2132698868924170478\">@adityaag</a>\n</blockquote>\n\n<hr>\n\n<h2>🏗️ Infrastructure Catches Up: Vercel + Bot, and the Agent Stack Matures</h2>\n\n<p><a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> announced that <strong>Bot</strong> — which he called \"the best agent interface\" — is now running on Vercel's deployment infrastructure, framing it as a full-stack business-in-a-box:</p>\n\n<blockquote>\n\"A team of Bots can now build and operate an end-to-end online business of any kind, at any scale. From one visitor to billions.\" — <a href=\"https://x.com/rauchg/status/2132615010811851148\">@rauchg</a>\n</blockquote>\n\n<p>It's a telling partnership: as agents get better at building things, the question of where those things run becomes immediately relevant. The agent layer and the infrastructure layer are converging faster than most predicted.</p>\n\n<hr>\n\n<h2>📊 The Data Wall Debate: Synthetic Data, RL, and What Ilya Got Wrong</h2>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/watch?v=dL4GstJ-s-Y\">Unsupervised Learning Ep 99 — What's Next for AI Training Data</a></p>\n\n<p>The Unsupervised Learning podcast dug into the evolving theory of training data with Ari from Datalogy — now a unicorn founder. The conversation ranged from the foundational shift from supervised to self-supervised learning, to whether the \"data wall\" was ever real. On Ilya Sutskever's famous warning that the internet was running out:</p>\n\n<blockquote>\n\"I would definitely say Ilya is generally right, but I do think he's been pretty wrong on this one. The importance of synthetic data as a way to break through the data wall has been a really critical aspect and has changed things pretty dynamically. But frankly, there's a core premise he had there — that we had exhausted the entire public Internet — I just don't think that's true.\"\n</blockquote>\n\n<p>Ari traced the real revolution not to the transformer architecture but to self-supervised learning — a point he conceded sounds like a plug for the podcast name, but holds up analytically. The key insight: once you can generate labels from within the data itself, you go from millions of labeled examples to training on \"all the data that's ever existed in the world.\" The current challenge isn't scarcity anymore — it's curation at scale. As Ari noted, in a compute-limited world, showing a model <em>everything</em> naively is now actively harmful to results.</p>\n\n<hr>\n\n<h2>🏰 Moats in the Age of 100x Acceleration</h2>\n\n<p><a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a> offered one of the more grounded strategic takes of the day — worth quoting at length:</p>\n\n<blockquote>\n\"You have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X... All of this will come out orders of magnitude faster than before, which means your moat can't precisely just be the digital output of your organization as it often could have been in the past. Moats over the long run are things that can't be accelerated at that rate: laws of physics issues, network effects amongst users or customers, building trust with customers, amassing large amounts of data, dealing with regulations or IP deeply, building unique expertise based on customer feedback loops that can't be captured in the models.\" — <a href=\"https://x.com/levie/status/2132709049334734938\">@levie</a>\n</blockquote>\n\n<p>It's a useful frame for a day like today, when product launches are coming so fast that the differentiation question becomes urgent. If everyone can ship an agent, the race moves to trust, data, and distribution — things that are, by definition, slower to build.</p>",
+  "html_zh": "<p class=\"lead\">今天的AI圈热闹非凡：OpenAI的\"Skydive\"计算机使用功能横空出世，Gemini推出持续对话代理，Claude带来主屏幕小组件——三大巨头同日发力，标志着AI从\"工具\"向\"贴身助手\"的全面跃迁。</p>\n\n<h2>🚀 Skydive降落：OpenAI的计算机使用时代来临</h2>\n\n<p>今日最大的惊喜来自OpenAI。<a href=\"https://x.com/sama\" data-handle=\"sama\">Sam Altman</a>用一贯的克制语气写道：</p>\n\n<blockquote><a href=\"https://x.com/sama/status/2132570430586376613\">\"Skydive非常快，当它运行顺畅时，你会感觉自己像个超级英雄。这是一个小小的提醒——技术还能变得好得多。\"</a></blockquote>\n\n<p>这句话背后的分量不小。就在六个月前，\"计算机使用\"还被普遍认为太慢、需要全新训练范式才能拯救。<a href=\"https://x.com/swyx/status/2132643502832169199\" data-handle=\"swyx\">@swyx</a>贴出了当时的评论截图，语气颇有几分\"打脸\"的意味。</p>\n\n<p>是什么解锁了速度？<a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">@petergyang</a>给出了他的判断：</p>\n\n<blockquote><a href=\"https://x.com/petergyang/status/2132699950538805428\">\"解锁Skydive更快速计算机使用的，是能够理解视频和音频的模型——据我所知，OpenAI和Gemini现在都具备了这一能力。\"</a></blockquote>\n\n<p>他还亲自用Skydive打了几局《星际争霸2》，结论是：宏观操作不错，微操还差点意思，能打败\"简单\"电脑，对付\"困难\"电脑还力不从心。早期探索者的真实反馈，往往比官方演示更有参考价值。<a href=\"https://x.com/danshipper\" data-handle=\"danshipper\">Dan Shipper</a>也发布了他的<a href=\"https://x.com/danshipper/status/2132636143149887702\">Skydive深度体验</a>，值得一读。</p>\n\n<hr>\n\n<h2>💬 Gemini的\"持续线程\"：像发短信一样用AI</h2>\n\n<p>Google方面同样不甘示弱。<a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a>宣布了全新Gemini代理的正式上线，覆盖美国、加拿大、澳大利亚和韩国，且<strong>完全免费</strong>：</p>\n\n<blockquote><a href=\"https://x.com/joshwoodward/status/2132521071551402326\">\"新的Gemini代理是一个连续线程，就像给一个可信赖的助手发短信，处理快速问题和后台任务。上周我们有个重要的里程碑：当我们暂时关闭它时，用户纷纷抱怨、要求把它找回来。\"</a></blockquote>\n\n<p>这个细节耐人寻味。用户开始\"依赖\"一个AI助手，而不仅仅是\"使用\"它——这或许才是产品真正成熟的标志。Woodward补充说，常规聊天功能仍然是写作、编程和深度工作的最佳场所，两者并行不悖。</p>\n\n<p>与此同时，<a href=\"https://x.com/steipete\" data-handle=\"steipete\">@steipete</a>对Google Astra原生理解音频和视频的能力颇为兴奋：</p>\n\n<blockquote><a href=\"https://x.com/steipete/status/2132570587646365909\">\"现在Astra能原生理解音频和视频，而不再依赖技巧或转录，大量使用场景变得更好、更快、更便宜。这只是个开始。\"</a></blockquote>\n\n<hr>\n\n<h2>📱 Claude的小组件：AI终于住进了你的主屏幕</h2>\n\n<p>Anthropic今天的动作相对低调，但可能是三者中最\"日常化\"的一步。<a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">Claude官方</a>宣布推出主屏幕小组件功能，现已在iOS和Android上进入测试版：</p>\n\n<blockquote><a href=\"https://x.com/claudeai/status/2132534213522149429\">\"用自然语言描述你想看到的内容——比如下次会议的笔记，或者匹克球记分板——Claude就会帮你构建。小组件可以连接你的应用并实时更新。\"</a></blockquote>\n\n<p>Android用户还可以直接在小组件内滚动和输入，比如整理按货架分类的购物清单。这不是什么革命性的能力跃升，却是AI融入日常生活最自然的一步——随手可及，不必每次都打开应用。</p>\n\n<hr>\n\n<h2>🏰 护城河在哪里：AI时代的竞争壁垒再思考</h2>\n\n<p>在产品发布的喧嚣之外，<a href=\"https://x.com/levie\" data-handle=\"levie\">Box CEO Aaron Levie</a>写了一段值得细读的思考：</p>\n\n<blockquote><a href=\"https://x.com/levie/status/2132709049334734938\">\"你必须假设处理或生产任何数字内容所需的时间和精力被加速了至少100倍。软件、研究、洞察、娱乐、制造设计……这一切都将以比以前快几个数量级的速度产出。这意味着你的护城河不能仅仅是你组织的数字输出本身。\"</a></blockquote>\n\n<p>他认为，真正持久的壁垒在于那些<em>无法被100倍加速</em>的东西：物理定律的限制、用户或客户之间的网络效应、建立客户信任、积累大量数据、处理监管或知识产权、以及基于客户反馈循环形成的独特专业知识。这个框架简洁而实用，值得每一个正在思考AI战略的从业者收藏。</p>\n\n<p>与此同时，训练数据领域的讨论也在深入推进。在播客 <a href=\"https://www.youtube.com/watch?v=dL4GstJ-s-Y\">Unsupervised Learning第99期</a>中，Datalogy创始人Ari深度拆解了数据演进史——从ImageNet时代的人工标注，到自监督学习解放数据瓶颈，再到今天合成数据的崛起。他的核心观点：</p>\n\n<blockquote>\"我认为Ilya总体上是对的，但在'互联网数据已耗尽'这一前提上他错了。合成数据作为突破数据墙的方式，已经非常关键地改变了格局。\"</blockquote>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/watch?v=dL4GstJ-s-Y\">Ep 99: What's Next for AI Training Data</a></p>\n\n<hr>\n\n<h2>⚡ 快讯拾遗</h2>\n\n<p><strong>Bot × Vercel：</strong> <a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> 宣布 Bot 代理接口与 Vercel 部署基础设施完成整合，<a href=\"https://x.com/rauchg/status/2132615010811851148\">声称\"一支Bot团队现在可以构建和运营任何规模的完整在线业务\"</a>——从一个访客到数十亿。</p>\n\n<p><strong>Apple的焦虑：</strong> <a href=\"https://x.com/adityaag\" data-handle=\"adityaag\">@adityaag</a> 毫不客气：<a href=\"https://x.com/adityaag/status/2132698868924170478\">\"我认为Apple完全不清楚他们的软件/OS/应用生态正在被颠覆的程度。\"</a> 而Siri连语音转文字都还没做好。</p>\n\n<p><strong>AI实时辅导：</strong> <a href=\"https://x.com/alexalbert__\" data-handle=\"alexalbert__\">Alex Albert</a> 分享了一个场景——<a href=\"https://x.com/alexalbert__/status/2132636504531046574\">AI实时观看你工作并像钢铁侠一样引导你完成任何事</a>，从焊接到高尔夫挥杆。\"不久之后，架起一台摄像头、获得实时指导，将成为日常。\"</p>\n\n<p><strong>谈薪资的新均势：</strong> <a href=\"https://x.com/mattturck\" data-handle=\"mattturck\">Matt Turck</a> 观察到一个有趣现象：<a href=\"https://x.com/mattturck/status/2132569245603045706\">求职者开始用AI生成\"谈判邮件清单\"，推高了薪酬谈判结果</a>。他调侃道：\"当资本还能欺负不知情的劳动者时，日子要有趣得多。\"</p>"
+}
