@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T06:26:44.997Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "joshwoodward": {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "twitter": "https://x.com/joshwoodward"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "googlelabs": {
+      "name": "Google Labs",
+      "handle": "GoogleLabs",
+      "bio": "Google’s home for our latest AI tools and experiments.",
+      "twitter": "https://x.com/GoogleLabs"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "ryolu_": {
+      "name": "Ryo Lu",
+      "handle": "ryolu_",
+      "bio": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
+      "twitter": "https://x.com/ryolu_"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "steipete": {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "twitter": "https://x.com/steipete"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "sama": {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "twitter": "https://x.com/sama"
+    },
+    "claudeai": {
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "twitter": "https://x.com/claudeai"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://www.youtube.com/@LatentSpacePod"
+    }
+  },
+  "html_en": "<p class=\"lead\">Google's product machine is in full swing, agent infrastructure is quietly becoming big business, and the vibe coding wave is washing over mainstream culture — all in one busy news cycle.</p>\n\n<h2>🎵 Google Goes Full Studio: Lyria 4 and the Gemini Decision Engine</h2>\n\n<p>Google dropped two significant model releases today, and together they sketch a portrait of where the company is placing its bets: multimodal utility at scale, priced aggressively.</p>\n\n<p>The splashier of the two is <strong>Lyria 4</strong>, Google's new music generation model, which <a href=\"https://x.com/joshwoodward/status/2132899782121365980\" data-handle=\"joshwoodward\">@joshwoodward</a> framed as a shift from generation to <em>co-production</em>:</p>\n\n<blockquote>\"One bad bridge used to mean trashing a great chorus. But now you can swap stems or genres, rewrite lyrics, translate vocals, or build around your own recordings without starting over.\"</blockquote>\n\n<p>Studio-grade 48kHz tracks up to five minutes, lyric translation in 28 languages, and the ability to turn a hummed melody into an instrument — it's available now in <a href=\"https://flow.google\" data-handle=\"googleflowmusic\">Google Flow Music</a> and the Gemini API. <a href=\"https://x.com/GoogleLabs/status/2132900886397796709\" data-handle=\"googlelabs\">@GoogleLabs</a> announced it in a post explicitly designed to be sung aloud to coworkers, which is either charming or unhinged depending on your Monday morning mood.</p>\n\n<p>The quieter but arguably more commercially significant release is <strong>Gemini Decision 2</strong> — a multimodal classification model that processes text, audio, and PDFs in one pass across a 256K context window, now sitting at #1 on the Artificial Analysis Decision Index. The pricing is striking: <strong>$0.10 per million input tokens, $0 for output</strong>. As <a href=\"https://x.com/joshwoodward/status/2132967719947633087\" data-handle=\"joshwoodward\">@joshwoodward</a> put it:</p>\n\n<blockquote>\"Don't duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass.\"</blockquote>\n\n<p>At 143ms median latency and zero output cost, this is clearly aimed at high-volume enterprise workflows where every millisecond and fraction-of-a-cent matters.</p>\n\n<hr>\n\n<h2>⚙️ Agent Evals Grow Up: Harbor Becomes Manifest</h2>\n\n<p>The most substantive story in today's feed comes from the <a href=\"https://www.youtube.com/@LatentSpacePod\">Latent Space podcast</a>, where <a href=\"https://x.com/swyx/status/2132969891343090109\" data-handle=\"swyx\">@swyx</a> sat down with Alex Shaw to announce the commercialization of Harbor — the open-source framework that has quietly become <em>the</em> standard for agent evaluations — into a company called <strong>Manifest</strong>.</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">How Harbor Became the Standard for AI Agent Evals — Latent Space Pod</a></p>\n\n<p>The scale numbers Shaw shared are staggering: Harbor now processes <strong>over 600 trillion tokens and $400 million in token spend per week</strong>. That's not a benchmark tool anymore — that's infrastructure.</p>\n\n<p>Shaw traced Harbor's origins to Terminal Bench, an early attempt to define what general-purpose computer tasks an agent could solve via a terminal. The key insight that led to Harbor was a recognition of limits:</p>\n\n<blockquote>\"There is no realistic way that we, as benchmark builders, could build a single benchmark that represents that broad of a distribution. So that is the original thing that pushed us towards wanting to build Harbor — give everybody the tools that we use to build Terminal Bench so that they can build benchmarks for the use cases that they specifically care about.\"</blockquote>\n\n<p>Manifest is launching with <strong>Harbor Hub</strong>, which simplifies managing RL environments, rollouts, and results — relevant to both model makers doing training runs and enterprise teams building production agents. Terminal Bench itself is now at version 4.1, with 5 on the way.</p>\n\n<p>Swyx had called this shot publicly back in February: <em>\"If you're not in the RLFT industry, you do not understand how quickly Harbor Framework has come to completely dominate the landscape right now for RL Infra and evals.\"</em> Today's announcement is that call cashing out.</p>\n\n<hr>\n\n<h2>🤖 Claude Consolidates: Salesforce, Science, and Social Profiles</h2>\n\n<p>Anthropic's Claude had a quietly busy day on the product front. <a href=\"https://x.com/claudeai/status/2132962348159676551\" data-handle=\"claudeai\">@claudeai</a> announced that its <strong>Salesforce integration</strong> is now generally available — covering Sales, Marketing, Revenue Cloud, and B2B Commerce — on Team and Enterprise plans. The timing lands nicely alongside a wry observation from <a href=\"https://x.com/mattturck/status/2132889776088817790\" data-handle=\"mattturck\">@mattturck</a>:</p>\n\n<blockquote>\"𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.): a noun phrase referring to the process of convincing large corporations that Anthropic cannot do the thing you're selling out of the box.\"</blockquote>\n\n<p>Meanwhile, <strong>Claude Science</strong> — the standalone research tool — is being folded into the main Claude product, with the standalone app shutting down tomorrow for most plans. And in a more consumer-facing move, <a href=\"https://x.com/claudeai/status/2132933995763511721\" data-handle=\"claudeai\">Claude users can now claim usernames and public profiles</a>, sharing artifacts they've built and browsing what others have made. It's a small but meaningful step toward Claude as platform, not just product.</p>\n\n<hr>\n\n<h2>🏗️ Replit Eats Its Own Cooking</h2>\n\n<p><a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> at Replit is pushing the \"dogfooding\" concept to its logical extreme. Asked the perennial question — \"Is Replit built with Replit?\" — his answer has evolved:</p>\n\n<blockquote>\"It's even more radical now: Nearly all work at Replit is done in Replit. Mega-bootstrapping.\"</blockquote>\n\n<p>The concrete proof point: Replit's own AI agent, <a href=\"https://x.com/amasad/status/2132894608556486732\">Replit Missions, was used to optimize Replit's billing infrastructure</a> — making it 9x faster for large customers, cutting database writes by 77%, and formally proving the billing math correct in Lean. That last detail — <em>formally proved in Lean</em> — is the kind of thing that would have sounded like science fiction two years ago.</p>\n\n<hr>\n\n<h2>🎮 Vibe Coding Goes Mainstream (For Better and Worse)</h2>\n\n<p>The cultural moment for AI-assisted game development arrived visibly today: <a href=\"https://x.com/trq212/status/2133000468104413515\" data-handle=\"trq212\">@trq212 noted</a> that the top two streams on Twitch were vibe coding sessions, drawing thousands of concurrent viewers. The number is striking — this is no longer a niche developer curiosity.</p>\n\n<p>But with scale comes signal worth heeding. <a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">@petergyang</a>, drawing on three years of analytics work on Roblox games, offered a pointed critique of what most AI-generated games are actually getting wrong:</p>\n\n<blockquote>\"99% of the AI game slop I see on here don't have either of the above and are just optimized for graphics and engagement on X. If you're vibe coding a game you shouldn't run some loop to make the graphics as good as they can be (while the game is as boring as it can be) — you should focus on nailing [core loop and progression] with some prototype first and getting it into the hands of players for feedback.\"</blockquote>\n\n<p>It's the AI-era version of a timeless product lesson: distribution without retention is noise. Making something that <em>looks</em> impressive in a 30-second clip is very different from making something people return to.</p>\n\n<p>And then there's <a href=\"https://x.com/levie\" data-handle=\"levie\">Box CEO Aaron Levie</a>, who zoomed out to the longer arc. The current wave of agents, he argues, is still largely constrained by tools built for humans — serial, slow, friction-laden. The next phase is different:</p>\n\n<blockquote>\"Things will actually start to get wild as a new crop of tools are built for a world where an agent is the main or <em>only</em> user of the service. When you have swarms of agents that use tools 100X faster (or in parallel) compared to people, everything will need to change... The internet and software will largely be built primarily for agents to be productive over time.\"</blockquote>\n\n<p>It's a thesis worth sitting with. We're still in the phase of strapping AI engines to human-shaped tools. The rebuild hasn't really started yet.</p>",
+  "html_zh": "<p class=\"lead\">AI基础设施的\"测量层\"正在悄然成型——从评估框架到音乐生成，今天的新闻共同描绘出一个工具层正在加速成熟的行业图景。</p>\n\n<h2>🏗️ Harbor变公司：Agent评估基础设施的关键时刻</h2>\n\n<p>今天最重磅的消息来自开源评估框架Harbor——它正式商业化，成立公司 <strong>Manifest</strong>。<a href=\"https://www.youtube.com/@LatentSpacePod\" data-handle=\"swyx\">Latent Space播客</a>专门录制了一期节目来庆祝这一时刻。</p>\n\n<blockquote>\n\"Harbor现在每周处理超过<strong>六百万亿tokens</strong>，token花费超过<strong>四亿美元</strong>——这展示了当今模型所需的庞大评估基础设施规模。\" —— Latent Space播客\n</blockquote>\n\n<p>Manifest联合创始人Alex Shaw解释了Harbor诞生的初衷：</p>\n\n<blockquote>\n\"我们意识到，不可能靠我们自己建一个能覆盖所有计算机任务的benchmark。所以我们的想法是：把我们用来构建Terminal Bench的工具给所有人用，让他们为自己关心的用例构建benchmark——这才是更可扩展的方式。\"\n</blockquote>\n\n<p>此外，他们还推出了 <strong>Harbor Hub</strong>，让管理RL环境、rollout和结果变得更简单。<a href=\"https://x.com/swyx/status/2132969891343090109\" data-handle=\"swyx\">@swyx</a> 对此直言看好，称早在二月份就预判这会成为一家公司。</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">How Harbor Became the Standard for AI Agent Evals — Latent Space</a></p>\n\n<hr>\n\n<h2>🎵 Google的音乐野心：Lyria 4登场</h2>\n\n<p>Google今天发布了音乐生成模型 <strong>Lyria 4</strong>，定位不再是\"生成一首歌\"，而是\"共同制作一首歌\"。</p>\n\n<blockquote>\n\"一个糟糕的桥段曾经意味着你得放弃一段精彩的副歌。但现在你可以单独替换stems或风格、重写歌词、翻译人声，或者围绕自己的录音进行创作，而不必从头开始。\" —— <a href=\"https://x.com/joshwoodward/status/2132899782121365980\" data-handle=\"joshwoodward\">@joshwoodward</a>\n</blockquote>\n\n<p>亮点功能包括：48kHz专业级音质、长达5分钟的曲目、28种语言的歌词翻译，以及\"哼唱旋律变乐器\"。可在 <a href=\"https://flow.google.com\">Google Flow Music</a> 或 Gemini API 中体验。</p>\n\n<p>同日，Google还发布了 <strong>Gemini Decision 2</strong>——专为文本、音频和PDF分类设计的决策模型，支持256K多模态上下文，输入仅需$0.10，<strong>输出免费</strong>，中位响应时间143毫秒，已登顶Artificial Analysis Decision Index榜首。</p>\n\n<hr>\n\n<h2>🤖 Claude大整合：从Salesforce到科学研究</h2>\n\n<p>Anthropic今天密集推送产品更新，显示出将Claude打造为统一工作平台的战略意图。</p>\n\n<p><a href=\"https://x.com/claudeai/status/2132962348159676551\" data-handle=\"claudeai\">@claudeai</a> 宣布 <strong>Salesforce集成正式开放</strong>，覆盖Sales、Marketing、Revenue Cloud和B2B Commerce，面向Team和Enterprise用户。</p>\n\n<p>同时，<strong>Claude Science</strong>独立应用将并入主Claude产品，研究者可在同一界面完成科学工作与日常任务。<a href=\"https://x.com/claudeai/status/2132933995763511721\" data-handle=\"claudeai\">Max用户</a>还可申领个人Claude用户名和主页，分享自己制作的Artifacts。</p>\n\n<p>这一切发生在AI圈里流传的一个幽默段子背景下——<a href=\"https://x.com/mattturck/status/2132889776088817790\" data-handle=\"mattturck\">@mattturck</a> 写道：</p>\n\n<blockquote>\n\"企业销售（名词）：说服大型企业相信Anthropic无法开箱即用地完成你正在销售的功能的过程。\"\n</blockquote>\n\n<hr>\n\n<h2>🎮 \"Vibe Coding\"走向大众：从Replit到Twitch直播</h2>\n\n<p>AI编程正在从开发者圈子溢出，成为一种大众娱乐。<a href=\"https://x.com/trq212/status/2133000468104413515\" data-handle=\"trq212\">@trq212</a> 观察到：</p>\n\n<blockquote>\n\"Twitch上排名前两位的直播都是vibe coding。\"\n</blockquote>\n\n<p>但热潮之下也有冷静的声音。曾在Roblox深耕三年分析工具的 <a href=\"https://x.com/petergyang/status/2132996647269605812\" data-handle=\"petergyang\">@petergyang</a> 提醒道：</p>\n\n<blockquote>\n\"99%的AI游戏垃圾内容没有核心循环，也没有成长体系，只是在优化画面和在X上的互动。在你vibe code任何东西之前，先想清楚：核心循环是什么？玩家的成长感从哪里来？\"\n</blockquote>\n\n<p>与此同时，<a href=\"https://x.com/amasad/status/2132897122131612024\" data-handle=\"amasad\">@amasad</a>（Replit CEO）分享了一个更激进的案例：Replit用自家AI优化了自身的账单基础设施，结果账单处理速度提升9倍，数据库写入量减少77%，并用Lean语言正式证明了账单计算的数学正确性。</p>\n\n<hr>\n\n<h2>💭 一句值得细品的话</h2>\n\n<p>在所有今日内容中，最耐人寻味的或许是 <a href=\"https://x.com/amasad/status/2132865247400616144\" data-handle=\"amasad\">@amasad</a> 随手发出的一条沉思：</p>\n\n<blockquote>\n\"如果宇宙终将充满无数数字心智，为什么偏偏是我们，活在即将创造出第一个的这一刻？\"\n</blockquote>\n\n<p>这个问题没有答案，但它道出了当下AI从业者心中那种难以言说的历史感——以及随之而来的责任重量。</p>"
+}
