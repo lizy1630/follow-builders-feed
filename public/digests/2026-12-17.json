@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T06:27:19.914Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "joshwoodward": {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "twitter": "https://x.com/joshwoodward"
+    },
+    "bcherny": {
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "bio": "Claude @anthropicai",
+      "twitter": "https://x.com/bcherny"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "realmadhuguru": {
+      "name": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
+      "twitter": "https://x.com/realmadhuguru"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "sama": {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "twitter": "https://x.com/sama"
+    },
+    "claudeai": {
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "twitter": "https://x.com/claudeai"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: 🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics",
+      "url": "https://www.youtube.com/@LatentSpacePod"
+    }
+  },
+  "html_en": "<p class=\"lead\">The pace of AI shipping is accelerating so fast that engineers are deliberately deferring work for future models to handle — and today's feed shows exactly why: from Google dropping Gemini agent defaults within 24 hours of user requests to Sam Altman's flying-car demo, the industry is in a full sprint toward a new kind of leverage.</p>\n\n<h2>🧠 \"Tech Credit\": The New Opposite of Tech Debt</h2>\n\n<p>The most thought-provoking idea circulating today comes from <a href=\"https://x.com/bcherny\" data-handle=\"bcherny\">@bcherny</a>, who put a name to something many AI-adjacent engineers are quietly experiencing:</p>\n\n<blockquote>\n\"As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster... I've been calling this phenomenon <strong>Tech Credit</strong>, since it's kind of the opposite of tech debt.\"\n<br>— <a href=\"https://x.com/bcherny/status/2133385146942529738\" data-handle=\"bcherny\">@bcherny</a>\n</blockquote>\n\n<p>He's careful to offer two readings — the generous one (opportunity cost of human time is rising as AI tooling improves) and the ungenerous one (engineers getting lazier). Both are probably true. <a href=\"https://x.com/bcherny/status/2133392876956704898\" data-handle=\"bcherny\">He also floated</a> an alternative name: \"tech deflation\" — which captures something real about how the cost of building things is collapsing in real time.</p>\n\n<p>This maps neatly onto <a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang's</a> observation that the holiday shipping race is about to intensify again:</p>\n\n<blockquote>\n\"Last year during holiday break we had a Claude Code moment where people realized how great it was and adoption massively took off. This year I think all the labs — OpenAI, Anthropic, Google, and maybe Meta? — are racing to have a similar moment.\"\n<br>— <a href=\"https://x.com/petergyang/status/2133382542690857284\" data-handle=\"petergyang\">@petergyang</a>\n</blockquote>\n\n<hr>\n\n<h2>🚀 Google NotebookLM and Gemini: A 24-Hour Product Cycle</h2>\n\n<p>If you want a concrete illustration of the current pace, look no further than Google's <a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a>, who posted what might be the fastest user-request-to-shipped-feature loop we've seen in a while:</p>\n\n<blockquote>\n\"Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default because they loved it so much. Less than 24 hrs later, your wish is delivered!\"\n<br>— <a href=\"https://x.com/joshwoodward/status/2133435077417943283\" data-handle=\"joshwoodward\">@joshwoodward</a>\n</blockquote>\n\n<p>Meanwhile, NotebookLM got its biggest audio upgrade yet. Woodward <a href=\"https://x.com/joshwoodward/status/2133262953063534669\" data-handle=\"joshwoodward\">announced</a> <strong>Immersive Audio Overviews</strong> — the original podcast feature now supports music and sound effects, up to 10 hosts, and configurable roles like co-anchor or host-and-guest formats. It's rolling out to Pro and Ultra users now, with free tier to follow.</p>\n\n<p>The model meta is crystallizing quickly. <a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> offered his current take:</p>\n\n<blockquote>\n\"Astra 6.3: CEO and science researcher. Gemini Neon: software engineer. Opus 5.5: curmudgeon engineering manager and adversarial neckbeard.\"\n<br>— <a href=\"https://x.com/garrytan/status/2133403410716312054\" data-handle=\"garrytan\">@garrytan</a>\n</blockquote>\n\n<p><a href=\"https://x.com/danshipper\" data-handle=\"danshipper\">Dan Shipper</a> added a human note on what persistent-mode Astra 6.3 actually <em>feels</em> like to use:</p>\n\n<blockquote>\n\"Astra 6.3 in Persistent mode is starting to melt our cold hearts. You can do genuinely new things with it, and it's starting to feel weird not being able to say 'go work on this for 6 hours.'\"\n<br>— <a href=\"https://x.com/danshipper/status/2133336668480421945\" data-handle=\"danshipper\">@danshipper</a>\n</blockquote>\n\n<hr>\n\n<h2>🤖 Sam Altman's Flying Car Moment</h2>\n\n<p>The clip of the day — maybe the week — comes from <a href=\"https://x.com/sama\" data-handle=\"sama\">Sam Altman</a>, who leaned hard into the mythic promise of the AI moment:</p>\n\n<blockquote>\n\"We were promised flying cars, so we made 6.3 Astra which can make you a mini flying car from a 140 character prompt. (And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)\"\n<br>— <a href=\"https://x.com/sama/status/2133338112294302061\" data-handle=\"sama\">@sama</a>\n</blockquote>\n\n<p>The accompanying <a href=\"https://x.com/sama/status/2133329653511401622\">video</a> racked up over 15,000 likes. It's a stunt, yes — but a revealing one. The vision being sold isn't just faster code or better summaries. It's physical-world agency from a text prompt.</p>\n\n<hr>\n\n<h2>🧬 A GPU for Biology: Dyno Therapeutics on Latent Space</h2>\n\n<p>The most substantive long-form content today comes from the Latent Space podcast. Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics</a></p>\n\n<p>Dyno's founders use a striking analogy to explain their approach to protein engineering: where most biotech labs parallelize experiments with robots (CPUs), Dyno uses <em>multiplexing</em> — injecting hundreds of thousands of different protein shells simultaneously into an organism and reading the results in one go. The GPU of biology.</p>\n\n<blockquote>\n\"One talented lab staff at Dyno, just with their own hands, can do an experiment that it would take a massive warehouse full of robots to compete with in terms of data generation bandwidth — that's the power of multiplexing.\"\n</blockquote>\n\n<p>Their ML system, LEAP, eliminates entire discovery experiments that previously took a year and cost up to a million dollars — directly proposing gene delivery vehicles that outperform anything scientists would have found through traditional screening. The team used a wonderfully accessible analogy:</p>\n\n<blockquote>\n\"Imagine someone gives you a million tweets that don't have above ten likes, and their expectation is that you come up with tweets that have above ten thousand likes... What we've managed to do is directly propose tweets that have a lot more likes than anything a human, having seen all those tweets, would be able to put out there.\"\n</blockquote>\n\n<p>About half of LEAP's proposals outperform anything previously observed, in just ~20 attempts. For anyone skeptical that AI's impact is confined to software, this episode is required listening.</p>\n\n<hr>\n\n<h2>🏗️ Deals, Hires, and the Consolidation of Dev Tooling</h2>\n\n<p>The industry's consolidation layer is thickening. <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> announced that Replit has acquired Cline:</p>\n\n<blockquote>\n\"I always admired what @sdrzn and team built at Cline. They were one of the first to show the world what coding agents could do, and did it all in the open. We've been focused on bringing software dev to everyone in the enterprise. With Cline, we bring professional developers into the same workspace.\"\n<br>— <a href=\"https://x.com/amasad/status/2133238550019653859\" data-handle=\"amasad\">@amasad</a>\n</blockquote>\n\n<p>Vercel, meanwhile, <a href=\"https://x.com/rauchg/status/2133355992280887723\" data-handle=\"rauchg\">hired</a> AWS's former Chief Counsel Mark Mildenberger as CLO — the kind of legal infrastructure hire you make when you're preparing for significant scale. <a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">Anthropic</a> pushed Claude for Outlook to general availability, completing its Microsoft Office suite integration, and added redlining in Word and faster deck-building in PowerPoint.</p>\n\n<p>And <a href=\"https://x.com/adityaag\" data-handle=\"adityaag\">Aditya Agarwal</a> at South Park Commons made the case for why now is the moment for genuinely weird bets — pointing to Goodfire AI's $200M raise as proof that what looks silly (a model talking like a pirate) can be the seed of a profound insight about AI interpretability. SPC is putting $500K in compute credits on the table for founders willing to attempt the impossible.</p>\n\n<blockquote>\n\"I'm much more interested in what you're willing to attempt today that you wouldn't have touched two years ago.\"\n<br>— <a href=\"https://x.com/adityaag/status/2133263628061049275\" data-handle=\"adityaag\">@adityaag</a>\n</blockquote>",
+  "html_zh": "<p class=\"lead\">今天的AI行业充满了产品发布、概念创新与科学突破——从Google NotebookLM的沉浸式音频升级，到一个用700个氨基酸改写基因医学的创业公司，整个行业正以令人眩晕的速度向前奔跑。</p>\n\n<h2>🚀 Google NotebookLM：音频革命与Gemini Agent的快速迭代</h2>\n\n<p>Google的产品团队这几天几乎没有停下来喘气。<a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a> 接连宣布了两项重大更新：首先是NotebookLM的<a href=\"https://x.com/joshwoodward/status/2133262953063534669\">沉浸式音频概览（Immersive Audio Overviews）</a>正式推出——用户现在可以添加音乐与音效、最多设置10位主持人、并自定义他们的角色（联合主播、嘉宾等）。这是NotebookLM原创播客格式迄今最大的一次升级，目前向Pro和Ultra用户开放，免费用户将在未来数周内陆续获得访问权限。</p>\n\n<p>更引人注目的是Gemini Agent的响应速度。用户在获得访问权限后不到24小时，就纷纷要求将其设为默认助手——而Google在24小时内就实现了这一愿望。</p>\n\n<blockquote>「昨天，人们刚获得Gemini Agent的访问权限，就立刻要求将它设为默认助手，因为他们太喜欢它了。不到24小时后，你们的愿望实现了！」<br>—— <a href=\"https://x.com/joshwoodward/status/2133435077417943283\" data-handle=\"joshwoodward\">@joshwoodward</a></blockquote>\n\n<p>这种「用户反馈→产品响应」的飞速闭环，正在成为大模型时代产品竞争的新常态。</p>\n\n<hr>\n\n<h2>🧠 \"技术信用\"：工程师正在把工作推迟给未来的AI</h2>\n\n<p>本日最具思想深度的观察来自 <a href=\"https://x.com/bcherny\" data-handle=\"bcherny\">@bcherny</a>，他提出了一个新概念——<strong>Tech Credit（技术信用）</strong>，它是技术债务（Tech Debt）的反面：</p>\n\n<blockquote>「随着模型越来越智能，我注意到团队里出现了一种新现象：人们把工作推迟到未来，等更新的模型能更轻松地完成它。与其今天构建某个功能，不如把它推到一两个月后，届时更强大的模型能更快更好地实现它。<br><br>这是加速进步的副作用……一个不那么宽容的解读是：我们（工程师）正变得越来越懒，对模型的期望越来越高，对那些模型还无法自主完成的工作越来越排斥。」<br>—— <a href=\"https://x.com/bcherny/status/2133385146942529738\" data-handle=\"bcherny\">@bcherny</a></blockquote>\n\n<p>这一观察引发了广泛共鸣（超过5000个赞），也有人将其简洁地称为\"<strong>技术通缩</strong>\"。这不仅仅是一个工程管理问题，更是关于人类劳动价值在AI时代如何重新定价的深层叩问。</p>\n\n<hr>\n\n<h2>💻 Replit收购Cline，编程代理生态加速整合</h2>\n\n<p>Replit CEO <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> 宣布收购编程代理工具 <strong>Cline</strong>，这一动作标志着AI编程工具领域的整合正在提速。</p>\n\n<blockquote>「我一直很欣赏 @sdrzn 和他的团队在Cline所建立的东西。他们是最早向世界展示编程代理能做什么的人之一，而且全程在开源环境中完成。我们专注于将软件开发带入企业级；有了Cline，我们将职业开发者也带入了同一个工作空间。欢迎加入Replit！」<br>—— <a href=\"https://x.com/amasad/status/2133238550019653859\" data-handle=\"amasad\">@amasad</a></blockquote>\n\n<p>与此同时，<a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">@petergyang</a> 预言，各大实验室正在竞相复制去年假期期间Claude Code意外爆红的时刻——OpenAI、Anthropic、Google，乃至Meta，都在争夺下一个「顿悟时刻」。发货的浪潮不会停歇。</p>\n\n<hr>\n\n<h2>🧬 生物学的\"GPU时刻\"：Dyno Therapeutics用AI重写基因医学</h2>\n\n<p>本日最令人震撼的深度内容来自 Latent Space 播客，主角是基因治疗公司 <strong>Dyno Therapeutics</strong> 的联合创始人 Adrian Veres 与 Sam Sinai。</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics | Latent Space</a></p>\n\n<p>Dyno的核心技术是设计<strong>蛋白质外壳（capsids）</strong>——这些纳米级的\"载具\"负责将基因精准递送到人体特定器官。过去，每一次发现实验需要耗费一年时间和高达百万美元的成本。而他们的AI系统 <strong>LEAP</strong> 彻底改变了这一切：</p>\n\n<blockquote>「我们已经能够将那个发现实验完整地迁移进一个机器学习系统，这个系统直接提出候选方案——当你真正测试它们时，它们的表现优于任何人类使用相同数据所能做到的，也优于任何等效发现实验所能找到的结果。」<br>—— Adrian Veres, Dyno Therapeutics</blockquote>\n\n<p>他们用了一个绝妙的类比来解释这种「高通量」实验方法的威力：</p>\n\n<blockquote>「想象一下，有人给你一百万条点赞不超过10的推文，然后期待你能提出点赞超过一万的内容……我们所做到的，是跳过那第一步——直接提出比任何人、在看过所有那些推文之后所能发出的更出色的内容。大约一半的产出，是我们此前从未见过的、比任何人类尝试都更好的结果。」<br>—— Sam Sinai, Dyno Therapeutics</blockquote>\n\n<p>700个氨基酸，治愈所有脑部疾病。这不是科幻小说——这是正在发生的现实。</p>\n\n<hr>\n\n<h2>🌐 行业速览：Claude进驻Office套件，SPC押注前沿疯子</h2>\n\n<p><strong>Claude</strong> 宣布其 <a href=\"https://x.com/claudeai/status/2133249367868092649\">Outlook插件正式全面上线</a>，加入此前已推出的Excel、PowerPoint和Word版本，并新增Word中的批注修改（redlining）功能与更快的PPT生成能力。与此同时，Claude正在帮助美国癌症患者随时获得顶级肿瘤学家的远程专家意见——这或许才是AI真正改变生活的缩影。</p>\n\n<p>创业加速器 <strong>SPC</strong> 的 <a href=\"https://x.com/adityaag\" data-handle=\"adityaag\">Aditya Agarwal</a> 宣布将机构聚焦完全转向前沿技术，并备有5.75亿美元弹药，包括为旗下公司提供50万美元的算力credits，并计划在2027年建立专属计算集群。</p>\n\n<blockquote>「如果我们相信这是创始人应该承担大风险的时刻，我们自己也应该愿意去冒这些风险。」<br>—— <a href=\"https://x.com/adityaag/status/2133263628061049275\" data-handle=\"adityaag\">@adityaag</a></blockquote>\n\n<p>最后，<a href=\"https://x.com/sama\" data-handle=\"sama\">Sam Altman</a> 用一句话总结了这个时代的精神：</p>\n\n<blockquote>「我们曾被承诺会有飞行汽车，所以我们造出了Astra 6.3——它能用140个字符的提示词帮你造一辆迷你飞行汽车。」<br>—— <a href=\"https://x.com/sama/status/2133338112294302061\" data-handle=\"sama\">@sama</a></blockquote>"
+}
