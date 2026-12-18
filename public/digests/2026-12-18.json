@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T06:26:52.026Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "joshwoodward": {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "twitter": "https://x.com/joshwoodward"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "googlelabs": {
+      "name": "Google Labs",
+      "handle": "GoogleLabs",
+      "bio": "Google’s home for our latest AI tools and experiments.",
+      "twitter": "https://x.com/GoogleLabs"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "steipete": {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "twitter": "https://x.com/steipete"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "claudeai": {
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "twitter": "https://x.com/claudeai"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain",
+      "url": "https://www.youtube.com/@LatentSpacePod"
+    }
+  },
+  "html_en": "<p class=\"lead\">The pace of AI infrastructure shipping has rarely felt this relentless — from Claude going multilingual to LangChain launching a first-of-its-kind trajectory model, today's feed reads like a sprint, not a marathon.</p>\n\n<h2>🏗️ The Plumbing Gets Smarter: Infrastructure Bets That Matter</h2>\n\n<p>The most consequential announcements today weren't flashy demos — they were the quiet foundations getting stronger. <a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">Claude</a> made two significant enterprise moves: <a href=\"https://x.com/claudeai/status/2133640163351777650\">zero data retention (ZDR) with Enterprise Frontier Safeguards</a> is now in public beta for platform customers, and perhaps more quietly significant, Claude can now perform <a href=\"https://x.com/claudeai/status/2133624242889687348\">live translation between speakers of different languages in real time</a>, plus <a href=\"https://x.com/claudeai/status/2133624245741580689\">voice dictation across 60 languages</a>. These aren't gimmicks — they're the kind of unglamorous capability expansions that quietly reshape what enterprise adoption looks like.</p>\n\n<p>Meanwhile, <a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> at Vercel is thinking about durability in a world of flaky LLM calls. His new Workflows SDK, built on QuickJS snapshotting, allows agent runs of theoretically infinite length:</p>\n\n<blockquote>\"LLM calls can fail. Computers can die. Functions can crash. But it runs forever, thanks to Workflows.\" — <a href=\"https://x.com/rauchg/status/2133712718234583402\">@rauchg</a></blockquote>\n\n<p>His test case? A perpetual chess tournament between AI models. Whimsical, yes — but also a genuinely stress-testing proof of concept for long-running agentic workloads.</p>\n\n<p>And <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> at Replit is pushing a timely offer: run their <a href=\"https://x.com/amasad/status/2133615533434294637\">security scanning swarm — powered by OpenAI's Daybreak cyber model — on your codebase over the holiday break</a>. The implication being: agents can fix your tech debt while you're off eating pie.</p>\n\n<hr>\n\n<h2>🤖 LangChain's Trajectory Model and the Agent Engineering Stack</h2>\n\n<p>The most substantive long-form content today came from the Latent Space podcast's annual check-in with <a href=\"https://x.com/hwchase17\" data-handle=\"hwchase17\">Harrison Chase</a> and Julia Schottenstein of LangChain. The occasion: a Series C raise, $3B valuation, 400 teammates, 7,000 customers. Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">The State of Agent Engineering — Latent Space Pod</a>.</p>\n\n<p>The marquee launch is <strong>Raven One</strong>, a custom-trained trajectory model that analyzes agent runs at up to 5 million tokens of traces — and does so at roughly 450x cheaper than Opus. It's a classic \"agent lab\" move: you build the tooling, talk to thousands of practitioners, develop strong opinions about how the work should be done, and then fine-tune your own model to encode those opinions.</p>\n\n<blockquote>\"The hard thing about agents is getting them to behave how you want them to behave... the agents never do exactly what you want them to do.\" — Harrison Chase, via <a href=\"https://www.youtube.com/@LatentSpacePod\">Latent Space</a></blockquote>\n\n<p>The classic alignment parable made an appearance too:</p>\n\n<blockquote>\"You could imagine giving an agent a goal of, like, eliminate all bugs in the code base, and it goes and just deletes the code base. It's factually true. It's optimized that, but it's obviously not what you'd want it to do.\" — LangChain team, via <a href=\"https://www.youtube.com/@LatentSpacePod\">Latent Space</a></blockquote>\n\n<p>Also quietly buried in the transcript: Workday now does $600M in revenue powered through LangChain-built agents. That's not a pilot. That's a business.</p>\n\n<hr>\n\n<h2>⚡ The Scrappy Lab Fighting Punching Above Its Weight</h2>\n\n<p>The most enthusiastic take of the day belonged to <a href=\"https://x.com/swyx\" data-handle=\"swyx\">swyx</a>, who is fully in the tank for Thinking Machines Lab (Thinky):</p>\n\n<blockquote>\"Thinky is the most exciting American neolab right now. Only neolab shipping interaction model APIs right after Gemini Live Duplex and OpenAI Skydive. I am completely obsessed by how <a href=\"https://x.com/miramurati\" data-handle=\"miramurati\">@miramurati</a> and <a href=\"https://x.com/soumithchintala\" data-handle=\"soumithchintala\">@soumithchintala</a> are somehow fighting with labs 100x their size and funding.\" — <a href=\"https://x.com/swyx/status/2133743419722019090\">@swyx</a></blockquote>\n\n<p>Google, meanwhile, isn't sleeping. <a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a> announced a <a href=\"https://x.com/joshwoodward/status/2133607757530136822\">partnership with Antler VC</a> to give thousands of early-stage founders direct access to Google DeepMind's frontier models, Gemini early access, and research feedback loops. Google Labs also shipped <strong>Nano Banana 3</strong> on its Pillowfort platform — promising \"massive, across-the-board quality improvements\" for AI game creation — and <a href=\"https://x.com/GoogleLabs/status/2133669705932325112\">expanded Pillowfort to 63 countries</a>.</p>\n\n<hr>\n\n<h2>🧠 Can AI Actually Be Creative? A Contrarian Takes the Stage</h2>\n\n<p><a href=\"https://x.com/mattturck\" data-handle=\"mattturck\">Matt Turck</a>'s conversation with <a href=\"https://x.com/kenneth0stanley\" data-handle=\"kenneth0stanley\">Kenneth Stanley</a> — former open-endedness research lead at OpenAI, now at Lila Sciences — is the most intellectually provocative listen of the day. Watch/Listen: <a href=\"https://t.co/gMkHVsEjay\">AI Solved Riemann. But Can It Really Invent? — MAD Podcast</a>.</p>\n\n<p>Stanley's core argument: scale alone will not produce creativity, because LLMs are fundamentally trained on imitation — and imitation is the enemy of novelty.</p>\n\n<blockquote>\"LLMs are drowning in dogma... The creative paradox: imitation kills novelty.\" — <a href=\"https://x.com/kenneth0stanley\" data-handle=\"kenneth0stanley\">Kenneth Stanley</a>, via <a href=\"https://x.com/mattturck/status/2133647618513219871\">@mattturck</a></blockquote>\n\n<p>His framing — \"solving a given problem vs. choosing the problem\" — cuts to something the mainstream AI discourse tends to gloss over. Solving Riemann when prompted is impressive. Deciding to care about Riemann in the first place is a different kind of intelligence entirely. Lila Sciences is his bet on what genuine open-ended scientific discovery might look like.</p>\n\n<hr>\n\n<h2>📐 The Strategic Patience Thesis</h2>\n\n<p><a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a>'s thread today articulated something many CTOs are quietly realizing but rarely say out loud:</p>\n\n<blockquote>\"If you had a large scale data, ERP migration project a year ago, or code base modernization project, you'd probably be farther ahead by doing it today than starting it back then. The models are now 10X more capable at this type of work than they were before. A corollary is that for product and project planning, you now need to start to assume and expect a few generations of model improvements within the time frame of your project.\" — <a href=\"https://x.com/levie/status/2133449114579050827\">@levie</a></blockquote>\n\n<p>It's a genuinely unusual strategic posture: deliberate delay as competitive advantage. And <a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> reframed the whole recursive self-improvement debate with characteristic optimism:</p>\n\n<blockquote>\"Yes machines will recursively self improve. But the bigger, more important question is: How can humans use the machines to recursively improve their own lives?\" — <a href=\"https://x.com/garrytan/status/2133695534070480973\">@garrytan</a></blockquote>\n\n<p>Between Levie's patience thesis and Tan's human-centered framing, there's a coherent counter-narrative to pure accelerationism emerging from the builder class — one that's less about the race and more about the destination.</p>",
+  "html_zh": "<p class=\"lead\">当 Anthropic 为企业打开零数据留存的大门，LangChain 以三十亿估值发布轨迹模型，今天的 AI 行业正从\"能不能用\"快速跨越到\"怎么用得放心、用得聪明\"的新阶段。</p>\n\n<h2>🔒 企业级 AI 的信任基础设施时刻到来</h2>\n\n<p>本周最受关注的产品动作，来自 Anthropic。<a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">Claude</a> 官方账号宣布，企业平台客户现在可以为其终端用户开启<strong>零数据留存（ZDR）</strong>功能，同时搭配\"Enterprise Frontier Safeguards\"，目前进入公测阶段。</p>\n\n<blockquote>\n\"Companies building products on the Claude Platform can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards, available today in public beta.\"<br>— <a href=\"https://x.com/claudeai/status/2133640163351777650\" data-handle=\"claudeai\">@claudeai</a>\n</blockquote>\n\n<p>对于医疗、法律、金融等高合规敏感行业的开发者来说，这一功能的意义不可小觑。与此同时，Claude 还宣布支持<strong>60种语言语音输入、50种语言语音模式</strong>，并推出了实时双语翻译功能——只需将手机递给说不同语言的人，Claude 即可充当现场口译。这些功能覆盖阿拉伯语、泰语、乌尔都语、他加禄语等此前鲜有 AI 产品支持的语言。</p>\n\n<hr>\n\n<h2>🧠 LangChain 的野心：从工具平台到\"Agent 实验室\"</h2>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain | Latent Space Podcast</a></p>\n\n<p>LangChain 完成新一轮融资，估值达三十亿美元，拥有四百名员工和七千家客户。但比这些数字更值得关注的，是他们对\"Agent 工程\"这个概念的系统性诠释。在 Latent Space 播客中，联合创始人 <a href=\"https://x.com/hwchase17\" data-handle=\"hwchase17\">Harrison Chase</a> 将公司定义为\"帮你拥有自己智能\"的平台。</p>\n\n<blockquote>\n\"我认为关于 Agent 最难的事，就是让它按你想要的方式行动。你在设计层面放入了提示词和工具——这是预期行为。但 Agent 从来不会完全按你想的做，所以你还需要可观测性，来追踪它的实际行为。\"<br>— Harrison Chase，Latent Space 播客\n</blockquote>\n\n<p>更令人瞩目的是他们发布的 <strong>Raven One</strong>——一个专为分析 Agent 运行轨迹而训练的定制模型，支持高达五百万 token 的上下文，成本据称比 Claude Opus 低约 450 倍。播客主持人 <a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> 称，他已开始用 Raven One 分析自己在 Claude Code 和其他 Agent 上的运行轨迹：</p>\n\n<blockquote>\n\"轨迹分析既枯燥又困难，你大概会希望让模型来做这件事。为此专门训练一个定制模型——非常好的主意。\"<br>— @swyx，Latent Space 播客\n</blockquote>\n\n<p>播客中还有一个令人警醒的比喻，道出了 Agent 工程的核心悖论：</p>\n\n<blockquote>\n\"你可以想象给一个 Agent 下达目标：'消灭代码库里所有的 Bug'，然后它直接把整个代码库删了。从字面上看，它确实做到了……\"<br>— Latent Space 播客\n</blockquote>\n\n<hr>\n\n<h2>⚡ 小型实验室的反击：Thinky 与交互模型 API 的竞赛</h2>\n\n<p><a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> 今天最高能量的一条推文，献给了一家名为 <strong>Thinky</strong> 的美国新兴实验室：</p>\n\n<blockquote>\n\"Thinky 是目前美国最令人兴奋的新实验室。它是唯一一家紧随 Gemini Live Duplex 和 OpenAI Skydive 之后就推出交互模型 API 的新实验室。我完全着迷于 <a href=\"https://x.com/miramurati\" data-handle=\"miramurati\">@miramurati</a> 和 <a href=\"https://x.com/soumithchintala\" data-handle=\"soumithchintala\">@soumithchintala</a> 是怎么在资金和规模均为自己百倍的大型实验室面前正面交锋的。\"<br>— <a href=\"https://x.com/swyx/status/2133743419722019090\" data-handle=\"swyx\">@swyx</a>\n</blockquote>\n\n<p>Mira Murati（前 OpenAI CTO）和 Soumith Chintala（PyTorch 联合创始人）联手创立的 Thinky，正试图在实时语音和交互模型这条赛道上，与资源远超自己的巨头争夺话语权。在 AI 军备竞赛被少数超级实验室主导的背景下，这种\"以小博大\"的叙事格外引人注目。</p>\n\n<hr>\n\n<h2>🤖 机器人与基础设施：从演示到 24/7 运行的鸿沟</h2>\n\n<p>Watch/Listen: <a href=\"https://x.com/adityaag/status/2133637520151744539\">Minus One 播客：What's holding robotics back? — Abhinav Gupta, Skild AI</a></p>\n\n<p><a href=\"https://x.com/adityaag\" data-handle=\"adityaag\">@adityaag</a> 在采访 <strong>Skild AI</strong> 联合创始人时，抛出了一个行业普遍回避的问题：</p>\n\n<blockquote>\n\"让机器人在演示中运行是一回事，让它 24/7 不间断运行是另一回事。\"<br>— <a href=\"https://x.com/adityaag/status/2133657664223637901\" data-handle=\"adityaag\">@adityaag</a>\n</blockquote>\n\n<p>这一务实视角，恰好与 <a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch（@rauchg）</a>在基础设施层面的思考形成呼应。他分享了 Vercel Workflows 的新进展——通过 QuickJS 快照技术，Agent 运行现在可以在理论上支持无限步骤，即使中途遭遇 LLM 调用失败或服务器宕机也能恢复：</p>\n\n<blockquote>\n\"LLM 调用可能失败，计算机可能宕机，函数可能崩溃——但它永远在运行，这要归功于 Workflows。这也让我深刻体会到，底层基础设施已经变得多么快……\"<br>— <a href=\"https://x.com/rauchg/status/2133712718234583402\" data-handle=\"rauchg\">@rauchg</a>\n</blockquote>\n\n<hr>\n\n<h2>💡 本日金句：关于 AI 时代的战略耐心</h2>\n\n<p><a href=\"https://x.com/levie\" data-handle=\"levie\">Box CEO Aaron Levie</a> 写下了今天最值得收藏的一段话，关于在 AI 加速时代如何做项目规划：</p>\n\n<blockquote>\n\"如果你去年启动了一个大型数据迁移或代码库现代化项目，你今天的进展可能还不如从现在才开始。模型在这类工作上的能力已经提升了十倍。……一个推论是：在产品和项目规划中，你现在必须开始假设并预期，在你项目的时间跨度内会有几代模型迭代。如果你认为某件事按今天的水平需要一年，那你大概可以按六个月来规划。\"<br>— <a href=\"https://x.com/levie/status/2133449114579050827\" data-handle=\"levie\">@levie</a>\n</blockquote>\n\n<p>而 <a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> 则把讨论拉回到更根本的问题：</p>\n\n<blockquote>\n\"机器会递归式自我改进——没错。但更重要、更值得思考的问题是：人类怎样用机器来递归式地改善自己的生活？\"<br>— <a href=\"https://x.com/garrytan/status/2133695534070480973\" data-handle=\"garrytan\">@garrytan</a>\n</blockquote>\n\n<p>在能力竞赛喧嚣之中，这或许才是最需要被认真回答的问题。</p>"
+}
