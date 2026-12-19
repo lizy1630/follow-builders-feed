@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T06:25:00.447Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "joshwoodward": {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "twitter": "https://x.com/joshwoodward"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "claudeai": {
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "twitter": "https://x.com/claudeai"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://www.youtube.com/@LatentSpacePod"
+    }
+  },
+  "html_en": "<p class=\"lead\">The pace of AI product shipping accelerated sharply this week, with OpenAI rolling out live video and audio to all paid plans, Google launching a nimble new model, and Atlassian's CEO making the most thoughtful case yet for why human collaboration isn't going away — it's just getting stranger and faster.</p>\n\n<h2>🚀 The Shipping Bell Rings Loudly</h2>\n\n<p>It was a busy few days on the product front. OpenAI's <a href=\"https://x.com/thsottiaux\" data-handle=\"thsottiaux\">@thsottiaux</a> announced that live video and audio are now rolling out to ChatGPT across all paid plans — and teased something bigger coming soon:</p>\n\n<blockquote>\n\"Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.\" — <a href=\"https://x.com/thsottiaux/status/2134009075126161575\">@thsottiaux</a>\n</blockquote>\n\n<p>He followed that up cryptically: <a href=\"https://x.com/thsottiaux/status/2134162240869916889\">\"Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.\"</a> — a tease that something significant is imminent on the OpenAI roadmap. Meanwhile, Google's <a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">@joshwoodward</a> announced <a href=\"https://x.com/joshwoodward/status/2133966794465632637\"><strong>Gemini Helium</strong></a>, a new model the team loves for its speed and accuracy on multi-step and multi-turn tasks. He also quietly shipped a quality-of-life fix that many users will appreciate: <a href=\"https://x.com/joshwoodward/status/2133975780048937262\">adjustable speaking speed (0.75x–2x) for Gemini Live and read-aloud features on Android and iOS.</a></p>\n\n<p>On the infrastructure side, <a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> at Vercel had a strong week — dropping <a href=\"https://x.com/rauchg/status/2134063735912460781\">the long-rumored $5 Vercel plan</a> while also revealing that <a href=\"https://x.com/rauchg/status/2134027907999887617\">Vercel Security Review has fixed 110,000+ vulnerabilities in its first six weeks, including 27,000 critical or high severity</a>. \"The biggest W here is that we're preventing vulnerabilities from being shipped in the first place,\" he noted. The ambition, he says, is \"to help you build perfect software\" — a lofty but increasingly plausible goal.</p>\n\n<hr>\n\n<h2>🏢 Atlassian's Answer to the \"Dark Factory\" Fantasy</h2>\n\n<p>The most substantive conversation of the day came from the <strong>Latent Space</strong> podcast, where <a href=\"https://x.com/swyx\" data-handle=\"swyx\">swyx</a> hosted Atlassian CEO <a href=\"https://x.com/mcannonbrookes\" data-handle=\"mcannonbrookes\">Mike Cannon-Brookes</a> for a wide-ranging conversation on AI, teamwork, and why the dream of autonomous software factories is wishful thinking.</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes | Latent Space</a></p>\n\n<blockquote>\n\"These dark factories are just magically gonna build technology by themselves, which I think is a total bullshit idea that everyone will learn has gone really badly.\" — Mike Cannon-Brookes\n</blockquote>\n\n<p>Cannon-Brookes, who bootstrapped Atlassian to its 2015 IPO without a dollar of VC (\"I told people we were 'customer-funded,'\" he laughed, \"and they'd nod and wander off\"), argued that the company's core thesis hasn't changed: <em>individuals have never achieved anything — teams achieved everything.</em> What has changed is the composition of those teams.</p>\n\n<blockquote>\n\"We showed the early Macintosh pictures of Steve Jobs, but we blacked out Steve Jobs, and you saw all the other people behind him that made the Macintosh.\"\n</blockquote>\n\n<p>Atlassian's Teamwork Graph now contains <strong>over 250 billion objects and connections</strong>, with one customer alone crossing 100 million objects. Jira now connects specs and decisions directly to Claude Code, Codex, and Cursor, tracking every session and loop. The payoff: 44% better quality with 48% fewer tokens, according to swyx's summary. Cannon-Brookes also shared a candid moment about the perils of late-night agentic tinkering:</p>\n\n<blockquote>\n\"One of our CTOs pinged me in the morning saying, 'What did you do overnight?' And I'm like, 'Ah, shit.' Usually it's because I've sent some runoff in the evening and spent, I don't know, a few thousand bucks.\"\n</blockquote>\n\n<p>His metaphor for organizational resistance to AI adoption was memorable: <em>\"If someone's riding a horse, it's very hard to get him into a spaceship.\"</em> And on the danger of siloed AI experts: <em>\"I talk a lot internally about wizard towers — the challenge with being a wizard in a wizard tower is you don't usually wanna leave the tower.\"</em></p>\n\n<hr>\n\n<h2>⚠️ The 2027 Reckoning</h2>\n\n<p>While the product announcements were buoyant, a more sober thread ran through the day's discourse. <a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> laid out a stark near-term forecast:</p>\n\n<blockquote>\n\"I am very optimistic about AI but job displacement is going to be very real in 2027 around the world. The reality is that most white collar work at most companies AI can handle end to end or maybe you need 1/10th of the headcount to handle.\" — <a href=\"https://x.com/petergyang/status/2134078960518762551\">@petergyang</a>\n</blockquote>\n\n<blockquote>\n\"If you've been trained your whole career to climb the corporate ladder and do manual knowledge work, it's very hard to switch to a high agency mode where you have to be comfortable with tinkering and choosing what you want to do instead of being told what your job is.\" — <a href=\"https://x.com/petergyang/status/2134041191406813392\">@petergyang</a>\n</blockquote>\n\n<p><a href=\"https://x.com/danshipper\" data-handle=\"danshipper\">Dan Shipper</a> at Every published <a href=\"https://x.com/danshipper/status/2134048958423187788\">his AI predictions for 2027</a>, adding to what's becoming a minor genre: the sober year-end forecast. The gap between breathless product launches and genuine workforce anxiety is the central tension of this moment in AI — and it's not resolving anytime soon.</p>\n\n<hr>\n\n<h2>✨ The Human Touch</h2>\n\n<p>Not everything was market strategy and displacement anxiety. <a href=\"https://x.com/adityaag\" data-handle=\"adityaag\">Aditya AG</a> shared a quietly wonderful story: his 10-year-old, inspired by hearing that \"the Anthropic dude\" solved the Riemann Hypothesis, decided to <a href=\"https://x.com/adityaag/status/2134088547909210272\">attempt P=NP</a> with AI assistance — opening browser tabs labeled \"P = NP Relay\" and trying to access \"all the accounts he could.\"</p>\n\n<blockquote>\n\"This is exactly what I wish for my children: to realize that these AI systems can work with you to expand your ambition. You can do so much more. You are not limited. All of us will face a profound choice in the coming years. Either revel in the glory of what is possible or be angry about what is taken away. As always, the children already know the right path.\" — <a href=\"https://x.com/adityaag/status/2134088547909210272\">@adityaag</a>\n</blockquote>\n\n<p>And Anthropic's own account highlighted artist Boris Acket, who <a href=\"https://x.com/claudeai/status/2133949120301912506\">used Claude Code to build a 3D simulation of fabric movement</a> for his textile series <em>EINDER</em> — sketching how the cloth might hang before it was ever physically constructed. The future of creative tools, it seems, is already being quietly built by artists who just need to see something before they make it.</p>",
+  "html_zh": "<p class=\"lead\">人工智能行业正以前所未有的速度重塑工作与协作的本质——从 ChatGPT 的实时视频通话到 Atlassian CEO 对\"暗工厂\"神话的直接批判，今天的信号清晰指向一个核心问题：当 AI 接管知识工作，人类的价值将在哪里体现？</p>\n\n<h2>🏭 \"暗工厂纯属扯淡\"：Atlassian 的协作哲学反击 AI 孤岛论</h2>\n\n<p>本周最值得深读的对话，来自 <a href=\"https://www.youtube.com/@LatentSpacePod\">Latent Space 播客</a>对 Atlassian CEO <a href=\"https://x.com/mcannonbrookes\" data-handle=\"mcannonbrookes\">Mike Cannon-Brookes</a> 的专访。这位从不靠 VC、靠\"客户融资\"（他自己发明的说法）把公司做到近 80 亿美元 ARR 的创业者，对时下流行的\"AI 暗工厂\"叙事毫不客气：</p>\n\n<blockquote>\n\"那些所谓的暗工厂，说是能凭空自动生产技术——我认为这纯属扯淡，所有人最终都会发现这条路走得有多糟糕。\"\n<br>— Mike Cannon-Brookes\n</blockquote>\n\n<p>Cannon-Brookes 的反叙事颇具说服力：Atlassian 的核心命题从未改变——<em>个人从未成就任何伟业，成就伟业的永远是团队</em>。他们甚至做过一个广告，把经典的 Macintosh 发布照片里的 Steve Jobs 遮掉，只留下那一群工程师的面孔。</p>\n\n<p>在 AI 时代，这套哲学转化成了具体产品：Jira 现在直接连接代码规范与团队决策到 Claude Code / Codex / Cursor，并追踪每一个 AI 编程会话；Teamwork Graph 已积累超过 <strong>2500 亿个对象与关系节点</strong>，据称能带来 44% 的质量提升和 48% 的 token 消耗降低。</p>\n\n<p><a href=\"https://x.com/swyx\" data-handle=\"swyx\">swyx</a> 在<a href=\"https://x.com/swyx/status/2133952036786110841\">节目推文</a>中提到，Atlassian 内部工程师 @eduardo_sonnino 用 AI 原生方式构建了一个\"Story Factory\"，甚至完整地 vibe-clone 了 Loom 的功能，只为内部演示使用——\"因为你现在就是能这么干。\"</p>\n\n<hr>\n\n<h2>🚀 产品军备竞赛：Gemini Helium 与 ChatGPT 实时视频同日亮相</h2>\n\n<p>今天是个罕见的双雄对决日。Google 与 OpenAI 几乎同时推出了各自的重磅更新，让 AI 产品的节奏感愈发紧迫。</p>\n\n<p>Google 方面，Gemini 产品负责人 <a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a> 宣布推出新模型 <strong>Gemini Helium</strong>：</p>\n\n<blockquote>\n\"我们非常喜欢这个模型在多步骤、多轮对话任务上的速度和准确性。\"\n<br>— <a href=\"https://x.com/joshwoodward/status/2133966794465632637\">@joshwoodward</a>\n</blockquote>\n\n<p>同时，Gemini 还修复了一个长期\"小毛病\"——用户终于可以在 Android 和 iOS 上将语音速度调节至 0.75x 到 2x 之间，适用于 Gemini Live 和所有朗读功能。小改动，高满意度（379 个点赞说明了一切）。</p>\n\n<p>OpenAI 这边，<a href=\"https://x.com/thsottiaux\" data-handle=\"thsottiaux\">@thsottiaux</a> 宣布了两件事：</p>\n\n<blockquote>\n\"实时视频和音频正在向 ChatGPT 所有付费用户推出。这也是语音质量和智能水平的一次重大升级。未来已来。\"\n<br>— <a href=\"https://x.com/thsottiaux/status/2134009075126161575\">@thsottiaux</a>\n</blockquote>\n\n<p>此外，他还暗示某个重置页面将于明日下午 4 点 PST 上线，并配文\"Merry GPT-6.3 Astra\"，引发广泛猜测——<a href=\"https://x.com/thsottiaux/status/2134162240869916889\">这条推文</a>获得了超过 5500 个点赞，是今日全场最高。</p>\n\n<hr>\n\n<h2>⚡ 开发者工具快讯：Vercel 的 $5 传说与安全成绩单</h2>\n\n<p>Vercel CEO <a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> 今天带来了两个好消息。首先是那个在开发者社区近乎神话的定价：</p>\n\n<blockquote>\n\"传说中的 Vercel $5 套餐终于来了。享用吧！🎅\"\n<br>— <a href=\"https://x.com/rauchg/status/2134063735912460781\">@rauchg</a>\n</blockquote>\n\n<p>其次是 Vercel Security Review 上线六周的成绩单：已修复超过 <strong>11 万个漏洞</strong>，其中 2.7 万个属于严重或高危级别。Rauch 强调，更大的胜利在于\"从源头阻止漏洞被发布出去\"——这正是 AI 辅助代码生成时代最迫切需要解决的问题。与此同时，<a href=\"https://x.com/amasad\" data-handle=\"amasad\">Replit CEO Amjad Masad</a> 也晒出 Replit 获得安全公司信任的案例，两家平台都在用数据证明：vibe coding 不等于不安全的代码。</p>\n\n<hr>\n\n<h2>😰 2027 警报：知识工作者的\"失落时刻\"</h2>\n\n<p>在所有今日内容中，<a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">@petergyang</a> 的预言最为直白，也最令人不安：</p>\n\n<blockquote>\n\"我对 AI 非常乐观，但 2027 年前后，全球范围内的工作岗位替代将非常真实。现实是，大多数公司的大多数白领工作，AI 可以端到端处理，或者你只需要十分之一的人手。\"\n<br>— <a href=\"https://x.com/petergyang/status/2134078960518762551\">@petergyang</a>\n</blockquote>\n\n<blockquote>\n\"如果你整个职业生涯都在训练自己爬企业阶梯、做手工知识工作，要切换到高自主性模式——那种需要你自己去折腾、自己决定做什么而不是等人告诉你工作内容的模式——将非常艰难。\"\n<br>— <a href=\"https://x.com/petergyang/status/2134041191406813392\">@petergyang</a>\n</blockquote>\n\n<p>这种焦虑与 <a href=\"https://x.com/adityaag\" data-handle=\"adityaag\">@adityaag</a> 分享的一个温暖小故事形成了有趣对照：他十岁的儿子听说\"Anthropic 那个人\"解决了黎曼猜想，便自发立项尝试解决 P=NP 问题。</p>\n\n<blockquote>\n\"这正是我希望我的孩子们明白的：这些 AI 系统可以和你一起工作，拓展你的野心。你可以做到更多。你不受限制。\"\n<br>— <a href=\"https://x.com/adityaag/status/2134088547909210272\">@adityaag</a>\n</blockquote>\n\n<p>成年人在焦虑失业，孩子在用 AI 挑战千禧年数学难题。或许，对 AI 时代最好的适应，本质上是一种心态的重置——而不是一次职业培训。</p>\n\n<hr>\n\n<h2>🎨 彩蛋：当 AI 遇上时装与数学哲学</h2>\n\n<p>Anthropic 官方账号 <a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">@claudeai</a> 今日分享了一个颇具诗意的案例：艺术家 Boris Acket 用 Claude Code 构建了一个 3D 布料物理模拟，在实体装置悬挂之前，先在数字世界里\"预演\"织物的流动方式。<a href=\"https://x.com/claudeai/status/2133949120301912506\">这条推文</a>获得超过 4200 个点赞，提醒我们：AI 最动人的应用，有时并不在效率报告里，而在创作者的想象力边界处。</p>"
+}
