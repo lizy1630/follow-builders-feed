@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T06:25:51.553Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "thenanyu": {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "twitter": "https://x.com/thenanyu"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "ryolu_": {
+      "name": "Ryo Lu",
+      "handle": "ryolu_",
+      "bio": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
+      "twitter": "https://x.com/ryolu_"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "sama": {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "twitter": "https://x.com/sama"
+    },
+    "unsupervised-learning": {
+      "name": "Unsupervised Learning",
+      "handle": "unsupervised-learning",
+      "bio": "Podcast: Ep 100: The State of Compute With Sail CEO Neil Movva",
+      "url": "https://www.youtube.com/@RedpointAI"
+    }
+  },
+  "html_en": "<p class=\"lead\">OpenAI's weekend data dump — a potential Millennium Prize proof and broader model access — landed like a flare gun fired into a debate that was already burning: who gets to hold the keys to transformative AI, and on what terms?</p>\n\n<h2>The Access Question: Who Gets to Hold the Keys?</h2>\n\n<p>The weekend's most charged moment came when <a href=\"https://x.com/sama\" data-handle=\"sama\">Sam Altman</a> <a href=\"https://x.com/sama/status/2134459705598894566\">posted a link</a> to what appears to be an AI-assisted approach to the Birch and Swinnerton-Dyer conjecture — one of mathematics' seven Millennium Prize Problems — alongside news of <a href=\"https://x.com/sama/status/2134404866571399541\">expanded model access for Plus users over the holidays</a>. The juxtaposition was hard to miss: AI that may be solving century-old math problems, trickling out to consumers on a holiday promotional schedule.</p>\n\n<p><a href=\"https://x.com/danshipper\" data-handle=\"danshipper\">Dan Shipper</a> gave voice to the frustration many in the builder community were feeling:</p>\n\n<blockquote>\"Morally bankrupt to say we made a thing so powerful only we can be trusted to use it. Especially when the same move also cements your commercial position... If you use the sum total of human knowledge to make a thing, you can't keep that thing only for yourself and call it moral.\" — <a href=\"https://x.com/danshipper/status/2134325134206833023\">@danshipper</a></blockquote>\n\n<p><a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> echoed the sentiment more tersely: <a href=\"https://x.com/garrytan/status/2134507027468845080\">\"The singularity happening private is a very bad thing.\"</a> And imagining a more open future: <a href=\"https://x.com/garrytan/status/2134474546413744295\">\"Imagine how awesome the world could be if founders and scientists could have Model 7.\"</a></p>\n\n<p>Meanwhile, <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> read between the lines of recent signals to find a more optimistic thread: <a href=\"https://x.com/amasad/status/2134173987920113918\">\"AI is about to make pretraining significantly more efficient (cheaper) and lower barriers to entry. Which is exciting, even if it's gate-kept for now.\"</a> The democratization may come — just not on anyone's preferred timeline.</p>\n\n<hr>\n\n<h2>The Great Enterprise Divide</h2>\n\n<p>While the access debate plays out at the frontier, <a href=\"https://x.com/levie\" data-handle=\"levie\">Box CEO Aaron Levie</a> published what may be the most clarifying framework of the week for anyone thinking about enterprise AI adoption. The core insight: grafting agents onto legacy workflows produces fundamentally different — and inferior — results compared to building AI-native from scratch.</p>\n\n<blockquote>\"Maybe a cracked team using AI 2-3 years ago vs. a team using AI in an average way meant a 10-20% difference in productivity. That difference is probably closer to 10-20X today. This is causing a widening gap between those that can design from the ground up with AI vs. everyone else.\" — <a href=\"https://x.com/levie/status/2134492217263935788\">@levie</a></blockquote>\n\n<p>The structural reason, Levie argues, is that legacy enterprise workflows span multiple departments with no single owner — making true end-to-end agent automation nearly impossible without political buy-in that rarely materializes. Startups designing workflows from scratch face none of these constraints. The compounding effect means the gap only widens as models improve.</p>\n\n<p>This creates what Levie calls a generational opportunity for a specific kind of operator:</p>\n\n<blockquote>\"The market is for sure under-appreciating how much talent will be necessary to enable agents in enterprises... You have to understand the tech, where it's going, how to implement it, and understand the processes and change management necessary to get it adopted. Definitely the era of the FDE right now.\" — <a href=\"https://x.com/levie/status/2134193749857042681\">@levie</a></blockquote>\n\n<hr>\n\n<h2>The Compute Market: Wild West, With WhatsApp</h2>\n\n<p>The <a href=\"https://www.youtube.com/@RedpointAI\">Unsupervised Learning podcast</a> dropped a timely episode on the state of compute infrastructure, featuring Sail CEO Neil Movva — well worth the listen for anyone trying to understand what's actually happening beneath the surface of the GPU market.</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/@RedpointAI\">Ep 100: The State of Compute With Sail CEO Neil Movva</a></p>\n\n<p>Movva's picture of the current market is one of structured opacity. Export controls have nominally removed ~20% of demand for NVIDIA chips overnight, but prices haven't crashed — yet. The distressed supply is real but slow to surface:</p>\n\n<blockquote>\"There are whispers and rumors of, oh, 10,000 GB300s became available in Malaysia overnight with no buyer... We haven't seen the asking rate of new data centers contracting for the next three years go down. Because those guys already paid for the chips three months ago.\"</blockquote>\n\n<p>NVIDIA, Movva argues, is playing a longer game than its customers — deliberately seeding supply to smaller \"neo-cloud\" operators to prevent hyperscaler monopolization. Meanwhile, the actual deal-making happens in a way that might surprise outsiders: largely over late-night WhatsApps, in a market that remains stubbornly unstructured. His advice on the too-good-to-be-true Malaysia deals that circulated? \"I'm glad that we didn't take them.\"</p>\n\n<hr>\n\n<h2>Vibe-Coded Worlds and the New Creation Economy</h2>\n\n<p>Some of the most intriguing signals this weekend came from the edges of the builder community, where AI-native creation is quietly producing things that don't fit existing categories.</p>\n\n<p><a href=\"https://x.com/ryolu_\" data-handle=\"ryolu_\">@ryolu_</a> turned a screensaver into a full open-world multiplayer game — complete with cars, boats, live weather, voice acting, side quests, a radio station, and nine phone apps — all running in a browser, <a href=\"https://x.com/ryolu_/status/2134499713105920390\">built with GPT-4o</a>. The project is called 日月潭 (Sun Moon Lake) and you can <a href=\"https://t.co/8utjl19Zi0\">play it here</a>.</p>\n\n<p><a href=\"https://x.com/trq212\" data-handle=\"trq212\">@trq212</a> made an observation that cuts to the heart of how this content circulates differently:</p>\n\n<blockquote>\"All the really good vibecoded game content is on Instagram and they don't say anything about AI or agents.\" — <a href=\"https://x.com/trq212/status/2134421595569709102\">@trq212</a></blockquote>\n\n<p>The implication: AI-generated creative work is already being consumed as pure content, with the production method invisible and irrelevant to the audience. <a href=\"https://x.com/zarazhangrui\" data-handle=\"zarazhangrui\">Zara Zhang</a> added a useful counterpoint — <a href=\"https://x.com/zarazhangrui/status/2134316320389026099\">\"for software, people seem to enjoy the creation process more than the consumption\"</a> — suggesting that the builder audience and the consumer audience may be on entirely different tracks, with AI serving both but in very different registers.</p>\n\n<p>Separately, <a href=\"https://x.com/thenanyu\" data-handle=\"thenanyu\">@thenanyu</a> floated what might be the most ambitious weekend pitch: <a href=\"https://x.com/thenanyu/status/2134403515871310011\">\"We are gonna reinvent remote work from first principles.\"</a> No further details — but in this climate, that's practically a business plan.</p>",
+  "html_zh": "<p class=\"lead\">今天，AI界最引人注目的两条主线交织在一起：模型能力的边界正在悄然扩展，而谁有权使用这些能力，正成为越来越尖锐的道德拷问。</p>\n\n<hr>\n\n<h2>🔐 开放还是垄断？AI权力之争浮出水面</h2>\n\n<p>本周最具争议的话题，莫过于顶尖AI能力究竟应该掌握在谁手中。<a href=\"https://x.com/sama/status/2134459705598894566\" data-handle=\"sama\">Sam Altman</a> 高调宣布OpenAI在Birch and Swinnerton-Dyer猜想上取得突破性进展，同时推出面向Plus用户的新功能，但这种\"选择性开放\"的姿态，迅速引发了强烈反弹。</p>\n\n<p><a href=\"https://x.com/danshipper/status/2134325134206833023\" data-handle=\"danshipper\">Dan Shipper</a> 毫不客气地写道：</p>\n\n<blockquote>\n\"声称'我们制造了一个如此强大的东西，只有我们自己才能被信任使用它'——这在道德上是破产的。尤其是当这一举动同时巩固了你的商业地位。如果你用全人类的知识造出了一件东西，你没有权利把它据为己有，然后称之为道德。\"\n</blockquote>\n\n<p>YC掌门人 <a href=\"https://x.com/garrytan/status/2134507027468845080\" data-handle=\"garrytan\">Garry Tan</a> 也加入了这场讨论，言辞简洁而意味深长：</p>\n\n<blockquote>\"奇点在私下发生，是一件非常糟糕的事情。\"</blockquote>\n\n<p>他还感慨道：\"想象一下，如果创始人和科学家们能用上Model 7，这个世界会多么美好。\"</p>\n\n<p>与此同时，Replit CEO <a href=\"https://x.com/amasad/status/2134173987920113918\" data-handle=\"amasad\">Amjad Masad</a> 从另一个角度解读了这一局势：</p>\n\n<blockquote>\"字里行间来看，AI似乎即将大幅提升预训练效率（降低成本），并降低准入门槛。这令人兴奋——即便目前仍处于封闭状态。\"</blockquote>\n\n<hr>\n\n<h2>⚡ AI原生 vs. 传统企业：一场正在扩大的鸿沟</h2>\n\n<p>Box CEO <a href=\"https://x.com/levie/status/2134492217263935788\" data-handle=\"levie\">Aaron Levie</a> 发表了本周最值得细读的一段长文，深刻剖析了AI-native团队与传统企业之间日益扩大的能力差距：</p>\n\n<blockquote>\n\"两三年前，一支顶尖AI团队与普通使用AI的团队之间，生产力差距大概是10-20%。今天，这个差距可能接近10-20倍。\"\n</blockquote>\n\n<p>他指出，核心差异在于流程设计的起点：从零开始构建AI原生工作流，意味着可以把智能体置于中心；而将智能体嫁接到既有流程上，往往只是加速了每个环节，却无法重构整体。</p>\n\n<blockquote>\n\"后一种方式或许能带来2倍的产出提升，但不太可能将工作流提升10倍。而且它可能无法随着AI进步持续复利改进，因为流程中的瓶颈并不会随着模型改进而消失。\"\n</blockquote>\n\n<p>Levie 在另一条推文中还指出，当前市场严重低估了企业落地AI所需的顶尖技术人才：</p>\n\n<blockquote>\"几乎每一次企业对话中，这个话题都会出现。各种规模的公司都需要大量支持，才能推动这场变革。对于那些能做这件事的人来说，这是一个时代性机遇。\"</blockquote>\n\nWatch/Listen: <a href=\"https://www.youtube.com/@RedpointAI\">Unsupervised Learning Ep 100: The State of Compute with Sail CEO Neil Movva</a> — 这期播客同样触及了类似的结构性变化。Sail Research CEO Neil Movva 分析了算力市场的现状：出口管制导致约20%的NVIDIA芯片需求蒸发，模块化数据中心正成为应对政治阻力的新出路，而算力交易市场依然充满\"深夜WhatsApp消息\"式的野西部气息。\n\n<hr>\n\n<h2>🎮 Vibe Coding 的游戏革命悄然蔓延</h2>\n\n<p>AI生成游戏内容正在以一种意想不到的方式渗透进大众文化。<a href=\"https://x.com/trq212/status/2134421595569709102\" data-handle=\"trq212\">@trq212</a> 观察到一个有趣现象：</p>\n\n<blockquote>\"最好的vibe coded游戏内容都在Instagram上，而且那些创作者根本不提AI或智能体。\"</blockquote>\n\n<p>这一观察令人深思——当AI创作变得足够自然，创作者们反而开始刻意淡化工具本身。与此同时，<a href=\"https://x.com/ryolu_/status/2134499713105920390\" data-handle=\"ryolu_\">@ryolu_</a> 用GPT-4o在浏览器里构建了一个以台湾日月潭为背景的开放世界多人游戏，完整配备了汽车、船只、实时天气、配音、支线任务和九款应用内置手机——而这一切都在浏览器中运行。<a href=\"https://x.com/petergyang/status/2134410824852873335\" data-handle=\"petergyang\">Peter Yang</a> 则公开喊话暴雪：</p>\n\n<blockquote>\"希望《星际争霸》这次不用再等四年了？\"</blockquote>\n\n<hr>\n\n<h2>🛠️ 平台动态与工具更新</h2>\n\n<p>基础设施层面，<a href=\"https://x.com/rauchg/status/2134495279487549595\" data-handle=\"rauchg\">Vercel CEO Guillermo Rauch</a> 宣布已在全球19个地区完成对Node.js 26.x Functions的安全补丁，用户无需重新部署。他同时推出节日限定优惠套餐，并表示将在评论区向有想法的开发者赠送免费订阅。</p>\n\n<p>Claude.ai 的 <a href=\"https://x.com/trq212/status/2134383291226787907\" data-handle=\"trq212\">@trq212</a> 则宣布上线\"主播模式\"（Streamer Mode），帮助内容创作者在直播时保护隐私——不过他坦言，模型本身已经很难输出敏感信息，所以效果可能不那么显著。</p>\n\n<hr>\n\n<h2>💬 编辑后记</h2>\n\n<p>今天的信息流里，有一段来自 <a href=\"https://x.com/nikunj/status/2134288652058382737\" data-handle=\"nikunj\">Nikunj</a> 的观察格外打动人。他在印度一场活动上发现，许多人对AI的恐惧，本质上是一种自我保护的惰性：</p>\n\n<blockquote>\"停止把它当副驾驶，更多地把它当主管。不断推动它，直到它变得主动。放下你的自我，不要再那么害怕它。\"</blockquote>\n\n<p>从Dan Shipper对权力垄断的愤怒，到Aaron Levie对结构性鸿沟的冷静分析，再到Nikunj对个体心理障碍的观察——这三条线索指向同一个核心：AI时代最大的障碍，往往不是技术本身，而是人与组织的思维定式。</p>"
+}
