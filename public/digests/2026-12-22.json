@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T06:28:12.608Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "bcherny": {
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "bio": "Claude @anthropicai",
+      "twitter": "https://x.com/bcherny"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "amandaaskell": {
+      "name": "Amanda Askell",
+      "handle": "AmandaAskell",
+      "bio": "Philosopher & ethicist trying to make AI be good @AnthropicAI.\nPersonal account. All opinions come from my training data.",
+      "twitter": "https://x.com/AmandaAskell"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "googlelabs": {
+      "name": "Google Labs",
+      "handle": "GoogleLabs",
+      "bio": "Google’s home for our latest AI tools and experiments.",
+      "twitter": "https://x.com/GoogleLabs"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "alexalbert__": {
+      "name": "Alex Albert",
+      "handle": "alexalbert__",
+      "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
+      "twitter": "https://x.com/alexalbert__"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "steipete": {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "twitter": "https://x.com/steipete"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "sama": {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "twitter": "https://x.com/sama"
+    },
+    "claudeai": {
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "twitter": "https://x.com/claudeai"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://www.youtube.com/watch?v=Jb9useQG_TE"
+    }
+  },
+  "html_en": "<p class=\"lead\">The holidays arrived early for the AI industry: Anthropic dropped two new Claude models, OpenAI teased something significant, and Y Combinator quietly revealed it has become a software company — all while builders debated what it means to build anything at all in this new era.</p>\n\n<h2>🎄 The Claude 5.6 Drop: Opus Ascends, Sonnet Repositions</h2>\n\n<p>The day's most concrete news came from Anthropic, which released <strong>Claude Opus 5.6 and Claude Sonnet 5.6</strong> into the world — and sweetened the deal for developers with a holiday bonus.</p>\n\n<blockquote><a href=\"https://x.com/bcherny/status/2135104183485501802\" data-handle=\"bcherny\">@bcherny</a>: \"We're giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break!\"</blockquote>\n\n<p>The community reception was enthusiastic, with demos pouring in almost immediately. <a href=\"https://x.com/alexalbert__/status/2135115179168072052\" data-handle=\"alexalbert__\">@alexalbert__</a> posted a <a href=\"https://x.com/alexalbert__/status/2135115179168072052\">racing simulator built one-shot entirely in code</a>, then followed up with a 30-second cinematic race clip — complete with a custom airflow simulation for realistic water droplet physics. The official <a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">@claudeai</a> account showed off a <a href=\"https://x.com/claudeai/status/2135145210166251836\">fully functional 3D mechanical watch</a> and a document-editing benchmark where Sonnet 5.6 nailed all 1,048 handwritten edits compared to Sonnet 5.5's 44 misses.</p>\n\n<p>But the sharper analysis came from <a href=\"https://x.com/swyx/status/2135134970553528709\" data-handle=\"swyx\">@swyx</a>, who offered a cold-eyed read on the model landscape:</p>\n\n<blockquote>\"Sonnet is well below trend and pareto dominated within Opus' cost range. TLDR sonnet is the new haiku, use only for cases that really don't require that much intelligence (aka in the &lt;$1 cost per task range).\"</blockquote>\n\n<p><a href=\"https://x.com/petergyang/status/2135156368684495254\" data-handle=\"petergyang\">@petergyang</a>, comparing all frontier models across nine use cases, landed on Opus 5.6 as his top coder — with a caveat: \"its personality can come off a little judgmental, and it'll sometimes flat out refuse to do certain tasks.\" His overall model of the year pick? Neon, for personality and writing. For those keeping score, <a href=\"https://x.com/AmandaAskell/status/2135103250059989411\" data-handle=\"AmandaAskell\">@AmandaAskell</a> also quietly noted that <a href=\"https://t.co/3LYSNhnd6H\">Anthropic updated Claude's model spec</a> — shorter, with more coverage of autonomous behavior, and now with a public feedback form.</p>\n\n<hr>\n\n<h2>🔐 OpenAI Signals a Security Push</h2>\n\n<p>Not to be left out of the holiday news cycle, <a href=\"https://x.com/sama/status/2135018874408239401\" data-handle=\"sama\">Sam Altman</a> teased what sounds like a significant new model release, calling it \"a very, very capable new model\" that \"can now help with scientific discovery and many kinds of invention.\" The post was characteristically light on specifics but heavy on ambition.</p>\n\n<p>More concretely, OpenAI signaled a focus on cybersecurity:</p>\n\n<blockquote><a href=\"https://x.com/sama/status/2135179055028662577\" data-handle=\"sama\">@sama</a>: \"AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that.\"</blockquote>\n\n<p>That theme resonated with <a href=\"https://x.com/thsottiaux/status/2135116346262430156\" data-handle=\"thsottiaux\">@thsottiaux</a>, who announced that <strong>Daybreak Blue & Red</strong> — a cybersecurity platform — is now incorporating frontier model capabilities: \"Big day for cyber defenders.\" He also put out a call for user feedback, suggesting the product is still actively iterating.</p>\n\n<hr>\n\n<h2>🏗️ Y Combinator's Secret Transformation</h2>\n\n<p>Perhaps the most surprising story of the day came from the <strong>Latent Space podcast</strong>, where YC partner <a href=\"https://x.com/jaredfriedman\" data-handle=\"jaredfriedman\">Jared Friedman</a> disclosed that Y Combinator has quietly become an AI-native software company — having written more code in the last nine months than in its previous twenty years of existence. Watch/Listen: <a href=\"https://www.youtube.com/watch?v=Jb9useQG_TE\">How Y Combinator Reinvented Itself for AI</a></p>\n\n<blockquote>\"From the beginning of this year until now, we've blown past four million lines of code. So we wrote way more code in the last nine months than we wrote in the first twenty years.\"</blockquote>\n\n<p>The admission sparked predictable internet mockery (\"it's all vibe code, it's slop\"), which Friedman dismissed with admirable equanimity:</p>\n\n<blockquote>\"I think that sentiment in general is gonna age poorly because almost all software in the future is gonna be written by AI and the people who say that it's not real software unless it's typed by humans with their chubby fingers — I don't think that sentiment is gonna seem to make sense in a few years.\"</blockquote>\n\n<p>The revenue numbers from the YC portfolio are equally striking. As Friedman noted: \"Now we have companies going from zero to two million dollars in ARR during the three months of YC <em>routinely</em>. I don't think a single company ever did that in the entire history, pre-AI.\"</p>\n\n<p>The conversation ventured into stranger territory too — YC-backed startups building compute using literal <em>brains in petri dishes</em>, and speculation that space may become the only viable location for new AI data centers. The future, it seems, is weirder than the benchmarks suggest.</p>\n\n<hr>\n\n<h2>🤔 The Intention Problem: What Does It Mean to Build Anymore?</h2>\n\n<p>Amid all the launches and demos, a quieter but more lasting conversation was unfolding about craft, authorship, and what it means to put your name on something built with AI. <a href=\"https://x.com/trq212/status/2135125305446859146\" data-handle=\"trq212\">@trq212</a> articulated the anxiety with unusual precision:</p>\n\n<blockquote>\"It used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. High fidelity was proof of high intention. Now, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect... there's a constant feeling that it would be easier to 'just ship it' as is. Still, I think you can 'smell' intention in products, and it's ultimately what people want, even if it's getting harder to tell at a glance.\"</blockquote>\n\n<p><a href=\"https://x.com/rauchg/status/2135132422383812937\" data-handle=\"rauchg\">@rauchg</a> offered a crisp counter-frame: \"Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.\" Meanwhile, <a href=\"https://x.com/petergyang/status/2135178547841114533\" data-handle=\"petergyang\">@petergyang</a> raised the harder business question — whether solo builders and bootstrapped teams can still win with pure software, or whether open-sourcing has become the new distribution strategy for selling services.</p>\n\n<p><a href=\"https://x.com/levie/status/2135220766698537062\" data-handle=\"levie\">@levie</a> (Box CEO Aaron Levie) offered perhaps the most sweeping synthesis: coding isn't just getting better at coding — it's consuming everything adjacent to it. \"Cyber, science research, healthcare, manufacturing, robotics, gaming, animation, film, finance... all of these spaces are going to explode in productivity due to their proximity to code.\" The implication being that the question isn't whether your industry will be affected, but how soon it looks like a codebase.</p>\n\n<hr>\n\n<h2>⚡ Quick Takes</h2>\n\n<ul>\n  <li><strong>Google Labs</strong> <a href=\"https://x.com/GoogleLabs/status/2135075534812127683\">expanded availability</a> from 63 to 113 countries — \"now we know how <em>you'll</em> be spending the holidays.\"</li>\n  <li><a href=\"https://x.com/amasad/status/2135163067411640469\" data-handle=\"amasad\">@amasad</a> (Replit) declared that agent swarms have \"achieved escape velocity,\" pushing multi-agent task delegation as a core workflow primitive.</li>\n  <li><a href=\"https://x.com/bcherny/status/2135160262756123032\" data-handle=\"bcherny\">@bcherny</a> published a <a href=\"https://t.co/71hZVqhROh\">widely-shared essay</a> on how programming, team structures, and ambition are all changing simultaneously — 5,000 likes and counting.</li>\n  <li><a href=\"https://x.com/garrytan/status/2135212958137589999\" data-handle=\"garrytan\">@garrytan</a> mused that ASI could make \"millions of flowers bloom instead of only one\" — provided we \"fight for open weights, free market access and competition.\"</li>\n  <li><a href=\"https://x.com/swyx/status/2135089834607911418\" data-handle=\"swyx\">@swyx</a> noted of a certain AI startup's valuation: \"this is over $1000 per GitHub star and ~$4M per engineer.\"</li>\n</ul>",
+  "html_zh": "<p class=\"lead\">今天的AI圈子里，新模型发布、工具升级、以及一场关于\"代码已经吃掉世界\"的深刻讨论交织在一起——圣诞节提前到来，而这份礼物的名字叫做 Opus 5.6。</p>\n\n<hr>\n\n<h2>🎁 圣诞礼物：Claude Opus 5.6 闪亮登场</h2>\n\n<p>这是本周最大的新闻。Anthropic 正式发布了 <strong>Claude Opus 5.6</strong> 和 <strong>Claude Sonnet 5.6</strong>，并且为 Claude Code 用户送上节日大礼——假期期间使用额度翻倍至元旦。</p>\n\n<p><a href=\"https://x.com/bcherny/status/2135104183485501802\" data-handle=\"bcherny\">Brian Cherny</a> 在推文中宣布：</p>\n\n<blockquote>我们将在假期期间为你提供最高 2 倍的 Claude Code 使用额度，直到 1 月 3 日。用 Opus 5.6 和 Sonnet 5.6 在假期里构建一些有趣的东西吧！</blockquote>\n\n<p>但并非所有反应都是一边倒的喝彩。观察人士 <a href=\"https://x.com/swyx/status/2135134970553528709\" data-handle=\"swyx\">@swyx</a> 对模型层级做出了一针见血的判断：</p>\n\n<blockquote>Opus 5.6 此前的代号是 Model 6，值得注意的是 Model 7 与它相差并不太远（内部版本并没有比公开模型强出太多）。然而 Sonnet 明显低于趋势线，在 Opus 的成本区间内处于劣势。简而言之：Sonnet 是新的 Haiku，只用于对智能要求不高的场景（即单次任务成本低于 1 美元的情况）。</blockquote>\n\n<p>实测效果方面，<a href=\"https://x.com/alexalbert__/status/2135115179168072052\" data-handle=\"alexalbert__\">@alexalbert__</a> 用 Opus 5.6 一次性生成了一段令人叹为观止的赛车模拟场景——模型甚至自主构建了气流模拟系统，确保雨滴在车辆周围的运动轨迹物理正确。他的提示技巧值得借鉴：</p>\n\n<blockquote>告诉模型它有无限时间可以工作，应该花数小时来打磨输出，这样它就不会提前放弃；告诉它在渲染、迭代和审查过程中要精益求精，哪怕最细微的细节也不例外。</blockquote>\n\n<hr>\n\n<h2>🏛️ YC 的蜕变：从加速器到 AI 原生软件公司</h2>\n\n<p>本周最值得深读的内容，来自 Latent Space 播客对 YC 合伙人 Jared Friedman 的访谈。Watch/Listen: <a href=\"https://www.youtube.com/watch?v=Jb9useQG_TE\">How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed</a></p>\n\n<p>Friedman 披露了一个令外界惊讶的事实：YC 正在将自己定位为一家 AI 原生软件公司。从 2007 年 Paul Graham 写下 Hacker News 的第一行代码，到 2025 年初，YC 累计代码量不足百万行；而今年一年，他们已经突破了 <strong>400 万行</strong>。</p>\n\n<blockquote>从今年年初到现在，我们已经远超 400 万行代码。也就是说，我们在过去九个月里写的代码，比过去二十年写的还要多。</blockquote>\n\n<p>创业公司的成长速度也令人瞠目：</p>\n\n<blockquote>现在，我们的公司在 YC 三个月的项目期内，常规性地从零做到 200 万美元 ARR。在 AI 之前，整个 YC 历史上从来没有一家公司做到过这件事，那简直是不可能的。</blockquote>\n\n<p>Friedman 还提到了一些更具未来感的投资方向：太空数据中心，以及两家在培养皿中培育\"可以真正进行计算的大脑\"的公司——科幻感与现实感以一种奇异的方式融合在了一起。</p>\n\n<hr>\n\n<h2>⚔️ 意图的气味：人与 AI 的创作边界之争</h2>\n\n<p>当工具变得足够强大，\"谁在创作\"这个问题开始变得模糊。这场关于创作主体性的讨论，是本周最引人深思的一条线索。</p>\n\n<p><a href=\"https://x.com/trq212/status/2135125305446859146\" data-handle=\"trq212\">@trq212</a> 写道：</p>\n\n<blockquote>以前是前 80% 容易，后 20% 耗尽所有时间，但也给你所有的回报。高保真度是高意图的证明。现在，我有一个想法，做一个原型，Agent 按照我的指令来，但在最后一公里加入了自己的理解，而那从来不是我预期的……你可以\"闻到\"产品里的意图，而那才是人们真正想要的，即使现在越来越难一眼分辨。</blockquote>\n\n<p>Vercel 的 <a href=\"https://x.com/rauchg/status/2135132422383812937\" data-handle=\"rauchg\">@rauchg</a> 则从另一个角度给出了自己的立场：</p>\n\n<blockquote>漂亮的 3D 生成效果只是一种干扰（而且很快会成为商品）。选择那个能最大程度增强你的智识、并让你拥有和掌控它的模型。</blockquote>\n\n<hr>\n\n<h2>🔐 AI 进军网络安全：从防御到进攻</h2>\n\n<p>安全领域今天也迎来了重要动态。<a href=\"https://x.com/sama/status/2135179055028662577\" data-handle=\"sama\">Sam Altman</a> 宣布 OpenAI 希望与密码学社区合作，用 AI 大幅提升互联网安全性；而 <a href=\"https://x.com/thsottiaux/status/2135116346262430156\" data-handle=\"thsottiaux\">@thsottiaux</a> 则宣布 Daybreak 平台为蓝队和红队防御者引入了全新的前沿能力：</p>\n\n<blockquote>对于网络防御者来说，这是重要的一天。我们为 Daybreak Blue & Red 带来了全新的前沿能力。</blockquote>\n\n<p><a href=\"https://x.com/levie/status/2135220766698537062\" data-handle=\"levie\">@levie</a> 则给出了一个更宏观的框架，解释为何网络安全与 AI 自动化的交汇如此自然：一切与快速处理信息、调用工具、生成新内容（代码、文档、视频）高度相关的领域，都将因为\"接近代码\"而迎来生产力爆炸。</p>\n\n<hr>\n\n<h2>🌸 ASI 时代：一花独放，还是万紫千红？</h2>\n\n<p>最后，<a href=\"https://x.com/garrytan/status/2135212958137589999\" data-handle=\"garrytan\">Garry Tan</a> 抛出了一个值得在年末细细回味的问题：</p>\n\n<blockquote>如果 ASI 让数百万朵花同时盛开，而不是只有一朵，会怎样？如果你问我，这不仅是可能的，而且相当有可能——前提是我们为开放权重、自由市场准入和竞争而战。</blockquote>\n\n<p>Anthropic 同日更新了 <a href=\"https://t.co/3LYSNhnd6H\">Claude 的宪法（Model Spec）</a>，新版本更短，并增加了对自主行为的覆盖。<a href=\"https://x.com/AmandaAskell/status/2135103250059989411\" data-handle=\"amandaaskell\">Amanda Askell</a> 表示，他们增加了用户反馈入口，欢迎社区参与塑造 Claude 的价值观边界。这或许是对 Garry Tan 那朵花的最好回应：当 AI 的宪法也变成一个开放文档，未来的走向，真的掌握在每一个人手中。</p>"
+}
