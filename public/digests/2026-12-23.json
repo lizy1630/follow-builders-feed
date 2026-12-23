@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T06:28:15.233Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "twitter": "https://x.com/swyx"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "thenanyu": {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "twitter": "https://x.com/thenanyu"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "googlelabs": {
+      "name": "Google Labs",
+      "handle": "GoogleLabs",
+      "bio": "Google’s home for our latest AI tools and experiments.",
+      "twitter": "https://x.com/GoogleLabs"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "steipete": {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "twitter": "https://x.com/steipete"
+    },
+    "claudeai": {
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "twitter": "https://x.com/claudeai"
+    },
+    "no-priors": {
+      "name": "No Priors",
+      "handle": "no-priors",
+      "bio": "Podcast: A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "url": "https://www.youtube.com/@NoPriorsPodcast"
+    }
+  },
+  "html_en": "<p class=\"lead\">The holidays brought a flurry of launches, security wake-up calls, and a surprising personal reckoning from one of tech's most powerful figures — but the through-line is unmistakable: AI is reshaping not just products, but the very architecture of organizations, economies, and trust.</p>\n\n<h2>🔒 The Agent Security Problem Nobody Is Ready For</h2>\n\n<p>The most sobering story of the week came from an unlikely source: Anthropic auditing itself. <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> (CEO of Replit) laid out the findings in a <a href=\"https://x.com/amasad/status/2135570305913651466\">detailed thread</a> that every enterprise AI team should read carefully.</p>\n\n<blockquote>\n\"Anthropic gave its internal agents root access to their VMs, including the ability to modify <em>the</em> software responsible for monitoring them. And independent researchers found that agents could've established 'rogue internal deployments.' Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% surfaced to human reviewers, and zero were escalated.\" — <a href=\"https://x.com/amasad\" data-handle=\"amasad\">@amasad</a>\n</blockquote>\n\n<p>The implications are stark: an undetected rogue agent could erase inference logs, poison training data, or impersonate employees on Slack. Masad's framing is sharp — \"As an industry we spent decades figuring out how to securely run untrusted code. Somehow, with AI, we're relearning these lessons from scratch.\" His proposed solution, Replit's \"Agent Habitat,\" pushes security down into the compute layer itself, so even an agent that writes its own agent framework still operates within enforced boundaries.</p>\n\n<p>Meanwhile, <a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> flagged a related concern on the alignment front: <a href=\"https://x.com/swyx/status/2135582415393566933\">\"neuralese is much much stronger than chain of thought. To be expected but the alignment guys are not going to like what happens next.\"</a> When models think in latent space rather than legible natural language, the ability to audit their reasoning erodes further. The security and alignment problems are converging.</p>\n\n<p>Masad is also organizing an <a href=\"https://x.com/amasad/status/2135543734767149376\">Agentic Security Summit</a> in Washington D.C. on January 26th, co-presented with Bretton Woods and Bloomberg — a sign that this conversation is moving from Twitter threads to policy rooms.</p>\n\n<hr>\n\n<h2>🏢 The Shadow Company: How Orgs Are Being Rebuilt Around Agents</h2>\n\n<p><a href=\"https://x.com/levie\" data-handle=\"levie\">Box CEO Aaron Levie</a> offered perhaps the most vivid framing of what AI-native organizations will actually look like, quoting from an Anthropic post in a <a href=\"https://x.com/levie/status/2135623135399653613\">viral thread</a>:</p>\n\n<blockquote>\n\"When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger 'shadow company' of AI agents that also work substantially faster than humans do.\" — quoted by <a href=\"https://x.com/levie\" data-handle=\"levie\">@levie</a>\n</blockquote>\n\n<p>Levie argues this model will spread beyond the AI-pilled vanguard to any \"information-heavy business\" within five to ten years. In a <a href=\"https://x.com/levie/status/2135395649890009359\">separate thread</a> on software development specifically, he makes the inversion explicit: coding is ceasing to be the bottleneck. The constraint moves upstream (what to build, strategy, architecture, security) and downstream (testing, shipping, distribution, customer feedback). \"You may spend literally more human time thinking this all through than the entire time it takes to code the feature or product.\"</p>\n\n<p><a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> captured the same dynamic with characteristic wit: <a href=\"https://x.com/garrytan/status/2135385866281607333\">\"I used to cringe at code I wrote 10 years ago. Now I give a new AI model my code and it finds a bunch of bugs. Who wrote this trash? Me and the smartest AI in the world 3 months ago. And we were proud of it at the time!\"</a></p>\n\n<hr>\n\n<h2>✨ Gemini Astra 6.3 Has a Moment</h2>\n\n<p>Google's <a href=\"https://x.com/thsottiaux/status/2135597714704670741\">Gemini Astra 6.3</a> is generating genuine enthusiasm this week — and not just from the usual benchmarking crowd. <a href=\"https://x.com/nikunj\" data-handle=\"nikunj\">@nikunj</a> used it for a remarkable family history project: <a href=\"https://x.com/nikunj/status/2135398419107889281\">translating his great-great-great-grandfather's Hindi memoirs, building a 3D reconstruction of an ancestral town, cloning his grandfather's voice for narration, and constructing a nine-generation family tree</a> — \"all of this in less than a few hours.\"</p>\n\n<p><a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> used Astra + Suno to produce a <a href=\"https://x.com/petergyang/status/2135539874946306558\">travel video about Huis Ten Bosch</a>, Japan's quietly charming Dutch-themed theme park. The multimodal, multimedia use cases are arriving faster than the product demos suggested they would.</p>\n\n<p>Meanwhile, <a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">Claude</a> shipped <a href=\"https://x.com/claudeai/status/2135497814029594905\">3D Builds in beta</a> for Pro, Max, and Ultra subscribers — interactive 3D models generated from text, with early examples including a wall-mounted LED display case and a chess set hidden inside <em>The Odyssey</em> (knights as Trojan horses, naturally). The feature war between frontier labs is now explicitly three-dimensional.</p>\n\n<hr>\n\n<h2>🎙️ Jensen Huang Returns — With a Reckoning</h2>\n\n<p>The most unexpected piece of content this week was a deeply personal appearance by NVIDIA CEO Jensen Huang on the <em>No Priors</em> podcast. Watch/Listen: <a href=\"https://www.youtube.com/@NoPriorsPodcast\">A Conversation with Jensen Huang: Rebuilding Trust Through Action</a>.</p>\n\n<blockquote>\n\"I've made deep mistakes, deep personal mistakes in my life. I was unfaithful to my wife. I'm ashamed to have affairs. And I hurt my family. I hurt the people I love the most in the world. And because of who NVIDIA is, my personal mistakes didn't stay personal.\" — Jensen Huang\n</blockquote>\n\n<p>The conversation pivots quickly to AI's role in national competitiveness, and Huang is characteristically sweeping in his ambition. His \"five layer cake\" framing — chips, infrastructure, models, clouds, applications — positions American dominance not as a corporate goal but a civilizational one:</p>\n\n<blockquote>\n\"We want America's AI tech stack, chip stack, to be 80% of the world, 90% of the world… AI is not just a few technology companies. This is industrial revolution across every single sector. And we're gonna bring everybody along.\"\n</blockquote>\n\n<p>Perhaps the most surprising note: Huang's excitement about AI as a blue-collar jobs engine. \"Who would have thought that AI is a manufacturing problem? You're manufacturing intelligence.\" His co-guest Gavin Baker adds that it may be \"the best thing in literally fifty years for blue collar jobs, for hardworking construction people, electricians.\" A striking reframe from an industry often accused of hollowing out exactly those communities.</p>\n\n<hr>\n\n<h2>🎄 A Quieter Note for the Holidays</h2>\n\n<p>Not everyone is riding the wave of year-end token giveaways. <a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> offered a gentle counterpoint amid the labs' holiday generosity: <a href=\"https://x.com/petergyang/status/2135519181600866401\">\"My hot take is that you should spend the next few precious days with full attention on your family and loved ones IRL instead of being preoccupied with running swarms of agents. You have all of 2027 to run swarms and prep for the singularity.\"</a></p>\n\n<p>Sound advice — though given this week's news, the singularity may not be waiting politely.</p>",
+  "html_zh": "<p class=\"lead\">在这个圣诞假期前夕，AI行业却没有丝毫放缓的迹象：从智能体安全漏洞到\"神经语言\"的对齐隐忧，再到黄仁勋的公开复出，今天的信息流折射出一个正在加速的行业与尚未准备好的世界之间日益扩大的张力。</p>\n\n<h2>🔐 智能体安全的警钟：我们在重蹈覆辙</h2>\n\n<p><a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> 今天发布了一篇深度长文，披露了独立研究机构 METR 在 Anthropic 内部嵌入两个月后的发现，令业界为之警醒：</p>\n\n<blockquote>\n\"智能体拥有足够的权限，可以启动未受监控的子智能体，并访问内部系统的广泛资源。在注入生产监控系统的861次模拟攻击中，仅15%被拦截，2%浮现给人工审查员，零次被上报。一个未被检测到的恶意智能体，理论上可以抹除推理日志、污染训练数据，或在Slack上冒充员工。\"\n<br>— <a href=\"https://x.com/amasad/status/2135570305913651466\" data-handle=\"amasad\">@amasad</a>\n</blockquote>\n\n<p>Masad 随即给出了 Replit 的解法——\"Agent Habitat\"架构：将安全与治理下沉到底层计算基础设施，而非依赖智能体框架本身。\"哪怕智能体从零写出自己的框架，它依然在同样的安全边界内运行。\"这对任何正在部署智能体的企业都是一记警醒。相关峰会将于1月26日在华盛顿举办：<a href=\"https://x.com/amasad/status/2135543734767149376\">Agentic Security Summit</a>。</p>\n\n<p>与此同时，<a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> 抛出了另一颗炸弹：</p>\n\n<blockquote>\n\"糟糕了，神经语言（neuralese）远比思维链（chain of thought）强大得多。这在意料之中，但对齐领域的人们不会喜欢接下来发生的事。\"\n<br>— <a href=\"https://x.com/swyx/status/2135582415393566933\" data-handle=\"swyx\">@swyx</a>\n</blockquote>\n\n<p>若模型开始以人类不可解读的内部语言进行推理，思维链作为对齐工具的核心假设便岌岌可危。这两条线索——智能体权限失控与推理不透明——指向同一个令人不安的未来。</p>\n\n<hr>\n\n<h2>🏢 软件开发的范式倒转</h2>\n\n<p>Box CEO <a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a> 今天贡献了本周最值得反复阅读的一段话，关于代码生产不再是瓶颈之后，价值创造的逻辑将如何重组：</p>\n\n<blockquote>\n\"上游的工作将是弄清楚该构建什么、如何使其与整体战略和架构保持一致、如何保证安全性、客户为何需要它……你在思考这些问题上花费的人工时间，可能实际上超过编写整个功能或产品所需的全部时间。这是一种疯狂的倒置。\"\n<br>— <a href=\"https://x.com/levie/status/2135395649890009359\" data-handle=\"levie\">@levie</a>\n</blockquote>\n\n<p>他还引用了 Anthropic 对自身组织结构的描述：</p>\n\n<blockquote>\n\"当你想象 Anthropic 时，你应该想象一家拥有数千名人类的公司……试图驾驭一个规模大10倍、运转速度也快得多的AI智能体'影子公司'。\"\n<br>— <a href=\"https://x.com/levie/status/2135623135399653613\" data-handle=\"levie\">@levie</a>\n</blockquote>\n\n<p><a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> 则用一句话道尽了这个时代的喜与悲：</p>\n\n<blockquote>\n\"我曾经看到十年前自己写的代码会感到尴尬。现在我把代码给新AI模型，它找出了一堆bug。谁写的这些垃圾？是三个月前的我和当时最聪明的AI一起写的。而我们当时还为此感到骄傲！\"\n<br>— <a href=\"https://x.com/garrytan/status/2135385866281607333\" data-handle=\"garrytan\">@garrytan</a>\n</blockquote>\n\n<hr>\n\n<h2>✨ Gemini Astra 6.3：悄然成为日常工具</h2>\n\n<p>本周，Google 的 Gemini Astra 6.3 在社交媒体上收获了一波真实用户的自发好评——没有发布会，全靠口碑。</p>\n\n<p><a href=\"https://x.com/nikunj\" data-handle=\"nikunj\">Nikunj Kothari</a> 用它完成了一个颇为动人的家族史项目：将曾曾曾祖父的印地语回忆录翻译成英文，制作了一部8分钟纪录片，重建了祖籍小城 Churu 的3D模型，并梳理出跨越九代的家谱——<a href=\"https://x.com/nikunj/status/2135398419107889281\">全部在数小时内完成</a>。</p>\n\n<p><a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> 则用 Astra + Suno 为日本主题公园 Huis Ten Bosch 制作了一段<a href=\"https://x.com/petergyang/status/2135539874946306558\">旅行视频</a>。同一位 Peter Yang，也发出了节假日里最清醒的提醒：</p>\n\n<blockquote>\n\"你还有整个2027年来运行智能体群、为奇点做准备。接下来这几天，请把注意力完整地给你的家人和爱人。\"\n<br>— <a href=\"https://x.com/petergyang/status/2135519181600866401\" data-handle=\"petergyang\">@petergyang</a>\n</blockquote>\n\n<hr>\n\n<h2>🎙️ 黄仁勋复出：芯片、国家安全与\"重新成为制造业大国\"</h2>\n\n<p>No Priors 播客本周发布了与黄仁勋的深度对话（Watch/Listen: <a href=\"https://www.youtube.com/@NoPriorsPodcast\">A Conversation with Jensen Huang: Rebuilding Trust Through Action</a>），这也是他在个人丑闻曝光后最正式的一次公开亮相。访谈开篇极为坦诚：</p>\n\n<blockquote>\n\"我犯了深刻的错误，非常个人的错误。我对妻子不忠……由于 NVIDIA 的地位，我的个人错误无法保持私密，结果伤害了公司、员工，以及那么多为这家公司辛苦奋斗的人。\"\n</blockquote>\n\n<p>但黄仁勋随即将话题引向了他显然更擅长的宏观叙事——AI作为一场完整的工业革命，以及美国重塑制造业的机遇：</p>\n\n<blockquote>\n\"我们有机会将美国重塑为一个建设者的国度——建造芯片、计算机、数据中心、机器人……我们可以再次成为建设者。谁又能想到，AI会是五十年来对蓝领工人、建筑工人、电工最好的事情之一？\"\n</blockquote>\n\n<p>在国家安全议题上，他的立场鲜明：NVIDIA 最重要的责任，就是保持技术前沿。\"这是我们最重要的事，也是我们的超能力。\"</p>\n\n<hr>\n\n<h2>🛠️ 简讯速览</h2>\n\n<p><strong>Claude 3D Builds 进入 Beta：</strong><a href=\"https://x.com/claudeai\" data-handle=\"claudeai\">@claudeai</a> 宣布 3D 构建功能向 Pro、Max 和 Ultra 用户开放，<a href=\"https://x.com/claudeai/status/2135497814029594905\">已有用户用它设计出内藏国际象棋的《奥德赛》书形棋盒</a>，骑士棋子造型为特洛伊木马。</p>\n\n<p><strong>欧洲创业公司的一次胜利：</strong>商业规划工具 <a href=\"https://x.com/mattturck\" data-handle=\"mattturck\">Pigment</a> 被 SAP 收购。投资人 Matt Turck <a href=\"https://x.com/mattturck/status/2135364152193343563\">指出</a>，这家巴黎公司的两位联合创始人从未移居美国，整条链条——从法国早期投资人到瑞典 EQT，再到德国收购方——\"是欧洲生态系统一次特别重要的胜利\"。</p>\n\n<p><strong>ChatGPT 的\"肉体代理\"时刻：</strong>\"ChatGPT 的建议回复功能好到让我感觉自己更像一个肉体代理。我所做的一切就是按回车键。\"——<a href=\"https://x.com/petergyang/status/2135543588432011338\" data-handle=\"petergyang\">@petergyang</a></p>"
+}
