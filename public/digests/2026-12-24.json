@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T06:28:00.070Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+      "twitter": "https://x.com/swyx"
+    },
+    "joshwoodward": {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "twitter": "https://x.com/joshwoodward"
+    },
+    "bcherny": {
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "bio": "Claude @anthropicai",
+      "twitter": "https://x.com/bcherny"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "realmadhuguru": {
+      "name": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
+      "twitter": "https://x.com/realmadhuguru"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "sama": {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "twitter": "https://x.com/sama"
+    },
+    "claudeai": {
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "twitter": "https://x.com/claudeai"
+    },
+    "ai-&-i-by-every": {
+      "name": "AI & I by Every",
+      "handle": "ai-&-i-by-every",
+      "bio": "Podcast: How Sahil Lavingia Built an IRS App With Claude",
+      "url": "https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL"
+    }
+  },
+  "html_en": "<p class=\"lead\">From Sam Altman's call for a federal AI regulator to sound generation arriving in creative tools, today's feed captures an industry at an inflection point — one where the technology is maturing faster than the institutions meant to govern it.</p>\n\n<h2>🏛️ Altman Goes to Washington: OpenAI Wants a Federal AI Agency</h2>\n\n<p>The biggest news of the day came from <a href=\"https://x.com/sama\" data-handle=\"sama\">Sam Altman</a>, who published what amounts to OpenAI's most explicit regulatory proposal to date — a call for a dedicated federal agency with a \"dual mandate\" of safety and access.</p>\n\n<blockquote>\n\"Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government... Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future.\"\n<br>— <a href=\"https://x.com/sama/status/2135841878721589325\">@sama</a>\n</blockquote>\n\n<p>The proposal is detailed enough to take seriously: capability thresholds, safety case requirements, inspection rights, and an eventual international standards role. What's notable is what Altman <em>didn't</em> say — he didn't frame this as slowing down competitors. The ask is for shared standards that apply to \"the handful of companies developing the most advanced AI systems.\" Read: the big labs, not the long tail.</p>\n\n<p><a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a> echoed the sentiment from an enterprise angle, noting the inevitability of frontier regulation given how deeply agents are about to penetrate critical systems:</p>\n\n<blockquote>\n\"Agents will be involved in most financial decisions, running every major industrial system in the world, be used in all of cyber, healthcare, biopharma, law, and more. These are clearly the most important aspects of our lives and the economy.\"\n<br>— <a href=\"https://x.com/levie/status/2135847534958682299\">@levie</a>\n</blockquote>\n\n<p>Meanwhile, <a href=\"https://x.com/mattturck\" data-handle=\"mattturck\">Matt Turck</a> flagged a quieter but pointed concern: OpenAI's new gated reasoning model, GPT-Ada, is invitation-only. <a href=\"https://x.com/mattturck/status/2135847386505150970\">\"2027 will need to be a big year for open weights, local AI, managed post-training, small models and multi-vendor strategies,\"</a> he wrote — a warning shot about access concentration just as the industry debates who gets regulated.</p>\n\n<hr>\n\n<h2>🔊 Sound Arrives, and Creative AI Gets Louder</h2>\n\n<p>The most viscerally exciting demo of the day came from <a href=\"https://x.com/thsottiaux\" data-handle=\"thsottiaux\">@thsottiaux</a>, who <a href=\"https://x.com/thsottiaux/status/2135894450614550969\">announced sound generation</a> landing in what appears to be a generative media platform:</p>\n\n<blockquote>\n\"You can now generate sound for all your animation work, game dev, podcasts, videos... Things were weirdly silent before.\"\n<br>— <a href=\"https://x.com/thsottiaux/status/2135894450614550969\">@thsottiaux</a>\n</blockquote>\n\n<p>The clip racked up over 9,000 likes — not surprising, given how jarring the \"silent demo\" problem has been for generative video. <a href=\"https://x.com/trq212\" data-handle=\"trq212\">@trq212</a> <a href=\"https://x.com/trq212/status/2135902019483480122\">added a practical tip</a> for more control: \"try giving Codex a recording of a beat or effect as a reference (even just you making funny noises with your mouth).\" The creative tooling ecosystem is filling in its gaps, one modality at a time.</p>\n\n<p>On the visual side, <a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a> <a href=\"https://x.com/joshwoodward/status/2135761903712600315\">reflected on a year of deep creative collaborations</a> with artists, filmmakers, and game developers in Japan — a reminder that the generative media story is increasingly global, not just a Valley phenomenon.</p>\n\n<hr>\n\n<h2>🤖 The Agent Economy Takes Shape</h2>\n\n<p>Two of the more thoughtful posts today grappled with what the \"agentic organization\" actually means in practice. <a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> reached for Max Weber to explain the moment:</p>\n\n<blockquote>\n\"Intelligence used to be something you were born with and improved upon with years of hard work and study... 2027 will show us the rise of agentic organizations. When you hear about 'agent ensembles,' it's not science fiction. The way humans will gain more intelligence and leverage will be through massive numbers of agents that run every aspect of our businesses and scientific pursuits.\"\n<br>— <a href=\"https://x.com/rauchg/status/2135878253055508813\">@rauchg</a>\n</blockquote>\n\n<p><a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> <a href=\"https://x.com/amasad/status/2135860101206716477\">shared a striking stat</a>: the average employee at his company now has 440 agents working for them. Levie added the enterprise knowledge angle — agents are now consuming organizational context \"100X or 1000X more than we do today,\" making knowledge management suddenly existential rather than merely annoying.</p>\n\n<p>And <a href=\"https://x.com/nikunj\" data-handle=\"nikunj\">Nikunj</a> offered the sharpest satirical take of the day — a detailed \"speedrun\" playbook for building a $100B AI company in 2027 that is very clearly not satire:</p>\n\n<blockquote>\n\"Built an agent wrapper doing some useful work. Market it as swarms since every CIO has heard agents before... build benchmarks to show you are best in class... use same benchmarks to post train a model... launch a labs division simultaneously since you suddenly start hating the big labs.\"\n<br>— <a href=\"https://x.com/nikunj/status/2135740963196678213\">@nikunj</a>\n</blockquote>\n\n<hr>\n\n<h2>⚡ The \"Fast AI\" Illusion — and What Real Speed Looks Like</h2>\n\n<p>One of the most honest posts of the day came from <a href=\"https://x.com/swyx\" data-handle=\"swyx\">swyx</a>, who punctured the hype around several high-profile AI products by noting that the \"fast AI\" experience users love is often just a smaller, undisclosed model running under the hood:</p>\n\n<blockquote>\n\"'Fast AI' just turns out to be various ways of hoping you don't realize that it's a tiny LLM ('small' LLMs are >100B these days) and so you get ultra hype in the demo and then it is not AGI when you actually really try to use it for everything, because surprise surprise you didn't read the fine print.\"\n<br>— <a href=\"https://x.com/swyx/status/2135818653023256763\">@swyx</a>\n</blockquote>\n\n<p>His point about the distinction between marketing-layer speed and hardware-level speed is worth internalizing: true fast AI, he argues, comes from companies like <a href=\"https://x.com/Etched\" data-handle=\"etched\">Etched</a>, <a href=\"https://x.com/cerebras\" data-handle=\"cerebras\">Cerebras</a>, and <a href=\"https://x.com/GroqLLC\" data-handle=\"groqllc\">Groq</a> — not from routing your request to a smaller model and hoping nobody notices.</p>\n\n<hr>\n\n<h2>🛠️ Building With Claude — and With the IRS</h2>\n\n<p><a href=\"https://x.com/bcherny\" data-handle=\"bcherny\">Boris Cherny</a> wrapped up a popular thread on Claude Code tips with advice that cuts against how most people still use AI assistants:</p>\n\n<blockquote>\n\"Many of us use LLMs the same way we did when we started. But Claude is getting smarter every couple of months... Instead of fixing a test, have it fix all the tests and keep them fixed. Instead of building a small part of a system, have it design and build the whole thing.\"\n<br>— <a href=\"https://x.com/bcherny/status/2135821804933611812\">@bcherny</a>\n</blockquote>\n\n<p>The most delightful real-world application of this philosophy came from the <em>Every</em> podcast, where Gumroad founder Sahil Lavingia described rebuilding the entire IRS mobile app — with Claude doing most of the heavy lifting. Watch/Listen: <a href=\"https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL\">How Sahil Lavingia Built an IRS App With Claude</a>. His framing was characteristically deadpan: Gumroad now runs at $100M ARR with \"one and a half people,\" and the IRS app shipped in three months — \"Claude mostly, but I did hit squash and merge 3,000 times.\" The hard part, as ever, wasn't building it. It was getting it approved.</p>",
+  "html_zh": "<p class=\"lead\">从AI安全监管到智能体组织的崛起，2027年的科技图景正在加速成型——而今天，这一切都在同一个时间节点上汇聚。</p>\n\n<h2>🏛️ Altman呼吁联邦监管：超级智能需要\"裁判\"</h2>\n\n<p>这是今天最重量级的一条消息。<a href=\"https://x.com/sama\" data-handle=\"sama\">Sam Altman</a> 在推特上发布了一篇措辞严肃的长文，<a href=\"https://x.com/sama/status/2135841878721589325\">正式呼吁美国联邦政府设立AI专属监管机构</a>，同时赋予\"保护公众免受严重伤害\"与\"确保技术广泛普惠\"的双重使命。</p>\n\n<blockquote>\n\"模型在某些重要方面现在已经比人类更聪明，这是一个质的转变，需要联邦政府的关注……我们认为，这个机构最终将不得不对AI相对于人类的智能水平设定上限，以确保人类掌控未来。\"\n<br>— <a href=\"https://x.com/sama/status/2135841878721589325\" data-handle=\"sama\">@sama</a>\n</blockquote>\n\n<p>他提出的五项原则颇为务实：只针对少数开发最先进系统的公司、设定能力上限与安全案例要求、反对各州分裂立法、并最终主导国际标准制定。这一表态在业界引发广泛讨论。</p>\n\n<p><a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a> 也在同一天表达了相近立场：</p>\n\n<blockquote>\n\"我们已经越过了AI模型能力的卢比孔河，对前沿领域的监管已不可避免。智能体将参与大多数金融决策，运营全球每个主要工业系统……这些显然是我们生活和经济中最重要的方面。\"\n<br>— <a href=\"https://x.com/levie/status/2135847534958682299\" data-handle=\"levie\">@levie</a>\n</blockquote>\n\n<p>不过，<a href=\"https://x.com/mattturck\" data-handle=\"mattturck\">Matt Turck</a> 对另一重风险发出提示：OpenAI 的 GPT-Ada 推理模型仅凭邀请才能使用，他将此称为\"<strong>天鹅绒绳索风险</strong>\"——</p>\n\n<blockquote>\n\"2027年需要成为开源权重、本地AI、小型模型和多供应商策略的大年。\"\n<br>— <a href=\"https://x.com/mattturck/status/2135847386505150970\" data-handle=\"mattturck\">@mattturck</a>\n</blockquote>\n\n<hr>\n\n<h2>🤖 智能体组织时代来临：Weber的官僚制遇上AI</h2>\n\n<p>如果说监管是这一天的\"刹车\"，那智能体爆发就是\"油门\"。Vercel CEO <a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> 写下了一段颇具哲学气质的年终感言：</p>\n\n<blockquote>\n\"2027年将见证智能体组织的崛起。当你听到'智能体集群'时，这不是科幻小说。人类获得更多智能与杠杆的方式，将是通过大量智能体运营我们业务和科学探索的每个方面……看到 Vercel Board 这样的技术所实现的，正是智能体协调与组织的基础。令人望而生畏，但也令人深感振奋。\"\n<br>— <a href=\"https://x.com/rauchg/status/2135878253055508813\" data-handle=\"rauchg\">@rauchg</a>\n</blockquote>\n\n<p>Replit CEO <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> 则给出了一组惊人数字：<a href=\"https://x.com/amasad/status/2135860101206716477\">平均每名员工有440个智能体为其工作</a>。</p>\n\n<p>而 Box CEO <a href=\"https://x.com/levie\" data-handle=\"levie\">Levie</a> 则提出了智能体时代最容易被忽视的基础设施问题——知识管理：</p>\n\n<blockquote>\n\"智能体将以我们今天100倍甚至1000倍的频率使用我们的数据，所以现在，向智能体提供正确上下文的价值方程式已经彻底改变。上下文太多或错误，智能体会迷失方向；太少，则无法有效工作。\"\n<br>— <a href=\"https://x.com/levie/status/2135889424432922678\" data-handle=\"levie\">@levie</a>\n</blockquote>\n\n<hr>\n\n<h2>🛠️ Claude使用进阶：别再问小问题了</h2>\n\n<p>Anthropic 工程师 <a href=\"https://x.com/bcherny\" data-handle=\"bcherny\">Boris Cherny</a> 发布了一组广受好评的 Claude Code 使用心得，核心论点令人印象深刻：</p>\n\n<blockquote>\n\"我们很多人还在用刚开始时的方式使用LLM。但事实是，Claude每隔几个月就会随着新模型的发布变得更聪明！你可以让 Opus 5.6 完成的工作，和 Opus 4 能做的小任务截然不同。与其修复一个测试，不如让它修复所有测试并保持稳定；与其构建系统的一小部分，不如让它设计并构建整个系统。\"\n<br>— <a href=\"https://x.com/bcherny/status/2135821804933611812\" data-handle=\"bcherny\">@bcherny</a>\n</blockquote>\n\n<p>他还推荐了一个颇具创意的技巧：<a href=\"https://x.com/bcherny/status/2135821803000156538\">让 Claude 生成交互式可视化和视频</a>来解释复杂代码库，\"感觉就像和人在白板前结对编程\"——还能直接分享给同事做代码评审。同日，Claude 官方账号宣布<a href=\"https://x.com/claudeai/status/2135828725987987575\"> iOS/Android 小组件支持 Opus 5.6 个性化定制</a>，可添加到锁屏、控制中心或操作按钮。</p>\n\n<hr>\n\n<h2>🎵 生成媒体再进化：声音来了</h2>\n\n<p>Google DeepMind 的 <a href=\"https://x.com/thsottiaux\" data-handle=\"thsottiaux\">@thsottiaux</a> 展示了最新的音效生成能力，这条视频获得了超过9000个点赞：</p>\n\n<blockquote>\n\"你现在可以为所有动画作品、游戏开发、播客、视频生成音效……以前那种奇怪的沉默感终于消失了。\"\n<br>— <a href=\"https://x.com/thsottiaux/status/2135894450614550969\" data-handle=\"thsottiaux\">@thsottiaux</a>\n</blockquote>\n\n<p>Google 的 <a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a> 也<a href=\"https://x.com/joshwoodward/status/2135761903712600315\">回顾了2027年与日本艺术家、电影人和游戏开发者的深度共创合作</a>。而 <a href=\"https://x.com/trq212\" data-handle=\"trq212\">@trq212</a> 则分享了一个实用技巧：<a href=\"https://x.com/trq212/status/2135902019483480122\">把自己嘴里发出的奇怪声音作为参考录音输入 Codex</a>，就能获得更精准的音效控制。</p>\n\n<hr>\n\n<h2>📰 信息焦虑与媒体重构：谁来告诉工程师真相？</h2>\n\n<p><a href=\"https://x.com/swyx\" data-handle=\"swyx\">swyx</a> 今天发了两条值得细读的推文。一条是对\"快速AI\"宣传的清醒吐槽：</p>\n\n<blockquote>\n\"'快速AI'一次次被揭穿，不过是以各种方式让你意识不到背后跑的是个小模型……你在演示里看到超级炫酷的效果，然后真正使用时才发现，你没读清楚那一行小字。真正的快速AI是不妥协的快速。\"\n<br>— <a href=\"https://x.com/swyx/status/2135818653023256763\" data-handle=\"swyx\">@swyx</a>\n</blockquote>\n\n<p>另一条则是关于媒体产品的深度思考：<a href=\"https://x.com/swyx/status/2135628539936612407\">他认为新闻通讯正在衰落，播客增长停滞，工程师需要的是\"即时信息\"而非\"以防万一的信息\"</a>，并正在构建一个以趋势为核心、私有爬取索引的策划型产品。</p>\n\n<p>与此同时，<a href=\"https://x.com/nikunj\" data-handle=\"nikunj\">@nikunj</a> 发布了一篇辛辣的\"$1000亿AI公司速成手册\"，从\"把AI同事包装成智能体集群\"到\"推出Labs部门开始痛恨大厂\"，每一步都精准命中行业现状——<a href=\"https://x.com/nikunj/status/2135740963196678213\">他说这绝非讽刺，市场有无穷资本支撑这类公司</a>。</p>\n\n<p>值得一提的是今天的播客彩蛋：Every 的年度大会上，<a href=\"https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL\" data-handle=\"sahillavingia\">Sahil Lavingia</a> 讲述了他从 Gumroad 创始人到加入 IRS、用 Claude 重建整个移动端App的故事。Watch/Listen: <a href=\"https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL\">How Sahil Lavingia Built an IRS App With Claude</a>。Gumroad 现在年收入1亿美元，团队只有一个半人——\"美国国税局是应收账款部门，而美国是地球上最成功的公司\"，这大概是今天最妙的一句话。</p>"
+}
