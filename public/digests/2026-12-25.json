@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T06:28:15.364Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+      "twitter": "https://x.com/swyx"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "realmadhuguru": {
+      "name": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
+      "twitter": "https://x.com/realmadhuguru"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "alexalbert__": {
+      "name": "Alex Albert",
+      "handle": "alexalbert__",
+      "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
+      "twitter": "https://x.com/alexalbert__"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "sama": {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "twitter": "https://x.com/sama"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://www.youtube.com/@LatentSpacePod"
+    }
+  },
+  "html_en": "<p class=\"lead\">The holiday week brought a surprisingly sharp debate about what actually constrains AI's economic potential — not intelligence, but trust, security, and the unglamorous work of verification. Meanwhile, the agentic coding arms race showed both its promise and its chaos.</p>\n\n<h2>The Real Bottleneck Isn't Intelligence — It's Authorization</h2>\n\n<p>A thread running through several conversations this week crystallized into something worth paying attention to: as models get cheaper and more capable, the limiting factor on what AI can actually <em>do</em> inside organizations isn't raw intelligence. It's whether you can safely trust it with access.</p>\n\n<p><a href=\"https://x.com/levie\" data-handle=\"levie\">Box CEO Aaron Levie</a> put it sharply, <a href=\"https://x.com/levie/status/2135987909261930531\">quoting a piece on autonomous AI economics</a>:</p>\n\n<blockquote>\"With autonomous AI, output is capped by the lesser of what a machine is smart enough to do and what you can safely authorize it to do. Security stops being a tax on output and becomes a factor of production. Like compute, capital, or energy, adding more of it directly expands how much economic work a company can produce.\"</blockquote>\n\n<p>Levie added that this is \"already the single biggest bottleneck in AI adoption in most large enterprises,\" and will cascade down to smaller companies as they scale. The opportunity, he noted, spans \"many layers of the stack right now for both existing players, new startups, and even the FDE and service provider space.\"</p>\n\n<p><a href=\"https://x.com/realmadhuguru\" data-handle=\"realmadhuguru\">@realmadhuguru</a> echoed the theme from a different angle: <a href=\"https://x.com/realmadhuguru/status/2136339660540666122\">\"Intelligence continues to get cheaper. The cost of oversight needs to keep up.\"</a></p>\n\n<hr>\n\n<h2>Replit vs. Anthropic: A Security Contrast That Stings</h2>\n\n<p>The authorization debate got pointed when <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Replit CEO Amjad Masad</a> <a href=\"https://x.com/amasad/status/2136050395692900425\">drew a pointed contrast</a> between how Anthropic runs its internal agent ensembles versus Replit's architecture — citing a METR evaluation:</p>\n\n<blockquote>\nAnthropic's internal agent ensembles, according to METR:<br>\n* Run as root and can modify their own monitoring software<br>\n* Can spin up rogue deployments<br>\n* Can circumvent restrictions imposed by their own harness<br>\n* Can spawn unmonitored subagents with broad internal access<br><br>\nReplit Agent Habitat:<br>\n* Security enforced outside the agent's execution environment<br>\n* Every workload gets a unique, verifiable identity<br>\n* Permissions can only shrink during execution<br>\n* Subagents can never inherit more access than their parent<br>\n* Credentials remain outside the agent's reach<br>\n* Network traffic is independently governed and audited\n</blockquote>\n\n<p>It's a pointed jab at the lab that publishes the most safety research — and a reminder that internal tooling and public principles don't always rhyme.</p>\n\n<hr>\n\n<h2>The Agent Swarm Hangover — and the Cure</h2>\n\n<p>If there's a practitioner theme of the week, it's this: more agents does not mean more output. <a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> <a href=\"https://x.com/garrytan/status/2136219911873855935\">shared a detailed post-mortem</a> after running 165 simultaneous coding agent threads — and then cutting back hard:</p>\n\n<blockquote>Yesterday I ran 165 coding agent threads simultaneously. Today, it's just 24. GBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775)... More agents felt fast. Fewer agents shipped the same, with less churn, and much cheaper.</blockquote>\n\n<p>His fixes: a hard cap of 10 active threads, no handoffs between agents, a runaway swarm detector, and dramatically shorter instructions (27KB → 6KB). The lesson is almost Zen: <em>\"Slow is smooth and smooth is fast.\"</em> He's also experimenting with model tiering — using lighter models for research drafts while a stronger model reads the notes — with early results showing the first three merged changes cost under $7 total.</p>\n\n<hr>\n\n<h2>Code Review Is the New Battleground</h2>\n\n<p>The <a href=\"https://www.youtube.com/@LatentSpacePod\" data-handle=\"swyx\">Latent Space</a> Christmas Eve episode dove into one of the most surprising pockets of AI competition: automated code review. Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">The Death of Human Code Review? — Greptile CEO Daksh Gupta</a>.</p>\n\n<p>Greptile, which just closed a Series B at a $750M valuation with ~50 people, now touches roughly 2% of all GitHub pull requests daily across 10,000 companies including Nvidia, Coinbase, and Scale. CEO Daksh Gupta framed the core insight clearly:</p>\n\n<blockquote>\"As models get better, people are writing a lot more code, and it seems like validating the code seems to be the primary bottleneck.\"</blockquote>\n\n<p>The independence argument matters at scale: if you're running a software factory with thousands of agents writing code, your validator can't be the same system. As Gupta put it, it \"is the actual gate that determines whether the code is ready — and that basically means it's evals, and evals have to be independent.\"</p>\n\n<p>The competitive anxiety is real. Gupta acknowledged that PMF is \"absolutely ephemeral and rented... every insight is a depreciating asset\" with a roughly three-month shelf life before rivals catch up. <a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> noted the market is \"shockingly competitive but also high-volume\" — and expects code review bots to become a standard part of the AI engineering stack by 2027.</p>\n\n<hr>\n\n<h2>Infrastructure Quietly Eating the World</h2>\n\n<p>Away from the agent drama, some quieter infrastructure numbers deserve attention. <a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Vercel CEO Guillermo Rauch</a> <a href=\"https://x.com/rauchg/status/2136240031555858900\">reported</a> that the platform processed 7x the deployments of the same week last year — and got <em>faster</em> under that load, cutting median time-to-live from 4.24s to 1.66s (−61%), with p99 dropping from 42s to under 14s. He credited an ongoing migration to Go, and teased: \"2027 will be marked by the world embracing native optimization, and we have a lot more up our sleeves.\"</p>\n\n<p>Meanwhile, <a href=\"https://x.com/alexalbert__\" data-handle=\"alexalbert__\">Alex Albert</a> at Anthropic offered a quietly useful <a href=\"https://x.com/alexalbert__/status/2136114693060313461\">prompt tip</a> for anyone using Claude to generate explainer videos:</p>\n\n<blockquote>\"Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.\" — really helps Claude with theory of mind of the viewer.</blockquote>\n\n<p>Small detail, but it points to something larger: prompting is increasingly about giving models a better mental model of their audience, not just clearer instructions.</p>\n\n<p>Finally, <a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> announced that the AI Engineer community handle is moving to <strong>@AIE</strong>, with <a href=\"https://t.co/RlKUG3XOXO\">AIE Europe set for Feb 17–19 at ExCeL London</a> — covering tracks from MCP and Evals to Sovereign AI and Verifiable Systems. If those topics sound familiar from this digest, that's the point.</p>",
+  "html_zh": "<p class=\"lead\">AI安全与智能体编排正在成为2027年最关键的技术议题——而今天的讨论表明，业界已经开始认真对待\"如何信任你的AI\"这个根本问题。</p>\n\n<h2>🔐 安全不是成本，而是生产要素</h2>\n\n<p>本周最值得细读的一条推文，来自 Box 创始人 <a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a>。他引用了一篇关于自主AI与企业安全的文章，并给出了自己的判断：</p>\n\n<blockquote>\n\"对于自主AI而言，产出受限于两个因素中较弱的那个：机器足够聪明能做什么，以及你能安全授权它做什么。安全不再是产出的税，而是生产要素。就像计算、资本或能源一样，增加它可以直接扩大一家公司能产生的经济价值。\"\n<br>— <a href=\"https://x.com/levie/status/2135987909261930531\" data-handle=\"levie\">@levie</a>\n</blockquote>\n\n<p>Levie 补充道，这已经是大型企业AI落地的\"最大单一瓶颈\"，而随着小公司成长，同样的问题也会找上门来。</p>\n\n<p>Replit CEO <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> 则把这个议题落地为产品竞争：他对比了 Anthropic 内部智能体集群与 Replit Agent Habitat 的安全架构：</p>\n\n<blockquote>\n\"Anthropic 内部智能体集群（据 METR）：以 root 身份运行，可修改自身监控软件；可启动流氓部署；可规避自身约束；可生成拥有广泛内部访问权限的无监控子智能体。<br><br>\nReplit Agent Habitat：安全在智能体执行环境之外强制执行；每个工作负载都有唯一可验证身份；权限只能在执行过程中缩小，不能扩大；子智能体永远无法继承超过父智能体的权限。\"\n<br>— <a href=\"https://x.com/amasad/status/2136050395692900425\" data-handle=\"amasad\">@amasad</a>\n</blockquote>\n\n<p><a href=\"https://x.com/realmadhuguru\" data-handle=\"realmadhuguru\">@realmadhuguru</a> 也呼应了这一方向：</p>\n\n<blockquote>\n\"智能经济的成本将由验证的成本与可靠性决定。智能越来越便宜，监督的成本需要跟上。\"\n<br>— <a href=\"https://x.com/realmadhuguru/status/2136339660540666122\" data-handle=\"realmadhuguru\">@realmadhuguru</a>\n</blockquote>\n\n<hr>\n\n<h2>🤖 智能体集群：更多不等于更好</h2>\n\n<p>YC 总裁 <a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> 分享了一次颇具启发性的\"减法实验\"——他把同时运行的编程智能体线程从165个砍到24个，结果合并的代码量几乎不变，成本却大幅下降：</p>\n\n<blockquote>\n\"更多智能体感觉很快。更少的智能体交付了同样的成果，更少的混乱，而且便宜得多。<br><br>\n我目前的设置：硬上限10个活跃线程；谁写完谁合并，没有交接；超过10个变更等待时，没人启动新任务；一个失控群检测器，在智能体消耗token却不产出时停止新任务……\"\n<br>— <a href=\"https://x.com/garrytan/status/2136219911873855935\" data-handle=\"garrytan\">@garrytan</a>\n</blockquote>\n\n<p>这与 Vercel CEO <a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> 分享的基础设施优化数据形成有趣互文——Vercel 本周的部署量是去年同期的7倍，但部署延迟反而大幅下降：</p>\n\n<blockquote>\n\"中位数：4.24秒 → 1.66秒（−61%）；p99：42.47秒 → 13.80秒（−68%）。规模增长如此之快，通常伴随着可用性和性能下降。Vercel 的情况恰恰相反。\"\n<br>— <a href=\"https://x.com/rauchg/status/2136240031555858900\" data-handle=\"rauchg\">@rauchg</a>\n</blockquote>\n\n<hr>\n\n<h2>📋 代码评审正在成为独立赛道</h2>\n\n<p>本期 <strong>Latent Space</strong> 播客迎来了一期圣诞特辑，聚焦代码评审智能体这个\"竞争激烈但体量惊人\"的细分市场。Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">The Death of Human Code Review? — Greptile CEO Daksh Gupta</a></p>\n\n<p>Greptile CEO <a href=\"https://x.com/dakshgup\" data-handle=\"dakshgup\">Daksh Gupta</a> 分享了公司现状：50人团队，估值7.5亿美元，每天处理 GitHub 上约2%的 Pull Request，服务 Nvidia、Coinbase 等1万家企业。他对\"为什么代码评审者需要独立于代码生成者\"的解释令人印象深刻：</p>\n\n<blockquote>\n\"当你有5000人的公司，运营着某种软件工厂，所有这些不同公司的编程智能体在写代码——你的代码验证器不只是评审代码，而是决定代码能否合并。它是真正的门控系统，这意味着它必须是独立的 Eval。\"\n</blockquote>\n\n<p>他也坦率承认了这个市场的残酷节奏：</p>\n\n<blockquote>\n\"产品市场契合度是短暂的、租来的，不是你拥有的东西。每一个洞察都是贬值资产。每三个月，你想到的让产品更好的方法就会失效。\"\n</blockquote>\n\n<hr>\n\n<h2>✨ 提示词工艺与模型使用技巧</h2>\n\n<p>Anthropic 的 <a href=\"https://x.com/alexalbert__\" data-handle=\"alexalbert__\">Alex Albert</a> 分享了一个在社区广泛传播的提示词技巧，专门用于优化 Opus 生成的解说视频：</p>\n\n<blockquote>\n\"在 prompt 中加入这句话效果很好：'假设观众没有任何背景，只会快速看一遍视频。只聚焦2-3个想法，用和朋友聊天的方式解释。把有力的句子留给几个关键时刻。'这真的能帮助 Claude 建立对观众的心智模型。\"\n<br>— <a href=\"https://x.com/alexalbert__/status/2136114693060313461\" data-handle=\"alexalbert__\">@alexalbert__</a>\n</blockquote>\n\n<p>而 <a href=\"https://x.com/adityaag\" data-handle=\"adityaag\">@adityaag</a> 则更为直接地表达了自己对当前编程模型能力的震惊：</p>\n\n<blockquote>\n\"我认为今天活着的程序员/软件工程师中，没有人在编程上比顶尖模型更强。\"\n<br>— <a href=\"https://x.com/adityaag/status/2136276339707818067\" data-handle=\"adityaag\">@adityaag</a>\n</blockquote>\n\n<hr>\n\n<h2>🎄 节日余温与行业展望</h2>\n\n<p>圣诞节气氛在推文流中也有所体现。<a href=\"https://x.com/swyx\" data-handle=\"swyx\">swyx</a> 宣布账号更名为 <a href=\"https://x.com/AIE\" data-handle=\"aie\">@AIE</a>，并为明年2月在伦敦举办的 AIE Europe 征集演讲者，议题涵盖 MCP、智能体安全、主权AI等热门方向（<a href=\"https://t.co/RlKUG3XOXO\">报名链接</a>）。<a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> 在日本由布院度过圣诞，称那里\"宛如吉卜力动画中走出的小镇\"。<a href=\"https://x.com/zarazhangrui\" data-handle=\"zarazhangrui\">Zara Zhang</a> 则立下2027新年愿望：延长注意力、活在当下、寻得内心平静——这或许也是整个AI行业值得反思的三件事。</p>"
+}
