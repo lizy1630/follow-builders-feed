@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T06:37:14.102Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+      "twitter": "https://x.com/swyx"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "unsupervised-learning": {
+      "name": "Unsupervised Learning",
+      "handle": "unsupervised-learning",
+      "bio": "Podcast: Ep 100: The State of Compute With Sail CEO Neil Movva",
+      "url": "https://www.youtube.com/@RedpointAI"
+    }
+  },
+  "html_en": "<p class=\"lead\">A cryptic tweet from an Anthropic insider, a philosophical manifesto on agent architecture, and a revealing look at the compute market's wild-west dynamics — today's feed is a snapshot of an industry moving faster than its own scaffolding can hold.</p>\n\n<h2>🔴 Something Was Pressed</h2>\n\n<p>The most-liked post in today's feed is also the most enigmatic. <a href=\"https://x.com/thsottiaux\" data-handle=\"thsottiaux\">@thsottiaux</a>, an engineer at Anthropic, dropped a single teasing line that racked up over 22,000 likes:</p>\n\n<blockquote>\n\"At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.\" — <a href=\"https://x.com/thsottiaux/status/2137338978378641753\">@thsottiaux</a>\n</blockquote>\n\n<p>No follow-up. No context. Just the quiet confidence of someone who knows exactly what they just shipped. The AI internet, predictably, lost its mind speculating. Watch this space.</p>\n\n<hr>\n\n<h2>🏗️ The Agent Bitter Lesson: Stop Being Sentimental About Your Code</h2>\n\n<p>The most substantive technical take of the day came from <a href=\"https://x.com/levie\" data-handle=\"levie\">Box CEO Aaron Levie</a>, who articulated what might be the defining engineering challenge of the agentic era — the brutal obsolescence cycle of agent scaffolding.</p>\n\n<blockquote>\n\"The half-life on the scaffolding you build to make your agents effective is nothing like anything we've seen in tech before. Your agent architecture is probably changing in very fundamental ways every 3-6 months because the latest capabilities of models obliterate the need for many of the crutches you put in place to make agents effective.\" — <a href=\"https://x.com/levie/status/2137398295471509893\">@levie</a>\n</blockquote>\n\n<p>The inversion is striking: two years ago, the craft was in <em>constraining</em> agents. Today, it's in safely <em>expanding</em> what they can do. Levie's prescription is almost Zen in its ruthlessness:</p>\n\n<blockquote>\n\"You need to drop things you've spent quarters or years building the second a model makes them unnecessary. Keeping them around will almost always hinder the performance of your agents.\" — <a href=\"https://x.com/levie/status/2137398295471509893\">@levie</a>\n</blockquote>\n\n<p>This is the agent builder's version of \"kill your darlings.\" The teams that will win are those with the institutional temperament to feel zero nostalgia for their own clever engineering.</p>\n\n<hr>\n\n<h2>⚡ The Compute Wild West: NVIDIA, Neoclouds, and Late-Night WhatsApps</h2>\n\n<p>The hundredth episode of Redpoint's <em>Unsupervised Learning</em> podcast delivered a meaty state-of-the-union on the compute market, featuring Sail CEO Neil Movva. Watch/Listen: <a href=\"https://www.youtube.com/@RedpointAI\">Ep 100: The State of Compute With Sail CEO Neil Movva</a>.</p>\n\n<p>Movva's take on NVIDIA's strategic positioning is counterintuitive and worth sitting with:</p>\n\n<blockquote>\n\"NVIDIA wants a healthy, diverse ecosystem of people who can buy their chips. Because they play the five or ten year game as opposed to the one year game, they have explicitly allocated more and more compute to the long tail. Maybe only half of the compute goes to the large concentrated players, and that's why you have all these small neo clouds popping up with a thousand chips here and there.\" — Neil Movva\n</blockquote>\n\n<p>On the post-election landscape, Movva sees export control uncertainty reshuffling the global map, with Malaysia deals that look suspiciously too good:</p>\n\n<blockquote>\n\"We have been offered many interesting deals in APAC, especially in Malaysia that, in retrospect, do seem like they were the mega speed data centers. And I think I'm glad that we didn't take them.\" — Neil Movva\n</blockquote>\n\n<p>The image of billion-dollar compute deals being negotiated over \"late-night WhatsApps\" — as the podcast host colorfully put it — captures something true about this market. It's less NASDAQ, more commodity trading floor, with the opacity and relationship-dependency that implies.</p>\n\n<hr>\n\n<h2>🏛️ The Elegance of Doing More With Less</h2>\n\n<p>A quietly charming counterpoint to all the scale discourse: <a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> <a href=\"https://x.com/swyx/status/2137315027711643712\">highlighted</a> that Hacker News — now handling 70 million visits per day from both humans <em>and</em> agents — still runs on a single, decade-old server box. An Intel Xeon from 2016, mirrored SSDs, FreeBSD. No Kubernetes. No auto-scaling. Just good engineering that aged gracefully.</p>\n\n<p>Meanwhile, <a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">@petergyang</a> is <a href=\"https://x.com/petergyang/status/2137339572547883505\">pushing back</a> on gaming community skepticism about AI creativity — he's literally <a href=\"https://x.com/petergyang/status/2137414598060114172\">building a Kyoto-inspired game level while in Kyoto itself</a> — and <a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Vercel's Guillermo Rauch</a> <a href=\"https://x.com/rauchg/status/2137429404385182045\">teased</a> a \"mouth-watering\" 2027 product lineup with characteristic understatement. The builders, it seems, are building.",
+  "html_zh": "<p class=\"lead\">今天的AI圈有两条主线同时运行：一边是技术基础设施的极限挑战——从单台服务器撑起亿级流量，到算力市场的全球博弈；另一边是AI创作能力的爆发，正在让\"AI能否真正创造\"这个老问题显得越来越可笑。</p>\n\n<h2>🏗️ 一台旧服务器的传奇：极简架构的反叛</h2>\n\n<p>当科技圈热衷于谈论分布式系统和云原生架构时，Hacker News悄悄地用一台十年不变的单机服务器，每天扛下7000万次访问——其中还包括越来越多的AI Agent流量。</p>\n\n<blockquote>\n\"HN的单机架构十年来完全没变，现在每天处理来自人类和Agent的7000万次访问。CPU：Intel Xeon E5-2637 v4 @ 3.50GHz，8核16线程，数据用镜像SSD，日志用镜像机械盘。\"<br>\n—— <a href=\"https://x.com/swyx/status/2137315027711643712\" data-handle=\"swyx\">@swyx</a>\n</blockquote>\n\n<p>这组数字令人咋舌。在算力军备竞赛的喧嚣中，这台跑着FreeBSD的老爷机反而成了某种隐喻：好的系统设计，胜过无休止的横向扩展。当然，HN的流量结构相对简单，但在Agent时代流量激增的背景下，这个案例依然值得反复咀嚼。</p>\n\n<hr>\n\n<h2>⚡ 算力市场的暗流：野蛮生长与地缘博弈</h2>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/@RedpointAI\">Unsupervised Learning Ep 100 — The State of Compute With Sail CEO Neil Movva</a></p>\n\n<p>Redpoint旗下播客本期邀请了Sail Research CEO Neil Movva，深度拆解当前算力市场的真实面貌。结论令人清醒：这个市场，依然是深夜WhatsApp消息和一言难尽的场外交易构成的\"西部蛮荒\"。</p>\n\n<p>关于NVIDIA的战略逻辑，Neil有一段精彩分析：</p>\n\n<blockquote>\n\"NVIDIA清楚地知道，规模经济会让算力向超大云厂商集中——Anthropic这样的公司恨不得把全球供应都吸走。NVIDIA需要的是一个健康、多元的买家生态。正因为它下的是五到十年的棋，所以刻意把越来越多的算力分配给长尾客户。也许只有一半的算力流向大型集中玩家——这就是为什么你会看到一堆小型新兴云厂商，每家只有一千张卡。\"\n</blockquote>\n\n<p>出口管制的影响也已经开始显现。Neil提到，\"一夜之间，市场上大约20%的NVIDIA芯片需求蒸发了\"——某些客户群体突然无法采购。与此同时，马来西亚等地出现了来路不明的\"特价\"算力：</p>\n\n<blockquote>\n\"我们在亚太地区收到过很多'好得难以置信'的报价，尤其是马来西亚。回头看，那些很可能就是走私数据中心的资源。我很庆幸我们没有接。\"\n</blockquote>\n\n<p>对于全球新兴算力市场，Neil的判断是：拉美和加拿大相对友好，欧洲会走\"主权AI\"路线，但大概率只服务本土企业，对美国公司而言性价比有限。整体而言，这个市场的结构性清晰还需要时间。</p>\n\n<hr>\n\n<h2>🤖 Agent架构的\"苦涩教训\"：别对旧代码产生感情</h2>\n\n<p>Box CEO <a href=\"https://x.com/levie/status/2137398295471509893\" data-handle=\"levie\">@levie</a> 发了一条被大量转发的长推，堪称当下Agent开发的第一手田野观察。他把这个现象称为\"Agent的苦涩教训\"（agent bitter lesson）：</p>\n\n<blockquote>\n\"你为让Agent好用而搭建的脚手架，其半衰期之短，是我们在科技行业从未见过的。Agent架构每三到六个月就会发生根本性变化，因为最新的模型能力会让你之前为了让Agent跑起来而打的所有补丁变得毫无必要。<br><br>两年前，你花大量时间约束Agent，让它精确按你的意图行事。而今天，情况恰恰相反——如何在安全前提下大幅扩展Agent的能力边界，才是大多数团队的核心课题。<br><br>最好的解法是保持高度灵活的架构，以及对过去设计决策<strong>绝对不能有感情</strong>。一旦某个模型让某个功能变得多余，你必须立刻抛弃它——哪怕你在上面花了好几个季度。留着它只会拖累你的Agent表现。\"\n</blockquote>\n\n<p>这段话说的是Agent开发，但某种程度上，它适用于整个AI时代的产品哲学：执念于过去的技术选择，是当下最昂贵的沉没成本。</p>\n\n<hr>\n\n<h2>🎮 AI创作的反驳：游戏玩家的傲慢与偏见</h2>\n\n<p>当AI生成的游戏关卡和内容越来越成熟，Reddit游戏社区里\"AI无法创造好东西\"的论调依然大行其道。<a href=\"https://x.com/petergyang/status/2137339572547883505\" data-handle=\"petergyang\">@petergyang</a> 忍不住了：</p>\n\n<blockquote>\n\"没有什么比看到Reddit上的玩家群体声称AI无法创造任何好东西更让我翻白眼了。要多顽固的拒绝接受现实，才能如此执迷不悟。\"\n</blockquote>\n\n<p>他本人正在身体力行：人在日本京都，同时用AI辅助构建游戏的<a href=\"https://x.com/petergyang/status/2137414598060114172\">京都场景关卡</a>。对于Claude Projects，他也给出了颇有参考价值的使用心得——适合并行推进多个功能的编程工作，但在需要深度单线程思考的知识型任务上，体验还不够理想。</p>\n\n<p>与此同时，<a href=\"https://x.com/thsottiaux/status/2137338978378641753\" data-handle=\"thsottiaux\">@thsottiaux</a> 发出了一条颇具悬念的推文——\"太平洋时间下午4点，某个按钮被按下了。世界需要10到15分钟才能意识到\"——获得超过两万个点赞，具体所指尚不明朗，但显然有大事将至。<a href=\"https://x.com/rauchg/status/2137429404385182045\" data-handle=\"rauchg\">@rauchg</a> 也在同一时间段预告Vercel 2027年的产品线\"令人垂涎\"，或许两者之间并非巧合。</p>\n\n<hr>\n\n<p><em>今日一句话总结：模型在进化，架构要放手，算力市场是江湖，而AI能不能创作这个问题，已经不需要再争了。</em></p>"
+}
