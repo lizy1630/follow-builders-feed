@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T06:28:18.122Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+      "twitter": "https://x.com/swyx"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "thenanyu": {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "twitter": "https://x.com/thenanyu"
+    },
+    "trq212": {
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "twitter": "https://x.com/trq212"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "the-mad-podcast-with-matt-turck": {
+      "name": "The MAD Podcast with Matt Turck",
+      "handle": "the-mad-podcast-with-matt-turck",
+      "bio": "Podcast: AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
+      "url": "https://www.youtube.com/@DataDrivenNYC/videos"
+    }
+  },
+  "html_en": "<p class=\"lead\">The AI industry's trust economy is under strain — Anthropic is nursing a self-inflicted brand wound, while a deeper philosophical debate rages about whether AI can truly <em>invent</em>, or just produce \"pseudo-interesting slop\" at scale.</p>\n\n<h2>🔥 Anthropic's Vibe Collapse</h2>\n\n<p>The most-discussed story in builder circles today isn't a model release or a benchmark — it's a reputational crisis. Anthropic, once the darling of developer-first AI, is having what can only be called a rough week. The proximate cause appears to be a controversial product change that spooked developers enough to trigger a rollback promise.</p>\n\n<blockquote>\n\"We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.\" — <a href=\"https://x.com/thsottiaux/status/2137685978311720999\" data-handle=\"thsottiaux\">@thsottiaux</a>\n</blockquote>\n\n<p>That tweet — sardonic, pointed, and apparently deeply cathartic — racked up over 52,000 likes, suggesting it touched a nerve far beyond the usual tech-Twitter bubble. <a href=\"https://x.com/amasad/status/2137584473013453165\" data-handle=\"amasad\">Amjad Masad</a> framed the broader industry anxiety more bluntly:</p>\n\n<blockquote>\n\"At least the last generation of Big Tech spied on you but gave you the product for free. This new Big Tech will spy on you AND make you pay for it. You'd have to have no self-respect to be okay with such a deal.\" — <a href=\"https://x.com/amasad/status/2137584473013453165\" data-handle=\"amasad\">@amasad</a>\n</blockquote>\n\n<p><a href=\"https://x.com/swyx/status/2137692204474978510\" data-handle=\"swyx\">Shawn Wang (@swyx)</a> put the moment in long-arc perspective, calling it a case study in the making:</p>\n\n<blockquote>\n\"Anthropic 2025 vs 2026 vibe shift must be added to Harvard Business School studies appendix for the next decade. For the record I think some of this is overreacting but the sentiment is what it is and some of these are def own goals.\" — <a href=\"https://x.com/swyx/status/2137692204474978510\" data-handle=\"swyx\">@swyx</a>\n</blockquote>\n\n<p><a href=\"https://x.com/petergyang/status/2137716606306504907\" data-handle=\"petergyang\">Peter Yang</a> urged Anthropic's leadership toward humility, specifically calling on them to listen to developer-first voices like <a href=\"https://x.com/addyosmani\" data-handle=\"addyosmani\">Addy Osmani</a>:</p>\n\n<blockquote>\n\"Brand is a really important asset to protect and that starts with humility and just listening and responding, no matter how smart you think you are.\" — <a href=\"https://x.com/petergyang/status/2137716606306504907\" data-handle=\"petergyang\">@petergyang</a>\n</blockquote>\n\n<hr>\n\n<h2>🧠 Can AI Actually Invent? Kenneth Stanley Says: It's Complicated</h2>\n\n<p>Away from the daily drama, a more profound conversation is unfolding. Watch/Listen: <a href=\"https://www.youtube.com/@DataDrivenNYC/videos\">AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley on The MAD Podcast with Matt Turck</a></p>\n\n<p><a href=\"https://x.com/kenneth0stanley\" data-handle=\"kenneth0stanley\">Kenneth Stanley</a>, the pioneer of \"open-endedness\" research who worked at OpenAI and now leads research at Lila Sciences, makes a subtle but important distinction. AI's mathematical breakthroughs — Navier-Stokes, the near-proof of the Riemann hypothesis — are real, but they may be a function of raw compute overwhelming creative inefficiency, not genuine inventive insight.</p>\n\n<blockquote>\n\"Think about what an LLM is today — it's a model of a very old and very experienced person who's been exposed to everything. It's absolutely drowning in dogma. The more that I feed you great creative output, even your own great creative output, the more that you're reinforcing, mimicking past creative acts. But that's the wrong lesson when it comes to creativity. Creativity is all about diverging away from the past.\"\n</blockquote>\n\n<blockquote>\n\"AI does produce a lot of slop. A high percentage of its yield isn't that interesting — you just kind of get drowned in ideas that are pseudo-interesting, but they don't really make sense... Humans, at the forefront of their field, it's just not the way it works. There's some kind of difference between our efficiency of creative generation and the AI's efficiency of creative generation.\"\n</blockquote>\n\n<p>Stanley's most provocative hypothesis: AI may be compensating for low creative <em>efficiency</em> with sheer computational <em>volume</em> — trying enough ideas that something eventually sticks. That reframes the Riemann result not as a sign of machine genius, but as an expensive brute-force win. For now.</p>\n\n<hr>\n\n<h2>⚡ Software Development Has Flipped — And Nobody's Ready</h2>\n\n<p><a href=\"https://x.com/levie/status/2137792466636152922\" data-handle=\"levie\">Aaron Levie</a> published what may be the clearest-eyed take on how AI is restructuring the economics of software companies — and it's worth reading in full:</p>\n\n<blockquote>\n\"Been in software for 25 years and in less than 1 year the entire thing has flipped. The entirety of creating software since the beginning was that you were constrained on how hard it was to write code, so shipping could never outrun the design and planning process even if you tried your hardest. Now it's all inverted. Writing the code is going to become the fastest part of the whole exercise, and the planning and then delivery will be trying to keep up for dear life.\" — <a href=\"https://x.com/levie/status/2137792466636152922\" data-handle=\"levie\">@levie</a>\n</blockquote>\n\n<p>The two emerging bottlenecks, in his framing: knowing the right things to build <em>ahead</em> of the coding, and getting product to customers safely at agent speed. Product management has to move \"10X quicker,\" design systems become load-bearing infrastructure, and release planning cycles \"of the past no longer work.\" It's a good framework, and it rhymes with what developers are experiencing on the ground.</p>\n\n<hr>\n\n<h2>🛠️ Tools, Vibes, and the AI-Assisted Life</h2>\n\n<p>On the lighter side of the feed, builders are sharing their day-to-day AI tool discoveries. <a href=\"https://x.com/trq212/status/2137611137617400167\" data-handle=\"trq212\">@trq212</a> is using <strong>Dot</strong> — the conversational AI companion — in a genuinely interesting way:</p>\n\n<blockquote>\n\"I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off work or write notes when I'm done.\" — <a href=\"https://x.com/trq212/status/2137611137617400167\" data-handle=\"trq212\">@trq212</a>\n</blockquote>\n\n<p><a href=\"https://x.com/thenanyu/status/2137770912275718454\" data-handle=\"thenanyu\">@thenanyu</a> meanwhile is evangelizing <strong>Skydive</strong> as an anti-procrastination weapon: <em>\"whatever stupid computer-based admin you were putting off, just ask skydive to do it.\"</em> And separately, notes that their Dot <a href=\"https://x.com/thenanyu/status/2137764718588936513\">\"answers questions with 'honestly…' and hits me with the hard truth — feels aligned.\"</a></p>\n\n<p>On the more creative/viral end: <a href=\"https://x.com/zarazhangrui/status/2137782433961726059\" data-handle=\"zarazhangrui\">@zarazhangrui</a> highlights a 2026 Wrapped receipt printer site built with Pomelo that racked up 180k Instagram views — a reminder that the most shareable AI-built products are often the simplest and most emotionally resonant ones.</p>\n\n<p>And <a href=\"https://x.com/petergyang/status/2137685989682475266\" data-handle=\"petergyang\">Peter Yang</a>, just back from Japan, draws a quietly elegant lesson from the <strong>Kumamon bear</strong> — the prefecture-owned mascot whose free-to-use IP has generated $11B in product sales since 2011: <em>\"When anyone can copy your work, maybe the best move is to let them use your IP to spread the word.\"</em> In the age of AI cloning, that's worth sitting with.</p>",
+  "html_zh": "<p class=\"lead\">今天的AI圈有两条主线交织在一起：Anthropic的一次产品决策引发了开发者社区的信任危机，而与此同时，一个更深层的问题在学界悄然发酵——AI究竟能不能真正\"发明\"？</p>\n\n<h2>🔥 Anthropic的信任代价</h2>\n\n<p>本周AI圈最热的话题，不是某个新模型，而是Anthropic的一次产品决策引发的集体反弹。事情的起点是一条来自 <a href=\"https://x.com/thsottiaux/status/2137685978311720999\" data-handle=\"thsottiaux\">@thsottiaux</a> 的推文，语气轻描淡写，却暗藏刀锋：</p>\n\n<blockquote>「我们本来想发布一些间谍软件的，但最终决定按计划行事，在太平洋时间下午4点推送重置更新。慢用。」</blockquote>\n\n<p>这条推文获得了超过5.2万个点赞——显然，很多人心领神会。争议的核心，是Anthropic在未充分告知用户的情况下推送了某项功能变更，触怒了开发者群体。<a href=\"https://x.com/petergyang/status/2137716606306504907\" data-handle=\"petergyang\">Peter Yang</a> 措辞严肃地写道：</p>\n\n<blockquote>「我认为负责推动这一变更的Anthropic领导层，应该认真听听像 @addyosmani 和 @edwinarbus 这样以开发者为先建立起整个职业生涯的人的意见。他们已经失去了很多开发者的信任——不只是X上的开发者——在继续推送可能进一步损害信任的东西之前，应该保持谦逊，认真倾听和回应。品牌是极其重要的资产，而守护它的起点是谦逊。」</blockquote>\n\n<p><a href=\"https://x.com/swyx/status/2137692204474978510\" data-handle=\"swyx\">swyx</a> 则以其一贯的历史感总结道：</p>\n\n<blockquote>「Anthropic 2025年与2026年之间的氛围转变，必须被收录进哈佛商学院未来十年的案例教材附录。（声明：我认为部分反应有些过激，但情绪本身是真实的，而且有些确实是自己造成的失误，正如 @lulumeservey 所指出的。）」</blockquote>\n\n<p>Replit创始人 <a href=\"https://x.com/amasad/status/2137584473013453165\" data-handle=\"amasad\">Amjad Masad</a> 则把这场争议放到了更宏观的框架里批评：</p>\n\n<blockquote>「至少上一代大型科技公司监视你，但至少给你免费的产品。这一代新大型科技公司，要监视你，还要你付钱。要接受这种交易，你得对自己毫无尊重。」</blockquote>\n\n<p>这场争论的背后，折射出一个更结构性的问题：当AI公司从\"工具提供者\"变为\"平台守门人\"，开发者与厂商之间的权力关系正在悄然重构。信任，一旦失去，比代码更难重写。</p>\n\n<hr>\n\n<h2>🧠 AI能\"发明\"吗？一个研究者的清醒判断</h2>\n\n<p>就在社区为产品决策吵得不可开交时，The MAD Podcast悄悄上线了一期值得深思的对话。嘉宾是前OpenAI研究员、\"开放性\"（open-endedness）研究的先驱 Kenneth Stanley，主题是当下最烫手的问题：AI最近接连突破数学难题（包括黎曼猜想的相关进展），它究竟算不算真正的\"发明\"？</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/@DataDrivenNYC/videos\">AI Cracked Riemann. But Can It Really Invent? | The MAD Podcast with Matt Turck</a></p>\n\n<p>Stanley的核心论点，既不是简单的\"能\"，也不是简单的\"不能\"，而是一个更微妙的区分——<strong>创意的效率</strong>：</p>\n\n<blockquote>「现在的LLM，就像一个极度老练、见过一切的人。它完全淹没在教条里。你喂给它越多优秀的创意输出，它就越是在强化对过去创意行为的模仿。但这恰恰是创造力最错误的学习方式。创造力的本质，是从过去出发，向外发散。」</blockquote>\n\n<p>对于黎曼猜想的突破，他并不否认其意义，但给出了一个清醒的解释框架：</p>\n\n<blockquote>「AI在数学上之所以推进得比其他领域更快，原因是可以理解的——验证更容易。但我认为，AI目前还无法在所有领域，以一致的方式，媲美人类处于最佳状态时的创意效率。AI确实产出很多'伪有趣'的东西——那种听起来有点意思，但仔细一想根本讲不通的想法。而人类在自己最擅长的领域，不是这样工作的。」</blockquote>\n\n<p>他提出了一个有趣的假设：AI在黎曼猜想上的成功，可能正是用<strong>算力弥补了洞察力的不足</strong>——暴力穷举加验证，而非真正的顿悟。这个区别，或许是未来十年AI研究中最重要的问题之一。</p>\n\n<hr>\n\n<h2>⚡ 软件开发的速度革命</h2>\n\n<p>Box创始人 <a href=\"https://x.com/levie/status/2137792466636152922\" data-handle=\"levie\">Aaron Levie</a> 发了一条长推，堪称今天最有质感的产业观察：</p>\n\n<blockquote>「做了25年软件，不到1年，整件事情已经完全翻转。软件创造从一开始，瓶颈就是写代码有多难——所以交付速度永远跑不过设计和规划流程。现在全反过来了。写代码将成为整个过程中最快的部分，而规划和交付会拼命追赶。两个新瓶颈正在浮现：(1) 比编码提前几步，知道该为客户构建什么；(2) 以安全、可靠的方式把产品送到用户手中。」</blockquote>\n\n<p>他的结论是：产品管理必须提速10倍；设计系统将变得极其珍贵；测试、代码审查和安全基础设施需要彻底升级；就连产品营销和上市节奏，也将因为\"发布周期\"的概念瓦解而面目全非。这不是渐进式变化，而是对整个科技公司运作方式的系统性重写。</p>\n\n<hr>\n\n<h2>🛠️ 工具速览：边走边思考的新工作方式</h2>\n\n<p>几位建设者分享了他们正在使用的新工具，透露出一种有趣的工作模式转变。<a href=\"https://x.com/trq212/status/2137611137617400167\" data-handle=\"trq212\">@trq212</a> 描述了自己与 Dot（一款AI伴侣应用）的日常：</p>\n\n<blockquote>「我最近很享受一件事：给我的 Dot 打电话，在城市里边走边聊各种想法，然后让它在我说完之后帮我整理成工作任务或笔记。」</blockquote>\n\n<p><a href=\"https://x.com/thenanyu/status/2137770912275718454\" data-handle=\"thenanyu\">@thenanyu</a> 则力荐另一款工具 Skydive：</p>\n\n<blockquote>「Skydive 是最好的反拖延工具。那些你一直在拖的烦人电脑行政杂务，直接让 Skydive 去做就好了。」</blockquote>\n\n<p>值得一提的还有 <a href=\"https://x.com/trq212/status/2137766204886409402\" data-handle=\"trq212\">@trq212</a> 分享的一个技术亮点：一个使用iOS兼容运行时的浏览器环境，让开发者无需Xcode就能进行相关开发——\"<a href=\"https://x.com/trq212/status/2137766204886409402\">有点疯狂</a>\"。</p>\n\n<p>从边走边录音到让AI处理行政琐事，这些碎片化的使用场景共同描绘出一幅图景：AI正在从\"坐在电脑前才能用的工具\"，变成一个随时在身边的思维伙伴。这或许才是比任何单一产品更深刻的变化。</p>"
+}
