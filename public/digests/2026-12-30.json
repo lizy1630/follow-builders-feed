@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T06:28:51.476Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+      "twitter": "https://x.com/swyx"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "thenanyu": {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "twitter": "https://x.com/thenanyu"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "adityaag": {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "twitter": "https://x.com/adityaag"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://www.youtube.com/@LatentSpacePod"
+    }
+  },
+  "html_en": "<p class=\"lead\">The real-time AI race is heating up just as the year winds down — and a convergence of product launches, provocative takes on AGI, and a landmark acquisition are reshaping how builders think about the future of human-computer interaction.</p>\n\n<h2>🎙️ The Return of Real-Time: Multimodality Is Back</h2>\n\n<p>It was a remarkable three-day stretch. Google Gemini Live Duplex, Thinking Machines' interaction models, and OpenAI's GPT Live 1.2 (the API backbone of Skydive) all shipped in rapid succession. For anyone paying attention, this represented a meaningful course correction in the direction of AI development.</p>\n\n<p><a href=\"https://www.youtube.com/@LatentSpacePod\">On the latest <em>Latent Space</em> episode</a>, host <a href=\"https://x.com/swyx\" data-handle=\"swyx\">swyx</a> framed it bluntly:</p>\n\n<blockquote>\"The world has been trending towards very long-running, more reasoning, multi-day, ten-thousand-agent type, uninterpretable, very inhuman behavior-type models for a long time. And to see this swing back towards system one, towards live interaction real time is very promising.\"</blockquote>\n\n<p>The guest is <a href=\"https://x.com/kwindla\" data-handle=\"kwindla\">Kwindla Hultman Kramer</a>, CEO of Daily and creator of the Pipecat open-source orchestration framework — who, as of the recording, had just been acquired by <a href=\"https://deepgram.com\" data-handle=\"deepgram\">Deepgram</a>. The episode is a deep dive into the infrastructure layer underneath voice and real-time AI, and why that layer is far from solved.</p>\n\n<blockquote>\"We speak three times faster than we type, and we are able to natively, in higher bandwidth, convey a lot more emotion and disfluencies and all the other qualities of speech that are not conveyed in text.\"</blockquote>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram | Latent Space</a></p>\n\n<hr>\n\n<h2>⏱️ The Input-Blocking Problem: A Surprising AGI Argument</h2>\n\n<p><a href=\"https://x.com/swyx/status/2138042198377803999\" data-handle=\"swyx\">swyx</a> posted a provocation that's worth sitting with:</p>\n\n<blockquote>\"Assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence. Input-blocking compacting is an antipattern and needs to die in 2027. It's an embarrassment that Codex/ClaudeCode/etc still have it to this day. Slow AGI is artificial intelligence but is not artificial life.\"</blockquote>\n\n<p>This connects directly to something Kwindla flagged on the podcast — that voice agent infrastructure has had asynchronous non-blocking compaction for <em>a year and a half</em>, while coding agents like Claude Code still freeze you out mid-thought. The latency and interactivity gap between voice AI and coding AI is, apparently, an indictment.</p>\n\n<p>The framing — that true AGI requires <em>real-time</em> intelligence, not just eventually-correct reasoning — is a sharp rejoinder to the \"just scale CoT\" orthodoxy. Skydive, Gemini Live, and Thinking Machines' interaction models are, in this reading, not just product launches but philosophical statements.</p>\n\n<hr>\n\n<h2>🧠 AI Amplifies Experts — and Raises Questions About Understanding</h2>\n\n<p><a href=\"https://x.com/rauchg/status/2138007487752372594\" data-handle=\"rauchg\">Guillermo Rauch</a> offered one of the more grounded takes on AI's uneven benefits:</p>\n\n<blockquote>\"I keep a mental list of the AI feats I'm really impressed with and take note of who's behind them. I think 100% of the time it's been expert and seasoned engineers who spend every day and night thinking about software... AI has a 'rich get richer' effect for experts, they produce more and higher quality stuff. It's worth becoming great!\"</blockquote>\n\n<p>He paired this with a lovely historical analogy — <a href=\"https://x.com/rauchg/status/2138091180613398757\">comparing the coming era of agent-built, personalized software to Gentoo Linux</a>, the niche distribution where you compiled your entire OS from source for maximum customization. \"This time, all software personalized to you, secured, built and verified by coding agents... there'll be a last mile of software composition that'll continuously make your computer ultra-fast, ultra-custom and more secure than trusting opaque third-party binaries.\"</p>\n\n<p>Meanwhile, <a href=\"https://x.com/amasad/status/2137803751914405904\" data-handle=\"amasad\">Amjad Masad</a> posed the deeper philosophical problem lurking behind AI-generated breakthroughs: <em>\"If a Riemann Hypothesis is solved and no one is around to understand it, is it still solved?\"</em> It got over 4,000 likes — which suggests the question hit a nerve.</p>\n\n<hr>\n\n<h2>🚀 More Founders, Not Fewer: The Wang Controversy</h2>\n\n<p>A New York Times piece quoting Scale AI's <a href=\"https://x.com/alexandr_wang\" data-handle=\"alexandr_wang\">Alexandr Wang</a> sparked predictable outrage, but <a href=\"https://x.com/garrytan/status/2138036358736392320\" data-handle=\"garrytan\">Garry Tan</a> jumped to defend the context:</p>\n\n<blockquote>\"My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud. The quote is 'We're such retards.' We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context.\"</blockquote>\n\n<p>Tan used the moment to advance a more optimistic thesis about AI and entrepreneurship:</p>\n\n<blockquote>\"AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news. The scarcity of being able to bring together enough resources and intelligence was what stopped most people... If you care about a problem enough to start, you are suddenly so close to having it be fixed.\"</blockquote>\n\n<p>It's a compelling inversion of the \"AI kills jobs\" narrative — and one worth taking seriously as agentic coding tools continue to lower the activation energy for building things.</p>\n\n<hr>\n\n<h2>😂 Dispatches from the Feed</h2>\n\n<p>Not everything needs a thesis. <a href=\"https://x.com/swyx/status/2138150729554829402\" data-handle=\"swyx\">swyx</a> had the best joke of the day: <em>\"Imagine successfully hacking into Google to exfil model weights and grabbing everything BUT Neon.\"</em> (If you don't know, <a href=\"https://neon.tech\">Neon</a> is the serverless Postgres company — the implication being it's the crown jewel.)</p>\n\n<p>And <a href=\"https://x.com/danshipper/status/2137837529751494941\" data-handle=\"danshipper\">Dan Shipper</a> offered the most compressed piece of creative philosophy you'll read today: <em>\"Taste is not a 'thing'. Once it becomes a thing it is no longer taste.\"</em> File that one away for 2025.</p>\n\n<p>Finally, the most-liked tweet in today's feed by a country mile came from Google's <a href=\"https://x.com/thsottiaux/status/2138086935554113935\" data-handle=\"thsottiaux\">@thsottiaux</a>, who signed off for the holidays with a cryptic but warmly received farewell — 16,000 likes and counting. Happy holidays, indeed.</p>",
+  "html_zh": "<p class=\"lead\">实时AI交互的浪潮正在席卷行业——从语音代理到多模态计算，2025年的最后几天，这个领域正以令人窒息的速度演变。</p>\n\n<h2>🎙️ 多模态的回归：实时交互成为新战场</h2>\n\n<p>就在过去短短几周内，三大模型厂商几乎同时出手：Google Gemini Live Duplex、Thinking Machines的交互模型，以及OpenAI的GPT Live 1.2相继发布。这绝非巧合，而是整个行业的一次集体转向。</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram | Latent Space</a></p>\n\n<blockquote>\n\"世界一直在朝着长时间运行、更多推理、多日执行、成千上万个代理、难以解释、非常不像人类行为的模型方向发展。而现在看到这种摆回——回归到系统一、回归到实时交互——非常令人振奋。\"<br>— Latent Space 播客主持人\n</blockquote>\n\n<p><a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> 在推文中也呼应了这一判断，并对现有AI工具的交互模式提出了尖锐批评：</p>\n\n<blockquote>\n\"输入阻塞式压缩是一种反模式，必须在2027年前彻底消亡。Codex、Claude Code等工具至今仍有这个问题，真是令人汗颜。\"<br>— <a href=\"https://x.com/swyx/status/2138042198377803999\" data-handle=\"swyx\">@swyx</a>\n</blockquote>\n\n<p>这一点在播客中得到了印证。Deepgram旗下Pipecat框架的创始人 <a href=\"https://x.com/kwindla\" data-handle=\"kwindla\">Kwindla Hultman Kramer</a> 分享了一个颇具讽刺意味的细节：</p>\n\n<blockquote>\n\"我在用Claude Code，然后遇到了它说'正在压缩'然后我无法再输入的时刻。我当时想：等等，什么？我们在语音代理里做异步非阻塞压缩已经一年半了。\"<br>— Kwindla Hultman Kramer，播客访谈\n</blockquote>\n\n<p>值得关注的是，OpenAI Skydive实际上运行的是GPT-6.1 Tera——一个性能较弱的模型。播客中坦言，\"你运行的是一个更笨的模型，但如果你只是看着屏幕指挥电脑做事，可能不需要超级聪明的模型。\"语音领域远未解决，人类说话速度是打字的三倍，情感与语调的信息密度无法被文字复现。</p>\n\n<hr>\n\n<h2>🤖 AGI的定义之争：速度、智能与\"人工生命\"</h2>\n\n<p><a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> 抛出了一个颇具争议的命题，值得认真对待：</p>\n\n<blockquote>\n\"断言：AGI的必要且充分条件是人类水平的实时智能。慢速AGI是人工智能，但不是人工生命。\"<br>— <a href=\"https://x.com/swyx/status/2138042198377803999\" data-handle=\"swyx\">@swyx</a>\n</blockquote>\n\n<p>与此同时，<a href=\"https://x.com/amasad\" data-handle=\"amasad\">@amasad</a>（Replit创始人）提出了一个更哲学的问题：</p>\n\n<blockquote>\n\"如果黎曼猜想被解出来，但周围没人能理解它，它算是被解决了吗？\"<br>— <a href=\"https://x.com/amasad/status/2137803751914405904\" data-handle=\"amasad\">@amasad</a>\n</blockquote>\n\n<p>这个问题背后，是AI生成的证明与人类理解之间日益扩大的鸿沟——一个在数学界已经真实存在的困境。</p>\n\n<hr>\n\n<h2>🏗️ AI让创业门槛归零，还是让创始人过时？</h2>\n\n<p>本周，Scale AI创始人 <a href=\"https://x.com/alexandr_wang\" data-handle=\"alexandr_wang\">Alexandr Wang</a> 的一句话引发轩然大波。Y Combinator掌门人 <a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> 为他辩护，同时表明了截然相反的立场：</p>\n\n<blockquote>\n\"AI将在公司建设的很多工作上超越我们。这就是为什么会有更多创始人。这是个好消息。资源和智识的稀缺性曾经阻止了大多数人，AI让你突然离解决问题近了很多。\"<br>— <a href=\"https://x.com/garrytan/status/2138039505995419876\" data-handle=\"garrytan\">@garrytan</a>\n</blockquote>\n\n<p>Vercel CEO <a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">@rauchg</a> 则提出了一个更有质感的观察——AI具有\"富者更富\"的效应：</p>\n\n<blockquote>\n\"我在脑子里记着一份真正让我印象深刻的AI成就清单，100%的时候，背后都是每天每夜思考软件的专家级资深工程师。AI对专家有'富者更富'的效应，他们产出更多、质量更高。值得成为真正优秀的人！\"<br>— <a href=\"https://x.com/rauchg/status/2138007487752372594\" data-handle=\"rauchg\">@rauchg</a>\n</blockquote>\n\n<hr>\n\n<h2>💻 个人计算的\"Gentoo时刻\"</h2>\n\n<p><a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">@rauchg</a> 还贡献了本周最有历史纵深感的类比：</p>\n\n<blockquote>\n\"20多年前我切换到Gentoo，一个让你看起来超酷的Linux发行版。……我认为我们正在（或已经进入）一个类Gentoo的个人计算时代。这次，所有软件都为你个人定制、由编码代理构建和验证。我怀疑这不仅仅是'酷'，而是必要的。\"<br>— <a href=\"https://x.com/rauchg/status/2138091180613398757\" data-handle=\"rauchg\">@rauchg</a>\n</blockquote>\n\n<p>从编译整个操作系统到AI持续为你定制软件的\"最后一公里\"——这个类比既准确又让人脊背发凉。上次，Gentoo没能走出小众圈子。这次，编码代理会不同吗？</p>\n\n<hr>\n\n<h2>⚡ 快讯与花边</h2>\n\n<p>Google DeepMind的 <a href=\"https://x.com/thsottiaux\" data-handle=\"thsottiaux\">@thsottiaux</a> 一连串意味深长的推文——\"什么时候合适？\"\"明年第一件事应该改进什么？\"以及\"就这样了，节日快乐\"——引发广泛猜测，似乎在暗示某次重大发布进入倒计时，并于美国太平洋时间下午6点正式上线。</p>\n\n<p><a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> 则以一句调侃完美总结了Google当前的产品格局：</p>\n\n<blockquote>\n\"想象一下成功黑进谷歌并窃取了模型权重，结果拿到了一切——唯独没有 Neon。\"<br>— <a href=\"https://x.com/swyx/status/2138150729554829402\" data-handle=\"swyx\">@swyx</a>\n</blockquote>\n\n<p><a href=\"https://x.com/danshipper\" data-handle=\"danshipper\">@danshipper</a> 留下了本周最禅意的一句话，送给所有在AI时代焦虑于\"审美\"与\"差异化\"的创作者：</p>\n\n<blockquote>\n\"品味不是一件'东西'。一旦它变成一件东西，它就不再是品味了。\"<br>— <a href=\"https://x.com/danshipper/status/2137837529751494941\" data-handle=\"danshipper\">@danshipper</a>\n</blockquote>"
+}
