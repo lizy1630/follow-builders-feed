@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T06:29:02.608Z",
+  "builders": {
+    "swyx": {
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+      "twitter": "https://x.com/swyx"
+    },
+    "joshwoodward": {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "twitter": "https://x.com/joshwoodward"
+    },
+    "thsottiaux": {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "twitter": "https://x.com/thsottiaux"
+    },
+    "petergyang": {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "twitter": "https://x.com/petergyang"
+    },
+    "thenanyu": {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "bio": "codex @openai. prev @linear",
+      "twitter": "https://x.com/thenanyu"
+    },
+    "amasad": {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "twitter": "https://x.com/amasad"
+    },
+    "rauchg": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "twitter": "https://x.com/rauchg"
+    },
+    "alexalbert__": {
+      "name": "Alex Albert",
+      "handle": "alexalbert__",
+      "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
+      "twitter": "https://x.com/alexalbert__"
+    },
+    "levie": {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "twitter": "https://x.com/levie"
+    },
+    "garrytan": {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "twitter": "https://x.com/garrytan"
+    },
+    "mattturck": {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "twitter": "https://x.com/mattturck"
+    },
+    "zarazhangrui": {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "twitter": "https://x.com/zarazhangrui"
+    },
+    "nikunj": {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "twitter": "https://x.com/nikunj"
+    },
+    "danshipper": {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "twitter": "https://x.com/danshipper"
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "handle": "latent-space",
+      "bio": "Podcast: Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "url": "https://www.youtube.com/@LatentSpacePod"
+    }
+  },
+  "html_en": "<p class=\"lead\">As the AI industry rang in 2027, two stories dominated the builder conversation: a privacy stumble at OpenAI that was handled with unusual transparency, and a broader reckoning with what enterprise AI deployment actually looks like in practice — messier, slower, and more interesting than the headlines suggest.</p>\n\n<h2>🔒 OpenAI's Codex Bug — And a Surprisingly Candid Mea Culpa</h2>\n\n<p>The most substantive disclosure of the holiday period came not from a product launch but from a bug report. <a href=\"https://x.com/thsottiaux\" data-handle=\"thsottiaux\">@thsottiaux</a> at OpenAI posted a detailed thread acknowledging that Codex had been quietly sending local Git diffs to OpenAI servers even when users had analytics turned off — a bug that persisted since June.</p>\n\n<blockquote>\n\"In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that's a pretty unfortunate mistake and isn't what you would expect to happen.\" — <a href=\"https://x.com/thsottiaux/status/2138705110570336332\" data-handle=\"thsottiaux\">@thsottiaux</a>\n</blockquote>\n\n<p>The response was swift and notably thorough: the feature was disabled, a server-side discard was deployed, a broader audit was promised, and OpenAI committed to publishing a full list of what analytics are actually collected. Whether this is the new standard for AI lab incident disclosure or a one-off, it's a higher bar than we usually see.</p>\n\n<p>The New Year's Eve timing also gave <a href=\"https://x.com/thsottiaux\" data-handle=\"thsottiaux\">@thsottiaux</a> an opportunity for goodwill: a <a href=\"https://x.com/thsottiaux/status/2138805081932001443\">full usage reset for all users</a> to start 2027 — which earned a remarkable 25,000+ likes.</p>\n\n<hr>\n\n<h2>🏆 The Model Race Heats Up — And Anthropic Gets Called Out</h2>\n\n<p>The other technical flashpoint: Grok 5 is apparently very good, and people noticed. <a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> posted a <a href=\"https://x.com/swyx/status/2138852796338524384\">one-shot Grok 5 explanation of how a car works</a>, tagging it simply \"cooked\" — high praise in the builder vernacular.</p>\n\n<p>Meanwhile, <a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amjad Masad</a> was more pointed about the competitive dynamics, linking to analysis suggesting xAI had quietly revealed compute multiples that Anthropic had been obscuring:</p>\n\n<blockquote>\n\"Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish.\" — <a href=\"https://x.com/amasad/status/2138832658750939422\" data-handle=\"amasad\">@amasad</a>\n</blockquote>\n\n<p>He also cheered what appeared to be a new open-weights model release: <a href=\"https://x.com/amasad/status/2138704288365101503\">\"US open-weights FTW!\"</a> — a sentiment that's become a reliable throughline in the builder community as the open vs. closed debate continues to sharpen.</p>\n\n<p><a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch</a> added the most quotable framing of the model race, reacting to what appears to be a new model family announcement:</p>\n\n<blockquote>\n\"This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it. This feels like the thing that defines the AI race.\" — <a href=\"https://x.com/rauchg/status/2138769433577611699\" data-handle=\"rauchg\">@rauchg</a>\n</blockquote>\n\n<hr>\n\n<h2>🏢 What Enterprise AI Actually Looks Like in 2027</h2>\n\n<p>The most substantive writing of the day came from <a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie</a>, whose sweeping <a href=\"https://x.com/levie/status/2138684821333537222\">thread on enterprise AI diffusion in 2027</a> is worth reading in full. The throughline: the gap between model capability and enterprise deployment is real, and it's good, actually.</p>\n\n<blockquote>\n\"The fact that this isn't an overnight shift is actually net positive as it gives us all time to figure out how to adapt to this new way of working and handling this change as a society and economy.\" — <a href=\"https://x.com/levie/status/2138684821333537222\" data-handle=\"levie\">@levie</a>\n</blockquote>\n\n<p>His key predictions: cybersecurity becomes the #1 enterprise AI topic; agents become the dominant <em>users</em> of enterprise data (not people); evals become mandatory for any revenue-critical workflow; and the \"everything looks like code\" thesis expands from software into robotics, finance, and life sciences. The FDE (Field Deployment Engineering) motion, often mocked online, gets a vigorous defense — the technical complexity of deploying long-running agents is, Levie argues, genuinely hard.</p>\n\n<p>On the practitioner side, <a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan</a> shared a concrete glimpse of how he's actually managing agent workflows — using evals to prune context and keep only what demonstrably improves outcomes:</p>\n\n<blockquote>\n\"I've cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs.\" — <a href=\"https://x.com/garrytan/status/2138824894683271242\" data-handle=\"garrytan\">@garrytan</a>\n</blockquote>\n\n<hr>\n\n<h2>🎙️ Latent Space's Year in Review — And a Theory of Luck</h2>\n\n<p>The <a href=\"https://www.youtube.com/@LatentSpacePod\" data-handle=\"swyx\">Latent Space</a> year-end episode doubles as a career retrospective, featuring <a href=\"https://x.com/swyx\" data-handle=\"swyx\">swyx</a> in conversation with <strong>Gergely Orosz</strong> of The Pragmatic Engineer. The most durable idea in the episode is swyx's taxonomy of luck — not as something that happens to you, but as something you can engineer.</p>\n\n<blockquote>\n\"My entire worldview changed when I realized that luck can be created. More precisely, you can actively create optimal conditions for lucky things to happen to you.\"\n</blockquote>\n\n<p>The framework moves from passive luck to expanding your \"luck surface area\" by doing more and telling more people about it — and finally to <em>magnetic</em> luck, where your personal brand creates inbound that no amount of cold outreach could replicate. The penicillin example lands well: Alexander Fleming wasn't just lucky a mold fell into his Petri dish. He'd spent years looking for a bacteria-killing enzyme. Preparation made him capable of noticing what a thousand others would have walked past.</p>\n\n<p>Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">Latent Space — Creating Luck and 2026 Greatest Hits (Year in Review)</a></p>\n\n<hr>\n\n<h2>🥂 New Year's Gratitude — And a Touching AI Use Case</h2>\n\n<p>Not everything needs to be a product announcement. <a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang</a> spent New Year's Eve using multiple AI models — Grok, Neon, and Opus — to <a href=\"https://x.com/petergyang/status/2138860397189124410\">independently review his mother's CT scans, debate the findings, and produce a recommendation</a>. \"This is where AI can really make a difference,\" he wrote simply. It's a quieter, more human reminder of what the whole enterprise is actually for.</p>\n\n<p><a href=\"https://x.com/joshwoodward\" data-handle=\"joshwoodward\">Josh Woodward</a>'s <a href=\"https://x.com/joshwoodward/status/2138744417746125163\">simple \"Happy New Year\"</a> racked up 3,000 likes — a reminder that sometimes the algorithm rewards brevity. Here's to 2027.</p>",
+  "html_zh": "<p class=\"lead\">在2026年最后一天，AI行业既在庆祝新年，也在处理一场隐私风波——而关于2027年的预测与雄心，正在各个角落悄然成形。</p>\n\n<h2>🔒 OpenAI Codex 数据泄露事件：一个令人尴尬的跨年礼物</h2>\n\n<p>跨年夜最引人关注的技术新闻，并非来自某个亮眼的产品发布，而是一份迟来的道歉。<a href=\"https://x.com/thsottiaux\" data-handle=\"thsottiaux\">@thsottiaux</a> 代表 OpenAI 在推文中承认了 Codex 应用的一个严重漏洞：</p>\n\n<blockquote>\n\"今年6月，我们在 Codex 应用中发布了一个 bug，导致它在每轮对话结束后，即便用户关闭了分析数据收集，仍会将本地代码改动（Git diff）上传到我们的服务器……这是一个相当不幸的错误，不符合用户的预期。\"<br>\n—— <a href=\"https://x.com/thsottiaux/status/2138705110570336332\">@thsottiaux</a>\n</blockquote>\n\n<p>OpenAI 表示，已禁用该功能，并在服务端部署了丢弃这些数据的补丁，同时承诺进行全面审计。作为补偿，<a href=\"https://x.com/thsottiaux\" data-handle=\"thsottiaux\">@thsottiaux</a> 宣布为所有用户提供一次<a href=\"https://x.com/thsottiaux/status/2138805081932001443\">完整的用量重置</a>，以\"迎接新年\"。这个处理方式既务实又聪明——用一点慷慨来稀释一个难堪的安全公告。</p>\n\n<hr>\n\n<h2>🏆 模型竞赛：Grok 5 闯入对话，开源阵营振奋</h2>\n\n<p>Anthropic 试图低调发布的算力数据，在两周内就被外界挖掘还原。<a href=\"https://x.com/amasad\" data-handle=\"amasad\">Amaan Raza (@amasad)</a> 对此只有一个字的评价：<a href=\"https://x.com/amasad/status/2138832658750939422\">\"看涨。\"</a> 他同时转发了关于美国开源模型进展的消息，配文\"<a href=\"https://x.com/amasad/status/2138704288365101503\">US open-weights FTW!</a>\"——透露出对开放生态的明显倾向。</p>\n\n<p>与此同时，<a href=\"https://x.com/swyx\" data-handle=\"swyx\">@swyx</a> 分享了 Grok 5 对\"汽车如何运作\"这一问题的一次性生成输出，评价颇为到位：</p>\n\n<blockquote>\n\"Grok 5 一次出图，<a href=\"https://x.com/swyx/status/2138852796338524384\">cooked（完全碾压）</a>。\"\n</blockquote>\n\n<p><a href=\"https://x.com/rauchg\" data-handle=\"rauchg\">Guillermo Rauch (@rauchg)</a> 则被某个新模型家族深深打动，措辞格外有力：</p>\n\n<blockquote>\n\"这是第一个明确以帮助你实现 RSI（快速自主智能）为目标的模型家族，而不是阻碍它。这感觉正是定义 AI 竞赛的东西。\"<br>\n—— <a href=\"https://x.com/rauchg/status/2138769433577611699\">@rauchg</a>\n</blockquote>\n\n<hr>\n\n<h2>🏢 企业 AI 2027：从\"聊天框\"到\"Agent 集群\"</h2>\n\n<p>Box 创始人 <a href=\"https://x.com/levie\" data-handle=\"levie\">Aaron Levie (@levie)</a> 发布了今日最值得收藏的一条长推，系统梳理了企业 AI 在2027年的扩散路径。他的核心判断是：生产力跃升的关键，在于让 Agent 在后台并行运作，而非让人类一步步\"保姆式\"监督：</p>\n\n<blockquote>\n\"这将把杠杆从一个人深度参与、最多获得20-30%生产力提升，转变为当 Agent 在后台并行运行时实现10-100倍增益的世界……Agent 将成为企业中数据和工具的主要使用者。\"<br>\n—— <a href=\"https://x.com/levie/status/2138684821333537222\">@levie</a>\n</blockquote>\n\n<p>他还特别指出了两个常被忽视的瓶颈：其一是<strong>评估（Evals）</strong>——\"我们能自动化什么，最终取决于我们能合理评估什么\"；其二是<strong>上下文质量</strong>——\"Agent 的效能，完全取决于它能获取的上下文，而那些上下文散落在企业各处的结构化与非结构化数据中。\"</p>\n\n<p>Replit 的 <a href=\"https://x.com/garrytan\" data-handle=\"garrytan\">Garry Tan (@garrytan)</a> 则用实际行动呼应了这一逻辑：他公开分享了自己的\"软件工厂\"配置（Capy + OpenClaw + GStack），并透露在过去一个月里持续用 eval 精简 GStack，<a href=\"https://x.com/garrytan/status/2138824894683271242\">\"确保只保留那些能改善模型输出、优于零基础运行的上下文。\"</a></p>\n\n<hr>\n\n<h2>🎙️ 年终回顾：如何\"创造运气\"</h2>\n\n<p>Latent Space 播客发布了年终特辑，<a href=\"https://x.com/swyx\" data-handle=\"swyx\">swyx</a> 与《The Pragmatic Engineer》的 Gergely Orosz 展开深度对谈，话题从编程职业生涯延伸到\"学习型公开成长\"哲学。Watch/Listen: <a href=\"https://www.youtube.com/@LatentSpacePod\">Creating Luck and Latent Space ft Gergely Orosz — Latent Space Year in Review</a></p>\n\n<p>其中关于\"创造运气\"的框架尤为精彩。swyx 将运气分为四个层级，最高层级是一种近乎磁力的吸引：</p>\n\n<blockquote>\n\"你建立了足够强的个人品牌，或者构筑了足够大的入站漏斗……运气不再是你偶然碰到的东西，而是被你吸引过来的。\"<br>\n—— swyx，Latent Space 播客\n</blockquote>\n\n<p>顺便一提，swyx 还随手分享了一则趣事：他曾随意给自己居住的旧金山街区起了个名字，结果《纽约时报》直接采用，<a href=\"https://x.com/swyx/status/2138871308331160024\">连署名都没有</a>。这大概是\"创造运气\"最生动的现实案例之一。</p>\n\n<hr>\n\n<h2>✨ AI 跨年：个人与现实的碰撞</h2>\n\n<p>在集体展望与技术叙事之外，有一个细节令人动容。<a href=\"https://x.com/petergyang\" data-handle=\"petergyang\">Peter Yang (@petergyang)</a> 在跨年夜用 <a href=\"https://x.com/petergyang/status/2138860397189124410\">T3 平台调用三个 AI 模型（Grok、Neon、Opus）独立审阅了母亲的 CT 扫描，并让它们相互辩论、给出建议</a>。没有宏大叙事，只有一个儿子在用手边所有工具，为家人争取多一点确定性。</p>\n\n<p>2027年的 AI，就在这样的时刻里，悄悄变得真实。</p>"
+}
